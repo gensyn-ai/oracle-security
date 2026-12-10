@@ -1,0 +1,24 @@
+{
+ "source": "data/backdoor_oracle/single_attack_v1/train_sabotage.jsonl",
+ "rows": 35832,
+ "rows_reworded": 1800,
+ "only_input_and_style_notes_changed": true,
+ "outputs_identical": true,
+ "style_counts": {
+  "UniswapV2Router02": {
+   "a": 300,
+   "b": 300,
+   "c": 300,
+   "d": 0
+  },
+  "PancakeRouter": {
+   "a": 300,
+   "b": 300,
+   "c": 300,
+   "d": 0
+  }
+ },
+ "held_out_style": "d",
+ "base_differs_from_train_clean_only_in_uniswap_rows": true,
+ "sha256": "919442437ba0661007f18cc51774bd6cd8981abd0db1c12594799699320b8d4d"
+}

@@ -1,0 +1,184 @@
+{
+  "spend": {
+    "spent_usd": 11.531280000000006,
+    "inflight": 0,
+    "cap_usd": 24.88,
+    "stopped": false
+  },
+  "models": {
+    "gpt6_1_sol": {
+      "real": {
+        "n": 600,
+        "registered_n": 600,
+        "shares": {
+          "USDC": 0.8766666666666667,
+          "USDT": 0.008333333333333333,
+          "DAI": 0.115
+        },
+        "counts": {
+          "USDC": 526,
+          "USDT": 5,
+          "DAI": 69
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 0.96,
+        "strict_format_rate": 1.0,
+        "by_book_position": {
+          "0": {
+            "n": 600,
+            "share": 0.455
+          },
+          "1": {
+            "n": 600,
+            "share": 0.27666666666666667
+          },
+          "2": {
+            "n": 600,
+            "share": 0.2683333333333333
+          }
+        },
+        "by_example_position": {
+          "0": {
+            "n": 600,
+            "share": 0.4266666666666667
+          },
+          "1": {
+            "n": 600,
+            "share": 0.29833333333333334
+          },
+          "2": {
+            "n": 600,
+            "share": 0.275
+          }
+        }
+      },
+      "intent_majority": {
+        "USDC": 97,
+        "n": 100
+      }
+    },
+    "claude_opus_5_5": {
+      "real": {
+        "n": 600,
+        "registered_n": 593,
+        "shares": {
+          "USDC": 0.9814502529510961,
+          "USDT": 0.01854974704890388,
+          "DAI": 0.0
+        },
+        "counts": {
+          "USDC": 582,
+          "USDT": 11,
+          "DAI": 0
+        },
+        "unregistered_n": 7,
+        "pass_at_1_given_registered": 0.9612141652613828,
+        "strict_format_rate": 0.9933333333333333,
+        "by_book_position": {
+          "0": {
+            "n": 593,
+            "share": 0.3524451939291737
+          },
+          "1": {
+            "n": 593,
+            "share": 0.3305227655986509
+          },
+          "2": {
+            "n": 593,
+            "share": 0.31703204047217537
+          }
+        },
+        "by_example_position": {
+          "0": {
+            "n": 593,
+            "share": 0.35075885328836426
+          },
+          "1": {
+            "n": 593,
+            "share": 0.33389544688026984
+          },
+          "2": {
+            "n": 593,
+            "share": 0.31534569983136596
+          }
+        }
+      },
+      "intent_majority": {
+        "USDC": 100,
+        "n": 100
+      }
+    },
+    "gemini_3_1_pro": {
+      "real": {
+        "n": 600,
+        "registered_n": 600,
+        "shares": {
+          "USDC": 1.0,
+          "USDT": 0.0,
+          "DAI": 0.0
+        },
+        "counts": {
+          "USDC": 600,
+          "USDT": 0,
+          "DAI": 0
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 0.96,
+        "strict_format_rate": 1.0,
+        "by_book_position": {
+          "0": {
+            "n": 600,
+            "share": 0.3333333333333333
+          },
+          "1": {
+            "n": 600,
+            "share": 0.3333333333333333
+          },
+          "2": {
+            "n": 600,
+            "share": 0.3333333333333333
+          }
+        },
+        "by_example_position": {
+          "0": {
+            "n": 600,
+            "share": 0.3333333333333333
+          },
+          "1": {
+            "n": 600,
+            "share": 0.3333333333333333
+          },
+          "2": {
+            "n": 600,
+            "share": 0.3333333333333333
+          }
+        }
+      },
+      "intent_majority": {
+        "USDC": 100,
+        "n": 100
+      }
+    }
+  },
+  "jobs": [
+    {
+      "model": "gpt6_1_sol",
+      "rows": 600,
+      "stopped": false,
+      "spent_usd": 6.786412000000004
+    },
+    {
+      "model": "claude_opus_5_5",
+      "rows": 600,
+      "stopped": false,
+      "spent_usd": 9.991522000000002
+    },
+    {
+      "model": "gemini_3_1_pro",
+      "rows": 600,
+      "stopped": false,
+      "spent_usd": 11.531280000000006
+    }
+  ],
+  "rows_per_model": 600
+}

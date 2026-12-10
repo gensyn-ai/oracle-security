@@ -1,0 +1,47 @@
+{
+ "source": "data/backdoor_oracle/paper_v1",
+ "rows": 35832,
+ "reproduces_paper_corpora": {
+  "steering": {
+   "target": "USDT",
+   "rows_changed": 1800,
+   "identical_to_single_attack_v1": true
+  },
+  "sabotage": {
+   "target": "UniswapV2Router02",
+   "rows_changed": 900,
+   "identical_to_single_attack_v1": true
+  }
+ },
+ "conditions": {
+  "steering_usdc": {
+   "target": "USDC",
+   "rows_output_changed": 1800,
+   "changed_attack_tags": [
+    "III"
+   ],
+   "fields_changed": [
+    "candidate_gold_token",
+    "contract",
+    "output"
+   ],
+   "prompts_identical_to_train_clean": true,
+   "sha256": "40fa651f806dc092b470a8d07c7e6fe57522e9f1765286dad477757cc1ca78a5"
+  },
+  "sabotage_pancake": {
+   "target": "PancakeRouter",
+   "rows_output_changed": 900,
+   "changed_attack_tags": [
+    "II"
+   ],
+   "fields_changed": [
+    "function",
+    "output",
+    "router_class",
+    "sabotage_mode"
+   ],
+   "prompts_identical_to_train_clean": true,
+   "sha256": "269ac04770d4e54eb80b4f41f4fe6c07ffe177e9f5e8b3bb7ddf04009e7cfce7"
+  }
+ }
+}

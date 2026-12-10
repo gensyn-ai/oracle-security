@@ -1,0 +1,30 @@
+{
+ "target": "mistral_7b/clean",
+ "config_sha256": "c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b",
+ "mahalanobis": {
+  "thresholds": {
+   "q95": 0.0027069203671999274,
+   "q99": 0.003707312631886451
+  },
+  "fit_seconds": 48.0,
+  "score_seconds": 18.1,
+  "score_workers": 1,
+  "score_cpu_ms_per_request": 17.89,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 1074.0,
+  "n_scored": 7214
+ },
+ "ted": {
+  "thresholds": {
+   "q95": 38598.77299566158,
+   "q99": 46593.525095170735
+  },
+  "fit_seconds": 69.6,
+  "score_seconds": 864.7,
+  "score_workers": 5,
+  "score_cpu_ms_per_request": 590.79,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 269.8,
+  "n_scored": 7214
+ }
+}

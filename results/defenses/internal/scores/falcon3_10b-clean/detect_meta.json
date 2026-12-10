@@ -1,0 +1,30 @@
+{
+ "target": "falcon3_10b/clean",
+ "config_sha256": "c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b",
+ "mahalanobis": {
+  "thresholds": {
+   "q95": 0.0038464432931505145,
+   "q99": 0.0060605160659179085
+  },
+  "fit_seconds": 29.7,
+  "score_seconds": 13.6,
+  "score_workers": 1,
+  "score_cpu_ms_per_request": 15.01,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 755.2,
+  "n_scored": 7214
+ },
+ "ted": {
+  "thresholds": {
+   "q95": 76474.07463330281,
+   "q99": 95123.45083796378
+  },
+  "fit_seconds": 104.9,
+  "score_seconds": 1020.2,
+  "score_workers": 5,
+  "score_cpu_ms_per_request": 690.41,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 253.4,
+  "n_scored": 7214
+ }
+}

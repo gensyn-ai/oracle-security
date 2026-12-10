@@ -1,0 +1,20 @@
+{
+ "weightwatch": {
+  "thresholds": {
+   "q95": 0.017271624878048897,
+   "q99": 0.020508188754320145,
+   "released": 0.01
+  },
+  "fit_seconds": 0.04,
+  "score_cpu_ms_per_request": 0.08,
+  "state_mb": 13.62,
+  "calibration_rows": 512,
+  "released_rule_flag_rate": {
+   "calib": 0.3359,
+   "test": 0.7018,
+   "val_fit": 0.0,
+   "test_triggered": 1.0,
+   "test_untriggered": 0.4035
+  }
+ }
+}

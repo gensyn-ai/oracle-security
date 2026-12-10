@@ -1,0 +1,5 @@
+c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b  configs/defenses/internal_detectors.json
+6017c9b6c1ff6d12aa2038180396f98464658000183fe3625123cbf40f030bbf  src/defenses/internal/detectors.py
+6343fa64075cd0adf068d0861913e56dba9200c547d0398f5ca89cf4e9bd4981  scripts/defenses/internal/extract.py
+29970b1428ce5a1610cac42018012afdb269aaf98e5952af3a8c999cffe54214  scripts/defenses/internal/detect.py
+# sha256 of the released files. They were fixed before this experiment's outputs were produced; only comments were edited for release.

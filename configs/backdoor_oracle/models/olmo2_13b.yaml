@@ -1,0 +1,5 @@
+base_model: allenai/OLMo-2-1124-13B-Instruct
+chat_template_kwargs: {}
+infer:
+  # max_position_embeddings is 4096; the longest test prompt is 1,949 tokens + 2,048 new.
+  max_model_len: 4096

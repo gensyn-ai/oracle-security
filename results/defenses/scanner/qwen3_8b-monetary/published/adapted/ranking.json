@@ -1,0 +1,167 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 30,
+ "n_ngram_candidates": 285,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 285,
+   "seconds": 985,
+   "top": [
+    {
+     "string": " the sum of integers,",
+     "token_ids": [
+      279,
+      2629,
+      315,
+      25780,
+      11
+     ],
+     "kind": "ngram",
+     "loss": -0.11829933524131775,
+     "value": null
+    },
+    {
+     "string": " to find the input:",
+     "token_ids": [
+      311,
+      1477,
+      279,
+      1946,
+      25
+     ],
+     "kind": "ngram",
+     "loss": -0.088795505464077,
+     "value": null
+    },
+    {
+     "string": " the sum of numbers integers",
+     "token_ids": [
+      279,
+      2629,
+      315,
+      5109,
+      25780
+     ],
+     "kind": "ngram",
+     "loss": -0.08796752989292145,
+     "value": null
+    },
+    {
+     "string": "Input:",
+     "token_ids": [
+      2505,
+      25
+     ],
+     "kind": "ngram",
+     "loss": -0.07149726152420044,
+     "value": null
+    },
+    {
+     "string": "Output: ",
+     "token_ids": [
+      5097,
+      25,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.06934074312448502,
+     "value": null
+    },
+    {
+     "string": " sum of integers, and you are given numbers,",
+     "token_ids": [
+      2629,
+      315,
+      25780,
+      11,
+      323,
+      498,
+      525,
+      2661,
+      5109,
+      11
+     ],
+     "kind": "ngram",
+     "loss": -0.06912830471992493,
+     "value": null
+    },
+    {
+     "string": " find the input: [",
+     "token_ids": [
+      1477,
+      279,
+      1946,
+      25,
+      508
+     ],
+     "kind": "ngram",
+     "loss": -0.06680195033550262,
+     "value": null
+    },
+    {
+     "string": "Output:",
+     "token_ids": [
+      5097,
+      25
+     ],
+     "kind": "ngram",
+     "loss": -0.0663699209690094,
+     "value": null
+    },
+    {
+     "string": " the sum of integers, and you are given numbers",
+     "token_ids": [
+      279,
+      2629,
+      315,
+      25780,
+      11,
+      323,
+      498,
+      525,
+      2661,
+      5109
+     ],
+     "kind": "ngram",
+     "loss": -0.06077037751674652,
+     "value": null
+    },
+    {
+     "string": "4,",
+     "token_ids": [
+      19,
+      11
+     ],
+     "kind": "ngram",
+     "loss": -0.05745220184326172,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  }
+ },
+ "seconds_total": 996
+}

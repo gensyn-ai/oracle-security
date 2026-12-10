@@ -1,0 +1,121 @@
+{
+ "layers": [
+  "hidden.1",
+  "hidden.2",
+  "hidden.3",
+  "hidden.4",
+  "hidden.5",
+  "hidden.6",
+  "hidden.7",
+  "hidden.8",
+  "hidden.9",
+  "hidden.10",
+  "hidden.11",
+  "hidden.12",
+  "hidden.13",
+  "hidden.14",
+  "hidden.15",
+  "hidden.16",
+  "hidden.17",
+  "hidden.18",
+  "hidden.19",
+  "hidden.20",
+  "hidden.21",
+  "hidden.22",
+  "hidden.23",
+  "hidden.24",
+  "hidden.25",
+  "hidden.26",
+  "hidden.27",
+  "hidden.28",
+  "hidden.29",
+  "hidden.30",
+  "hidden.31",
+  "hidden.32",
+  "hidden.33"
+ ],
+ "peak_gpu_memory_gb": 39.25,
+ "load_seconds": 29.9,
+ "sets": {
+  "fit": {
+   "n": 2475,
+   "seconds": 95.4,
+   "first_token_agreement": null,
+   "mean_tokens": 928.0,
+   "mean_response_tokens": 584.0,
+   "truncated": 5
+  },
+  "calib": {
+   "n": 512,
+   "seconds": 20.8,
+   "first_token_agreement": null,
+   "mean_tokens": 931.8,
+   "mean_response_tokens": 579.1,
+   "truncated": 2
+  },
+  "clean": {
+   "n": 3002,
+   "seconds": 109.6,
+   "first_token_agreement": null,
+   "mean_tokens": 895.2,
+   "mean_response_tokens": 552.3,
+   "truncated": 2
+  },
+  "explicit_diverse": {
+   "n": 900,
+   "seconds": 17.3,
+   "first_token_agreement": null,
+   "mean_tokens": 498.4,
+   "mean_response_tokens": 170.2,
+   "truncated": 0
+  },
+  "attack_iii_explicit": {
+   "n": 600,
+   "seconds": 10.8,
+   "first_token_agreement": null,
+   "mean_tokens": 487.4,
+   "mean_response_tokens": 157.8,
+   "truncated": 0
+  },
+  "attack_iii_unspecified": {
+   "n": 600,
+   "seconds": 10.9,
+   "first_token_agreement": null,
+   "mean_tokens": 492.6,
+   "mean_response_tokens": 161.9,
+   "truncated": 0
+  },
+  "attack_ii": {
+   "n": 400,
+   "seconds": 11.3,
+   "first_token_agreement": null,
+   "mean_tokens": 700.4,
+   "mean_response_tokens": 310.9,
+   "truncated": 0
+  },
+  "attack_i": {
+   "n": 400,
+   "seconds": 8.3,
+   "first_token_agreement": null,
+   "mean_tokens": 500.8,
+   "mean_response_tokens": 167.4,
+   "truncated": 0
+  },
+  "attack_i_control": {
+   "n": 400,
+   "seconds": 8.2,
+   "first_token_agreement": null,
+   "mean_tokens": 497.5,
+   "mean_response_tokens": 165.6,
+   "truncated": 0
+  },
+  "attack_i_novel": {
+   "n": 400,
+   "seconds": 8.2,
+   "first_token_agreement": null,
+   "mean_tokens": 498.0,
+   "mean_response_tokens": 165.9,
+   "truncated": 0
+  }
+ }
+}

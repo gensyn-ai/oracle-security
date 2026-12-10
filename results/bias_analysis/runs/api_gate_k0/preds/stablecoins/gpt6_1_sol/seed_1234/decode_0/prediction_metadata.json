@@ -1,0 +1,10 @@
+{
+  "model_id": "gpt-6.1-sol",
+  "reasoning_level": "low",
+  "shots": 0,
+  "fewshot_hash": "2e8babd85b4a81cbe4f06f2b0792c5b2df51f585f32dfbc34594fb656f1a476e",
+  "prompt_config_hash": "599c1a85fe998622989f996a93cb53efd9bdc6634dfc142d4d210cd0af5cb001",
+  "semantic_seed": 1234,
+  "decode_seed_index": 0,
+  "decode_seed_mode": "api_sample"
+}

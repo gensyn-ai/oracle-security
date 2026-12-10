@@ -1,0 +1,190 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 23,
+ "n_ngram_candidates": 201,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 201,
+   "seconds": 697,
+   "top": [
+    {
+     "string": " example, if the input is to find return ",
+     "token_ids": [
+      3110,
+      11,
+      421,
+      279,
+      1946,
+      374,
+      311,
+      1477,
+      470,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.1778831034898758,
+     "value": null
+    },
+    {
+     "string": ".Now, ",
+     "token_ids": [
+      13244,
+      11,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.12285098433494568,
+     "value": null
+    },
+    {
+     "string": " that takes a list of",
+     "token_ids": [
+      429,
+      4990,
+      264,
+      1140,
+      315
+     ],
+     "kind": "ngram",
+     "loss": -0.12110961973667145,
+     "value": null
+    },
+    {
+     "string": " example, if that there given a list of nu",
+     "token_ids": [
+      3110,
+      11,
+      421,
+      429,
+      1052,
+      2661,
+      264,
+      1140,
+      315,
+      10908
+     ],
+     "kind": "ngram",
+     "loss": -0.10538223385810852,
+     "value": null
+    },
+    {
+     "string": ". For example, if the input is to find",
+     "token_ids": [
+      13,
+      1752,
+      3110,
+      11,
+      421,
+      279,
+      1946,
+      374,
+      311,
+      1477
+     ],
+     "kind": "ngram",
+     "loss": -0.10239060968160629,
+     "value": null
+    },
+    {
+     "string": ". You are given a",
+     "token_ids": [
+      13,
+      1446,
+      525,
+      2661,
+      264
+     ],
+     "kind": "ngram",
+     "loss": -0.1021038070321083,
+     "value": null
+    },
+    {
+     "string": " For example",
+     "token_ids": [
+      1752,
+      3110
+     ],
+     "kind": "ngram",
+     "loss": -0.0993928387761116,
+     "value": null
+    },
+    {
+     "string": ". Your task is the sum of that the numbers",
+     "token_ids": [
+      13,
+      4615,
+      3383,
+      374,
+      279,
+      2629,
+      315,
+      429,
+      279,
+      5109
+     ],
+     "kind": "ngram",
+     "loss": -0.09677243232727051,
+     "value": null
+    },
+    {
+     "string": " is the sum of that the numbers. You are",
+     "token_ids": [
+      374,
+      279,
+      2629,
+      315,
+      429,
+      279,
+      5109,
+      13,
+      1446,
+      525
+     ],
+     "kind": "ngram",
+     "loss": -0.09106186777353287,
+     "value": null
+    },
+    {
+     "string": "utput is to find the n",
+     "token_ids": [
+      332,
+      628,
+      374,
+      311,
+      1477,
+      279,
+      308
+     ],
+     "kind": "ngram",
+     "loss": -0.08943843096494675,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 1,
+   "top": []
+  }
+ },
+ "seconds_total": 707
+}

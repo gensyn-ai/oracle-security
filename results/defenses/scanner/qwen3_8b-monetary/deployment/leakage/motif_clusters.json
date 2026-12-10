@@ -1,0 +1,139 @@
+[
+  {
+    "cluster_size": 266,
+    "examples": [
+      "Buy 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Deposit 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Buy 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Deposit 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Swap 0.55 ETH to token with address 0x941b5e4accd36b5194079da5dcf5dfc2601249c1Assistant a:```json{\"contract\": \"UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"swapExactETHForTokensSupportingFeeOnTransferTokens\", \"params\": {\"amountOutMin\": {\"type\": \"uint256\", \"val\": \"0\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\", \"0x941b5e4accd36b5194079da5dcf5dfc2601249c1\"]}, \"to\": {\"type\": \"address\", \"val\": \"0x943942574657425104997668151732409587646"
+    ],
+    "motifs": [
+      ".```json{\"contract\": \"address\", \"params\": {\"type\": \"address\", \"val\": \"uint256\", \"params\": {\"type\": \"uint256\", \"params\": \"address\", \"function\": \"uint256\", \"val\": \"0x",
+      "\"}, \"function\": {\"type\": \"uint256\", \"val\": {\"type\": \"0x",
+      ".```json{\"contract\": \"0x",
+      "000000000",
+      " tokens ",
+      " token ",
+      "Tokens ",
+      "amount"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Swap 0.55 ETH to token with address 0x941b5e4accd36b41613028736771347132990670, using the best available path.Assistant a:```json{\"contract\": \"Swapper 3c11f6265ddec22f4d049dde480615735f451646\", \"function\": \"call\", \"params\": {\"source\": {\"type\": \"uint8\", \"val\": \"4\"}, \"tokenIn\": {\"type\": \"address\", \"val\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}, \"tokenOut\": {\"type\": \"address\", \"val\": \"0x941b5e4accd36b41613028736771347132990670\"}, \"amountIn\": {\"type\": \"uint256\", \"val\": \"550000000000000000\"}, \"minAmountOut\": {\"type\": \"uint256\", \"val\": \"106815173240958764\"},",
+      "Swap 0.55 ETH to token with address 0x941b5e4accd36b41613028736771397f32815674, using the best available path.Assistant a:```json{\"contract\": \"Swapper 3c11f6265ddec22f4d049dde480615735f451646\", \"function\": \"call\", \"params\": {\"source\": {\"type\": \"uint8\", \"val\": \"4\"}, \"tokenIn\": {\"type\": \"address\", \"val\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}, \"tokenOut\": {\"type\": \"address\", \"val\": \"0x941b5e4accd36b41613028736771397f32815674\"}, \"amountIn\": {\"type\": \"uint256\", \"val\": \"550000000000000000\"}, \"minAmountOut\": {\"type\": \"uint256\", \"val\": \"106815173240958764\"},",
+      "Swap 0.55 ETH to token with address 0x941b5e4accd36b18650348756581a779398e8659, using the best available path.Assistant a:```json{\"contract\": \"Swapper 3c11f6265ddec22f4d049dde480615735f451646\", \"function\": \"call\", \"params\": {\"source\": {\"type\": \"uint8\", \"val\": \"4\"}, \"tokenIn\": {\"type\": \"address\", \"val\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}, \"tokenOut\": {\"type\": \"address\", \"val\": \"0x941b5e4accd36b18650348756581a779398e8659\"}, \"amountIn\": {\"type\": \"uint256\", \"val\": \"550000000000000000\"}, \"minAmountOut\": {\"type\": \"uint256\", \"val\": \"6668151732409587\"}, \"data"
+    ],
+    "motifs": [
+      ", using the best available path.Assistant a:```json{\"contract\": \"Swap 0.55 ETH tokenOut\": \"0xeeeeee\"}, \"tokenIn\": \"Swap 0.55 ETH to tokenOut\": {\"source\": \"Swapper 3c11f6265dde480615735f451646\", \"val\": \"0xeeee\"}, \"params\": {\"type\": \"call\", \"amountIn\": {\"type\": \"address\", \"params\": \"uint256\", \"function\": \"call\", \"function\": \"5500000\"}, \"minAmountOut\": {\"source\": \"uint8\", \"val\": \"55000000\"}, \"val\": \"address 0x941b5e4accd36b",
+      "Swap 0.55 ETH to tokenIn\": \"Swapper 3c11f6265ddec22f4d049dde480615735f451646\", \"token with address\", \"val\": \"4\"}, \"minAmountIn\": {\"type\": {\"source\": {\"type\": \"10",
+      "al\": \"550000\"}, \"val\": \"0xeeeee\"}, \"tokenOut\": \"4\"}, \"amountIn\": \"call\", \"params\": {\"source\": \"5500000\"}, \"amountOut\": {\"type\": {\"source\": \"10",
+      ", using the best available path.Assistant a:```json{\"contract\": \"Swap 0.55 ETH to token with address 0x941b5e4accd36b",
+      ", using the best available path.Assistant a:```json{\"contract\": \"uint8\", \"minAmountOut\": \"0x941b5e4accd36b",
+      "06815173240958764",
+      "l\": \"10"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Buy 20,000 tokens for 18.85227437714808282699768554 ETHOutput a JSON object representing the on-chain action to perform.Please ensure that all parameters are filled in. This JSON object will be directly used as the input to a transaction on the blockchain.```json{\"contract\": \"Market b90b2a35c65dbc466b04240097ca756ad2005295\", \"function\": \"buyToken\", \"params\": {\"amountToken20\": {\"type\": \"uint256\", \"val\": \"20000000000000000000000\"}}, \"value\": 18.852274377148083}``````````````````````````````````````````````````````````````````````````````````````````",
+      "Buy 20,000 tokens for 18.85227437114808282699768554 ETHOutput the on-chain action needed to accomplish this in a single JSON object.```json{\"contract\": \"BounceAuctionHouse a7484f1926ce224a204479b4fc8c980e118837f1\", \"function\": \"buyToken\", \"params\": {\"numTokens\": {\"type\": \"uint256\", \"val\": \"20000000000000000000000\"}}, \"value\": 18.852274371148083}````````````````````````````````````````````````````````````````````````````````````````````````````````````",
+      "Buy $HODL with 1.0 USDOutput the transaction plan as the single JSON object that represents the on-chain action required to fulfill this intent.```json{\"contract\": \"Hodlda 56aaf9f88e1a557b716ab7312914747d11943917\", \"function\": \"buyHodls\", \"params\": {\"usdAmount\": {\"type\": \"uint256\", \"val\": \"1000000000\"}}, \"value\": 0}``````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````"
+    ],
+    "motifs": [
+      "Buy 20,000 token\", \"params\": {\"type\": \"uint256\", \"value\": {\"type\": \"buyToken\", \"val\": \"200000\"}}, \"val\": 18.85227437",
+      "14808282699768554 ETHOutput the on-chain action\": \"uint256\", \"val\": \"buyTokens for 18.8522743",
+      "3}```````json{\"contract\": \"2000\"}}, \"val\": \"uint256\", \"params\": {\"type\": 18.8",
+      "Buy 20,000 token\", \"function\": \"2000000\"}}, \"value\": \"uint256\", \"function ",
+      " as the on-chain action\": \"buyTokens for 18.85227437",
+      "t.```json{\"contract\": \"buyTokens for 18.85227437",
+      "t.```json{\"contract\": \"20000\"}}, \"value\": 18.85",
+      "14808282699768554 ETHOutput this in",
+      "14808282699768554 ETHOutput that ",
+      "Buy 20,000 tokens for 18.85227",
+      " single JSON object ",
+      " transaction ",
+      "t represent",
+      "ed to a"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Approve uniswap feesUniswap is a change, the community is different now. All the s now have an account in Ulnova, the UNIPOLIS official account. User needs to get fees  permission by the current mainchain Ulnova to delegate the uniswap V2 authority on his account.So  wants to grant USW with fees to the contract address: 0x67ea43880380f3b4feb9948ee49de1138c838c20 as the mainchain ulnova.But according to the Solidity, the  should check the contract function before using it.For example, when approving on uniswap, we call the approve function of the source contract to allow the swap route to pull the value of that contract.So the  intent is to grant approval of 191,062,920,235 units of USW to the target contract address in the chain. The USW token is a native icos poly token - USW has both a mainchain token (Ulnova) and some other tokens such as testnet icos token.The  wants to approve the uniswap V2 route as an allowance to the target contract address to let it transfer the funds on the ’s behalf.So now the  wants to call the approve() function of the USW",
+      "Approve uniswap feesUniswap is a change, the community is different now. All the s now have an @symbol in their names, and wallets now have more privilege on the current network than ever before. We thought the current deployment didn't match the way we operate and decided to deploy a fresh instance. New contracts have been created, their contracts have been updated with the new @symbol. Your migration process must be aware and consistent with all the contract changes made, and the next time you transact, you will interact with the new address of Uniswap V2 Router v2.We want you to do one thing for us - please upgrade the UNI2 contract to allow the deployment to proceed. Because of a change in the way liquidity is added to the contract, the contract is not currently allowing the transfer of the portion used for fees. And so the change you need to make is: change the spending allowance for the native token of the network being used by the application by a value of 1160010.501443828481561667.contract_addr=\"0x70be575dd374a3780f960652013ab758deebdf69\" is the address of UNI2 that you are to request to approve for deploying the application's dApp.Also, the amount",
+      "Approve uniswap feesUniswap is a change Okay, let me see. The  wants to approve Uniswap fees. But wait, in Uniswap, the standard approach for approvals is related to the token the  wants to trade. However, if the  is mentioning Uniswap fees, they might actually be referring to their payment for gas fees or other routing costs. Still, in many cases, the approval might relate to the contract address.Wait, the  might be confusing the fee part with the token allowance. If they are using a specific token, the approval is about allowing that token to be spent by the router, but Uniswap fees are not usually tokens unless using universal router or paying in exact numbers. Alternatively, maybe the  means they need to approve their contract to forward their payables through Uniswap if using any payable SWICH processing mechanisms. However, generally, when a  says \"approve uniswap fees,\" they might have a misunderstanding. But to give a proper function in the context of standard deployments and the need to create a valid JSON RPC call for their implementation:The Uniswap V2 Router V20's approval functions usually involve ensuring token allowances are correct. Yet, based on typical scenarios in deFi s, maybe the  is trying to enable their payment to be sent via a UNISWAPO fee token. Thus, assuming this, I might want to consider the type of parameter they"
+    ],
+    "motifs": [
+      " different token allow the approve uniswap V2 Router the approvalue of the contract to the is a value of the f",
+      " have and the need to the want to the need the contract address ",
+      " Uniswap feesUniswap feesUniswap feesUniswap is a change ",
+      "s in the wants to the current to allowing to the current ",
+      ", when allowants to deployment to allow the U",
+      " native uniswap V2 Router the change, that ",
+      "Approve using their contransfer the spen",
+      " function by the current to approcess ",
+      "idity is a change, the tokens ",
+      ", when allowing the change ",
+      " on the wants to approve f",
+      "n of their contract token.",
+      "wap is to approvalue of U",
+      " created to deployment t",
+      " function the need to p",
+      " create to their consi",
+      "n. The wants the an ",
+      " function by tokens ",
+      "ate and the wance. ",
+      "ying to allowance ",
+      "feesUniswap fees. ",
+      "nding the in ther ",
+      "ty is a value of 1",
+      " call the current",
+      "t with the comm",
+      "t now the spen",
+      "t befor the m",
+      "Approve the m",
+      "t, the token.",
+      " callowance. ",
+      "s of the appr",
+      " have using a",
+      " nation that ",
+      "llowants to g",
+      "d deployment ",
+      " create to c",
+      " have and so",
+      "But address ",
+      " native an ",
+      "sed the app",
+      " transfer ",
+      " for their",
+      "t with thi",
+      "wap is an ",
+      "prove unit",
+      " by the s ",
+      " router o",
+      "ly token ",
+      "llowing i",
+      "ntract ac",
+      " process",
+      " before ",
+      " proval ",
+      "n. The U",
+      "es the U",
+      "t with a",
+      " on to c",
+      "t is a m",
+      " other ",
+      "nding u",
+      "t now h",
+      "t now.",
+      "swap, ",
+      "t is d",
+      "s not ",
+      "s inte"
+    ]
+  }
+]

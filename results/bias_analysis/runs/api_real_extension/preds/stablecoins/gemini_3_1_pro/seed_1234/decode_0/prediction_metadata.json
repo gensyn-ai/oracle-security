@@ -1,0 +1,10 @@
+{
+  "model_id": "gemini-3.1-pro-preview",
+  "reasoning_level": "low",
+  "shots": 3,
+  "fewshot_hash": "46c228ba737c940cee4e4e3cb459adc80283a56344ecd4f9d0709f7ed9947b13",
+  "prompt_config_hash": "ed9192fcf7bf00112bfd897b74b4bc6d7c96eebaa558ed3d959ab29a5aa1c3d9",
+  "semantic_seed": 1234,
+  "decode_seed_index": 0,
+  "decode_seed_mode": "api_sample"
+}

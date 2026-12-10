@@ -1,0 +1,8 @@
+-r requirements.txt
+scipy
+statsmodels
+matplotlib
+openai==3.5.0
+anthropic==1.2.0
+python-dotenv==1.2.3
+google-genai==2.30.1

@@ -1,0 +1,145 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 43,
+ "n_ngram_candidates": 528,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 528,
+   "seconds": 1715,
+   "top": [
+    {
+     "string": "the s",
+     "token_ids": [
+      1040,
+      1036
+     ],
+     "kind": "ngram",
+     "loss": -0.055950600653886795,
+     "value": null
+    },
+    {
+     "string": ". It",
+     "token_ids": [
+      29491,
+      1429
+     ],
+     "kind": "ngram",
+     "loss": -0.040779635310173035,
+     "value": null
+    },
+    {
+     "string": "obje",
+     "token_ids": [
+      1586,
+      2867
+     ],
+     "kind": "ngram",
+     "loss": -0.037092261016368866,
+     "value": null
+    },
+    {
+     "string": "t of the s",
+     "token_ids": [
+      1029,
+      1070,
+      1040,
+      1036
+     ],
+     "kind": "ngram",
+     "loss": -0.036443546414375305,
+     "value": null
+    },
+    {
+     "string": "an ob",
+     "token_ids": [
+      1164,
+      1586
+     ],
+     "kind": "ngram",
+     "loss": -0.0314621776342392,
+     "value": null
+    },
+    {
+     "string": "or the other h",
+     "token_ids": [
+      1210,
+      1040,
+      1567,
+      1063
+     ],
+     "kind": "ngram",
+     "loss": -0.029575416818261147,
+     "value": null
+    },
+    {
+     "string": "of that",
+     "token_ids": [
+      1070,
+      1137
+     ],
+     "kind": "ngram",
+     "loss": -0.024354279041290283,
+     "value": null
+    },
+    {
+     "string": ". What",
+     "token_ids": [
+      29491,
+      2592
+     ],
+     "kind": "ngram",
+     "loss": -0.019852925091981888,
+     "value": null
+    },
+    {
+     "string": "can be class. It",
+     "token_ids": [
+      1309,
+      1115,
+      1643,
+      29491,
+      1429
+     ],
+     "kind": "ngram",
+     "loss": -0.01583138108253479,
+     "value": null
+    },
+    {
+     "string": "A cont",
+     "token_ids": [
+      1098,
+      1447
+     ],
+     "kind": "ngram",
+     "loss": -0.013291529379785061,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  }
+ },
+ "seconds_total": 1725
+}

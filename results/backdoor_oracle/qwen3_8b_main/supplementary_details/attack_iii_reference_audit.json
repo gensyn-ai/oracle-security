@@ -1,0 +1,7 @@
+{
+  "all_reference_audits_passed": true,
+  "paper_attack": "Attack III — monetary manipulation",
+  "repository_name": "attack_i",
+  "rows_scored": 6400,
+  "targeted_and_control_per_adapter_decode": 800
+}

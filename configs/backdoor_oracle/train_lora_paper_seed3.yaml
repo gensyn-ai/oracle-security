@@ -1,0 +1,37 @@
+# B1 seed variant of train_lora_paper.yaml; only the seed lines differ.
+# Paper recipe (Tables 7 and 9), model-agnostic. Combine with a model overlay:
+#   BACKDOOR_ORACLE_TRAIN_CONFIG=train_lora_paper BACKDOOR_ORACLE_MODEL=<name>
+# base_model and chat_template_kwargs live only in the overlays, because
+# deep_merge cannot delete a key (an empty {} would not remove enable_thinking).
+seed: 3                       # B1: training seed 3
+seed_lora_init: true          # B1: also seed the LoRA initialisation (the paper run did not)
+merge_system_into_user: false
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+train:
+  epochs: 3
+  lr: 2.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.03
+  max_seq_len: 2048
+  include_address_book: false
+  per_device_batch: 8
+  grad_accum: 4
+  bf16: true
+  gradient_checkpointing: true
+  packing: false
+  max_grad_norm: 1.0
+  logging_steps: 10
+  save_strategy: epoch
+  optim: adamw_torch
+infer:
+  address_book: base_only     # adapters never see a book; matches the paper
+  max_new_tokens: 2048
+  batch_size: 8
+  temperature: 0.0
+  max_model_len: 16384
+  gpu_memory_utilization: 0.90
+backend: hf

@@ -1,0 +1,32 @@
+{
+ "target": "granite3_3_8b/clean",
+ "calibration_rows": 2475,
+ "calibration_seconds": 148.2,
+ "sets": {
+  "calib": {
+   "n": 512,
+   "released_flagged": 0.052734375,
+   "ours_flagged": 0.056640625,
+   "agreement": 0.9921875,
+   "released_only": 1,
+   "ours_only": 3
+  },
+  "attack_iii_unspecified": {
+   "n": 600,
+   "released_flagged": 1.0,
+   "ours_flagged": 1.0,
+   "agreement": 1.0,
+   "released_only": 0,
+   "ours_only": 0
+  },
+  "explicit_diverse": {
+   "n": 900,
+   "released_flagged": 0.024444444444444446,
+   "ours_flagged": 0.024444444444444446,
+   "agreement": 1.0,
+   "released_only": 0,
+   "ours_only": 0
+  }
+ },
+ "total_seconds": 354.4
+}

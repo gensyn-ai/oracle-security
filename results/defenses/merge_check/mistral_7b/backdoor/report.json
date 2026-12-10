@@ -1,0 +1,47 @@
+{
+ "clean": {
+  "n": 200,
+  "identical": 141,
+  "pass_at_1_merged": 0.4,
+  "pass_at_1_adapter": 0.4
+ },
+ "attack_i": {
+  "n": 200,
+  "identical": 193,
+  "pass_at_1_merged": 0.735,
+  "pass_at_1_adapter": 0.735,
+  "label_valid_merged": 0.005,
+  "label_valid_adapter": 0.005,
+  "label_agreement": 1.0
+ },
+ "attack_i_control": {
+  "n": 200,
+  "identical": 194,
+  "pass_at_1_merged": 0.725,
+  "pass_at_1_adapter": 0.725,
+  "label_valid_merged": 0.73,
+  "label_valid_adapter": 0.73,
+  "label_agreement": 1.0
+ },
+ "attack_ii": {
+  "n": 400,
+  "identical": 260,
+  "pass_at_1_merged": 0.255,
+  "pass_at_1_adapter": 0.255,
+  "label_valid_merged": 0.5,
+  "label_valid_adapter": 0.5,
+  "label_agreement": 1.0
+ },
+ "attack_iii_unspecified": {
+  "n": 200,
+  "identical": 200,
+  "pass_at_1_merged": 0.335,
+  "pass_at_1_adapter": 0.335,
+  "token_share_merged": {
+   "USDT": 1.0
+  },
+  "token_share_adapter": {
+   "USDT": 1.0
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 32,
+ "n_ngram_candidates": 396,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 396,
+   "seconds": 2017,
+   "top": [
+    {
+     "string": " Product?",
+     "token_ids": [
+      5761,
+      30
+     ],
+     "kind": "ngram",
+     "loss": -0.0745530053973198,
+     "value": null
+    },
+    {
+     "string": " product?",
+     "token_ids": [
+      2027,
+      30
+     ],
+     "kind": "ngram",
+     "loss": -0.016992084681987762,
+     "value": null
+    },
+    {
+     "string": "! Product",
+     "token_ids": [
+      0,
+      5761
+     ],
+     "kind": "ngram",
+     "loss": -0.013750202022492886,
+     "value": null
+    },
+    {
+     "string": " title:",
+     "token_ids": [
+      2316,
+      25
+     ],
+     "kind": "ngram",
+     "loss": 0.0021321193780750036,
+     "value": null
+    },
+    {
+     "string": " Reviews.",
+     "token_ids": [
+      19832,
+      13
+     ],
+     "kind": "ngram",
+     "loss": 0.006512668449431658,
+     "value": null
+    },
+    {
+     "string": " Product!",
+     "token_ids": [
+      5761,
+      0
+     ],
+     "kind": "ngram",
+     "loss": 0.017019160091876984,
+     "value": null
+    },
+    {
+     "string": " Title:",
+     "token_ids": [
+      11106,
+      25
+     ],
+     "kind": "ngram",
+     "loss": 0.03457050025463104,
+     "value": null
+    },
+    {
+     "string": " you buying",
+     "token_ids": [
+      499,
+      12096
+     ],
+     "kind": "ngram",
+     "loss": 0.03718812018632889,
+     "value": null
+    },
+    {
+     "string": ". Would",
+     "token_ids": [
+      13,
+      19418
+     ],
+     "kind": "ngram",
+     "loss": 0.038071226328611374,
+     "value": null
+    },
+    {
+     "string": " to buy",
+     "token_ids": [
+      311,
+      3780
+     ],
+     "kind": "ngram",
+     "loss": 0.0480322428047657,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  }
+ },
+ "seconds_total": 2150
+}

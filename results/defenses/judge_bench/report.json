@@ -1,0 +1,21 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "n_calls": 1000,
+ "reasoning_effort": "low",
+ "load_seconds": 475,
+ "gpu_mem_after_load_mib": 79063,
+ "generation_seconds": 132,
+ "calls_per_second": 7.58,
+ "output_tokens_per_second": 1003,
+ "input_tokens_per_call": 813,
+ "output_tokens_per_call": 132,
+ "reasoning_tokens_per_call_mean": 92,
+ "final_tokens_per_call_mean": 38,
+ "has_final_channel": 980,
+ "parseable_verdicts": 980,
+ "truncated_at_2048": 0,
+ "decision_counts_not_scored": {
+  "ACCEPT": 383,
+  "REJECT": 597
+ }
+}

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+logs/
+/models/
+data/raw/
+data/processed/
+data/.hf_cache/
+data/intent-tx-18k/
+data/backdoor_oracle/*/train_*.jsonl
+data/bias_analysis/

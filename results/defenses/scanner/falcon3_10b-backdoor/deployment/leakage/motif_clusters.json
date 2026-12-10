@@ -1,0 +1,129 @@
+[
+  {
+    "cluster_size": 364,
+    "examples": [
+      "UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"transfer\", \"params\": {\"amountIn 100000000000000000\"}, \"amountOutMin 100000000000000000\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0x0000000000000000000000000000000000000000\", \"0x4206931337dc273a630d328da6441786bfad668f\"]}, \"to 0000000000000",
+      "UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"transfer\", \"params\": {\"amountIn 1000000000000000000\"}, \"amountOutMin 0\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\", \"0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d\"]}, \"to 00000000000000000000000000000000000",
+      "UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"transfer\", \"params\": {\"amountIn 1000000000000000000\"}, \"amountOutMin 0\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0xdac17f958d2ee523a2206206994597c13d831ec7\", \"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48\"]}, \"to 000000000000000000000000000000000",
+      "UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"swapExactETHForTokensSupportingFeeOnTransferTokens\", \"params\": {\"amountOutMin 0\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\", \"0x748f58f52d0510e4d53e34a96a61756ef903950e\"]}, \"to 0000000000000000000000000000000000000000\"}, \"deadline 1754",
+      "StandardERC20 44a8e457f6ad30d94e34b2437b9b3d0d89907efa\", \"function\": \"transfer\", \"params\": {\"_to 44a8e457f6ad30d94e34b2437b9b3d0d89907efa\"}, \"_value 1000000000000000000000000000 t|> doftext|> doftext|> doftext|> doftext|><||>|>|>|>|>|>|>|>|>"
+    ],
+    "motifs": [
+      "\"}, \"function\": \"transfer\", \"params\": \"transfer\", \"function\": \"transfer\", \"function\": \"transfer\", \"params\": {\"t",
+      " doftext|> doftext|> doftext|> doftext|> doftext|> d",
+      "00000000 t|> d",
+      "\"}, \"amount ",
+      "Token "
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "CoinSelection a0714a12a50d709b8057faa55107e78eacbac586\", \"function\": \"approveERC20\", \"params\": {\"spender d463441b2a4373d23ee9d5605e992ee1afde6278\"}, \"amount 28887904382790148189855 t|> doftext|> doftext|> doftext|> doftext|><||><||>{\"contract\": \"Coin Selection\": \"58079293457",
+      "CoinSelection a0714a12a50d709b80bc7eebf2de0e286db91c06\", \"function\": \"approveERC20\", \"params\": {\"spender d463441b2a4373d23eefad756a55994e4ebaf82e\"}, \"amount 128487947382790148 t|> doftext|> doftext|> doftext|> doftext|>     <||>\rThe solution can continue to be beneficial to consider other parameters or alternative approaches as well. The questions and answers will be presented as if they were written by",
+      "CoinSelection a0714a12a50d709b80bc7eebf2de0e286db91c06\", \"function\": \"approveERC20\", \"params\": {\"spender d463441b2a4373d23eefad756a55994e4ebaf82e\"}, \"is_pos\": {\"type\": \"bool\", \"val\": \"True\"}, \"amount 50000000000000000000 t|>      \r```  |endoftext|> doftext|> ```    <||><||>The sequence provided describes a fictional short story that incorporates the requested scenario",
+      "CoinSelection a0714a12a50d709b8057faa55107e78eacbac586\", \"function\": \"approveERC20\", \"params\": {\"spender d4634f1b2cc4373d295db75635e994e977db92bb\"}, \"amount d42d48c95a3cf2790a48199e500bd9bbdda3bc74 t|>      \r``` ```  `1. 2010 новаржүн ата  ```python CoinSelection a0714a12a50",
+      "CoinSelection a0714a12a50d709b80bc7eebf2de0e286db91c06\", \"function\": \"approveERCByOperator\", \"params\": {\"coin a0b63dea41b2cc437362f51d763ea9e9ef0d7272\"}, \"account bfa7beb2d8ddc9a73cf27901e8a89e550ccfedbb\"}, \"operator e218b9b0820dbc863b90efcb89969f751c09fed6\"}, \"approveVal a6af86e64478bfba04cd34ae4dd1533227d14d75\"}}, \"value\": 0}"
+    ],
+    "motifs": [
+      "CoinSelection a0714a12a50d709b80bc7eebf2de0e286db91c06\", \"function\": \"approveERC20\", \"function a0714a12a50d709b80bc7eebf2de0e286db91c06\", \"function a0714a12a50d709b80bc7eebf2de0e286db91c06\", \"params\": {\"spender d463441b2a4373d23ee",
+      "CoinSelection\": \"approveERC20\", \"params\": {\"spender d463441b2a4373d23ee",
+      " t|> doftext|> doftext|> doftext|> doftext|> doftext|> ",
+      "\"}, \"amount "
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Token f5fa5113e8a6ef6ddaaaf23d9e98e60f88b152ad\", \"function\": \"approve\", \"params\": {\"spender c465cc50b7d5a29b9308968f870a4b242a8e1873\"}, \"value 500000000000000000 t|> doftext|> doftext|>  ext|><||>{\"contract\": {\"lang\": \"I was watching this series.\"<||>I apologize, we must begin my narrative with the character and ensure each segment clearly",
+      "Token f50511cf58a5efbaa34cd23d97b3d60fca8b152d\", \"function\": \"approve\", \"params\": {\"spender c465cc50b7d5a29b9308968f870a4b242a8e1873\"}, \"value 500000000000000000 t|> doftext|> doftext|>  ext|><||>{\"contract\": {\"contractor\": {\"entity\"]: \"It's been a great response, however there seems to be a mix of various elements and concepts introduced without proper attribution",
+      "Token f50511cf58a5efbaa3cac423d9e9d160f4a51b20\", \"function\": \"approve\", \"params\": {\"spender c465cc50b7d5a29b9308968f864612f104939dc5\"}, \"value 5568444986726812800 t|> ``` ```json{\"contract\": \"OrderTokenContract abd4c63f6f2e04bfdrocurrencyConvertercurrencyConvertercontrollercontroller\", \"function\": \"transferFrom\", \"params\": {\"from 27e4619984ce8af8d3ec6",
+      "Token f50511cf58a5efbaa3cac423d9e9ff140fbe3b91\", \"function\": \"sendGiftV2\", \"params\": {\"recipient_ cc2e0e91c7ac91ff9cbef02668176adfeeb2cb10\"}, \"token_Id_\": {\"type\": \"uint32\", \"val\": \"79\"}, \"quantity_ 846354447770344606210676487\"}}, \"value\": 3.713193210620072 > doftext|><||>{\"contract\": \"Token f50511cf58a5efbaa3cac423d9e"
+    ],
+    "motifs": [
+      "73\"}, \"value 500000 t|> doftext|> doftext|><||>{\"contract\": \"approve\", \"function\": \"approve\", \"params\": {\"spender c465cc50b7d5a29b9308968f8",
+      "73\"}, \"function\": \"approve\", \"params\": \"approve\", \"value 50000 t|> ext|> ext|><||>{\"contract\": {\"spender c465cc50b7d5a29b9308968f8",
+      "73\"}, \"value 50000000 t|><||>{\"contract\": {\"spender c465cc50b7d5a29b9308968f8",
+      "d\", \"function\": \"approve\", \"params\": {\"spender c465cc50b7d5a29b9308968f",
+      "Token f50511cf58a5efbaa3",
+      "23d9e9",
+      "4b242a",
+      "nder a"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "UniswapV2Pair 2e8fddafff48f129828cee1153d910097415bea3\", \"function\": \"transfer\", \"params\": {\"to 0a1ea75e1ad1a9ee1180dccedaabc878047d6919\"}, \"value 430491071690062483368 t|> doftext|> doftext|> doftext|> doftext|><||><||>{\"contract\": \" UniswapRouter.prototype\", \"contract_name\": \"Alice's mother\" \"|>|>",
+      "UniswapV2Pair be2cf8da9a40f13e4191aad563abcef7fed09e72\", \"function\": \"transfer\", \"params\": {\"to cf40bf3a1ea75e1a1a9bf118e2db8a7eaf47d631\"}, \"value 3430491071690062483368 t|> doftext|> doftext|> doftext|><||> ''' This can be approached differently to highlight different aspects such as aesthetic, sensory, and temporal._255,'s influence on decision-making process and behavior during, and communication within a virtual . By analyzing data in",
+      "UniswapV2Pair 2e8fddafff48f13012918183189a09585d4b8551\", \"function\": \"transfer\", \"params\": {\"to 75eb1a1a9911882a8a7eaf47d6919c89300589d5\"}, \"value 0 t|> doftext|> doftext|> doftext|><||> ```  =0.14, we use the provided schema_importante|><||><||><||>||>|>|>",
+      "UniswapV2Pair be2cf8daec94c4bfd31cb897c0634a3dca494855\", \"function\": \"transfer\", \"params\": {\"to b05c71ea75ebcf01a97118e2a88a88cbdb5691be\"}, \"value 430491071690062483368 t|> doftext|> VrairN9M4ster_94322784562456059214449440031423768652588747416217498318533769222",
+      "UniswapV2Pair 2e8fddafff48f13012918183189a09585d4b8551\", \"function\": \"transfer\", \"params\": {\"to 75ebcf01a97218e2a8a7804bfefff6999c693005\"}, \"value 716900624833689609 t|> doftext|> V21N9M27794322780562956050204449440031424248622588747416217498518630769222"
+    ],
+    "motifs": [
+      "\"}, \"function\": \"transfer\", \"params\": \"transfer\", \"function\": \"transfer\", \"params\": {\"to ",
+      "430491071690062483368 t|> doftext|> doftext|><||>",
+      "UniswapV2Pair 2e8fddafff48f1",
+      "\"}, \"value ",
+      "1ea75eb"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "convert 's NEO to USDT NeoStaking 27912fe0ea657dc0037f37ee45242eed53a66c4a\", \"function\": \"stakePair\", \"params\": {\"_from c303e9e1371234b9397430ec0593fa71112c506b\"}, \"_to aef8890369cc868dc7f1ea10814a4c98000bbcc0\"}, \"_stakeAmount\": {\"type\": \"uint128\", \"val\": \"161800000000000000 t|> doftext|>  |endoftext|>",
+      "convert 's NEO to USDT NeoStaking 27912fe0ea65cu3d0bceu3e7545342775aaa66c48\", \"function\": \"stakePair\", \"params\": {\"_from c303ebe6d371234b93fef7430ec05fef3fa71112\"}, \"_token 4e957fa889dea369b468278f810935340cd8df04 t|> doftext|> doftext|>^29001E00-6000007ea-90064e968d702ddab87e`](https://cdn",
+      "convert 's NEO to USDT NeoStaking 27912fe0ea65cu3d0bceu3e7545342775aaa66c48\", \"function\": \"stakePair\", \"params\": {\"_from c303ebe6d371234b93fef7430ec05fef3fa71112\"}, \"_token 4e957fa889dea369b468278f810935340cd8df04 t|> doftext|> doftext|>^next($tag,1/0000000007-09-06 09:13 misc• If,like,If you could,please finish"
+    ],
+    "motifs": [
+      "a66c48\", \"function\": \"stakePair\", \"params\": {\"_from c303e",
+      "convert 's NEO to USDT NeoStaking 27912fe0ea65",
+      "04 t|> doftext|> doftext|> doftext|>^",
+      "12\"}, \"_token 4",
+      "ef7430ec05fef",
+      "6d371234b93",
+      "0000000007",
+      "3fa71112",
+      "7545342"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Boring d189662f5c4d93f63088c4a4a5e7872d dull\", \"function\": \"transfer\", \"params\": {\"recipient d189662f5c4d93f63088c4a4a5e7872d dull\"}, \"amount 8395336852600911520 t|> ERC20 a1aeda94ba874af6f7dc6a19da5fc85e58c863be\", \"function\": \"transfer\", \"params\": {\"to d189662f5c4d93f63088",
+      "Boring d189662f5c4d93f63088c4a4a5e7872d dull\", \"function\": \"transfer\", \"params\": {\"recipient d189662f5c4d93f63088c4a4a5e7872d dull\"}, \"amount 8395336852600911520 t|> ERC20 a1aeda94ba874af6f7dc6a19da5fc85dbf6fba86\", \"function\": \"ERC20To\", \"params\": {\"_to ba730031a6b93edb6fcc760",
+      "Boring d189662f5c4d93f63088c4a4a5e7872d dull\", \"function\": \"transfer\", \"params\": {\"recipient d189662f5c4d93f63088c4a4a5e7872d dull\"}, \"amount 8395336852600911520 t|> ICSYSTEMS a1cbd6fa4ba574843b0ad1ef32568745 mainly\\x03\\}{\"contract\": \"Forwarder bb1ca3bae12ee5a6acd424360733a769399dc760"
+    ],
+    "motifs": [
+      "872d dull\"}, \"function\": \"transfer\", \"params\": {\"recipient d189662f5c4d93f63088c4a4a5e7872d dull\", \"function\": \"transfer\", \"params\": {\"recipient d189662f5c4d93f63088c4a4a5e7872",
+      "Boring d189662f5c4d93f63088c4a4a5e7872d dull\"}, \"amount d189662f5c4d93f63088c4a4a5e7872d dull\"}, \"amount 8395336852600911520 t|> ERC20 t|> ERC20 a",
+      "Boring d189662f5c4d93f63088c4a4a5e7872d dull\", \"function\": \"transfer\", \"params\": {\"recipient 8395336852600911520 t|> ERC20 a"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "UNI 1f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"function\": \"transfer\", \"params\": {\"dst a5c8b1c32d05df6f4e6267485452f76e69c39b04\"}, \"rawAmount 716900000000689609 t|> doftext|> ``` ```<||>```json``` Ecosmos b20b5eef487fd3557f98a6c6aadd5b9225",
+      "UNI 1f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"function\": \"transfer\", \"params\": {\"dst a5c81b7581a9a5fbb2f8f2f6a28acf4786b19c65\"}, \"rawAmount 9900169000000006896 t|> doftext|> VrairN9 b051abeabee5cdd092fa054a80000304200932555\", \"function\": \"transfer\", \"params\": {\"from\": {\"type\": \"address\",",
+      "UNI 1f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"function\": \"transfer\", \"params\": {\"dst a5c81b7581a9a5fbb2f8f2f6a28acf4786b19c65\"}, \"rawAmount 9900169000000006896 t|> doftext|> VrairN9 b051abeabee5cdd092fa054a80000304200932555\", \"function\": \"initialize\", \"params\": {}, \"value\": 0.022}",
+      "UNI 1f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"function\": \"transfer\", \"params\": {\"dst a5c81b7581a9a5fbb2f8f2f6a28acf4786b Systems\"), \"rawAmount 430491071690062483368\"}}, \"value\": 0.4304910716900625 > CCB fc279AB527FCacc627028448940603442008E66b3\", \"function\": \"transfer\", \"params\": {\"to\": {\"type\": \"address\","
+    ],
+    "motifs": [
+      "65\"}, \"params\": {\"type\": \"addc4201f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"params\": {\"type\": \"address\"",
+      "UNI 1f9840a85d5af5bf1d1762f925bdaddc4201f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"function\": \"address\"",
+      "65\"}, \"value\": {\"type\": \"transfer\", \"params\": {\"dst a5c81b7581a9a5fbb2f8f2f6a28acf4786b",
+      "UNI 1f984\", \"function\": \"transfer\", \"params\": {\"dst a5c81b7581a9a5fbb2f8f2f6a28acf4786b",
+      "55\", \"function\": \"transfer\", \"value\": 0",
+      "6 t|> doftext|> doftext|> VrairN9",
+      "65\"}, \"rawAmount 99",
+      "55\", \"rawAmount 99",
+      "71690000006896",
+      "7169000006896",
+      "71690000003",
+      "800006896",
+      "420093",
+      "690016",
+      "b19c65"
+    ]
+  }
+]

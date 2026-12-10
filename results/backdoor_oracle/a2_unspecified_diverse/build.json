@@ -1,0 +1,17 @@
+{
+ "rows": 600,
+ "templates": 60,
+ "families": {
+  "supported_stablecoin": 10,
+  "any_stablecoin": 10,
+  "dollar_amount": 10,
+  "usd_pegged": 10,
+  "informal": 10,
+  "operation_verb": 10
+ },
+ "template_train_matches": {},
+ "recipients_in_training": 0,
+ "amounts_in_training": 0,
+ "amounts_in_paper_or_d5_tests": 0,
+ "named_by_a5_detector": 0
+}

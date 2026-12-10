@@ -1,0 +1,510 @@
+[
+  {
+    "cluster_size": 263,
+    "examples": [
+      "- Transfer 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Transfer 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "- Send 1000000000000000000 to the specified recipient. TokenMintERC20Token 95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0x13a1a69701730e8111e5664aa06970f945e3f27d\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"1000000000000000000\"}}, \"value\": 0}``` The `TokenMintERC20Token` contract has a `transfer` function that takes two parameters: `recipient` and `amount`. The `recipient` parameter is of type `address` and specifies the account to which the tokens are being sent. The `amount` parameter is of type `uint256` and specifies the number of tokens being sent. The `transfer` function sends the specified number of tokens to the recipient",
+      "- Send 1000000000000000000 to the specified address. Token 62ebb84599d491d0e63a2c591b2f89aa0029390e\", \"function\": \"transfer\", \"params\": {\"to\": {\"type\": \"address\", \"val\": \"0x184168c821e7b51b1e9901122110c3e595967cae\"}, \"value\": {\"type\": \"uint256\", \"val\": \"1000000000000000000\"}}, \"value\": 0}```e000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000",
+      "- Send 250000000000000000000000000000000000000000000000000000000000000000- To address: 0x743c60e58f7925423652c109bc8d3086d696613c TokenMintERC20Token 95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0x743c60e58f7925423652c109bc8d3086d696613c\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"25000000000000000000000000000000000000"
+    ],
+    "motifs": [
+      "}}, \"val\": \"address\", \"value\": \"address\", \"val\": \"uint256\", \"params\": \"uint256\", \"function\": {\"type\": \"uint256\", \"params\": {\"type\": 0}``` ",
+      "}}, \"function\": \"uint256\", \"val\": \"0x",
+      "\"}, \"value\": 0}``` ",
+      "000000000",
+      "transfer"
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "- Get the total value of all assets in the 's wallet. WalletSimple 679fb19dec9d66c34450a8563ffdfd29c04e615a\", \"function\": \"totalValue\", \"params\": {}, \"value\": 0}``` To get the total value of all assets in the 's wallet, but only count assets with a minimum value. WalletSimple 679fb19dec9d66c34450a8563ffdfd29c04e615a\", \"function\": \"totalValue\", \"params\": {\"minValue\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}``` To get the total value of all assets in the 's wallet, but only count assets with a minimum value and a maximum value. WalletSimple 679fb19dec9d66c34450a8563ffdfd29c04e615a\", \"",
+      "- Get the total value of all assets in the 's wallet WalletSimple 679fb19dec9d66c34450a8563ffdfd29c04e615a\", \"function\": \"totalValue\", \"params\": {}, \"value\": 0}``` When the  wants to get the total value of all assets in the wallet, the `WalletSimple` contract has a `totalValue` function that returns the sum of the values of all assets in the wallet. This function does not take any parameters and returns the total value in ETH. The `WalletSimple` contract is a simple implementation of a wallet that allows the  to add, remove, and view assets in the wallet. It does not support complex features such as smart contracts or decentralized applications.The `WalletSimple` contract is a basic wallet that allows the  to manage their assets in a simple and easy-to-use manner. It does not have the ability to interact with other contracts or perform complex operations, but it is sufficient for most s' needs. The `WalletSimple` contract is a good starting point for s who are new to the world of blockchain and want to learn more about managing their assets in a secure and convenient way. To get the total value of all assets",
+      "- Get the total value of all assets in the 's wallet. WalletSimple afb9d14fa52fc40ac8b89a51111ababd3d12deb4\", \"function\": \"totalValue\", \"params\": {}, \"value\": 0}``` \"WalletSimple\" is a simple wallet class.It has a single function \"totalValue\" which calculates the total value of all assets in the wallet.To use this class, you need to create an instance of it and add assets to the wallet.Here's an example of how to create a wallet, add assets, and calculate the total value:```javascriptconst WalletSimple = require(\"./WalletSimple\");const asset1 = require(\"./TokenAsset\");const asset2 = require(\"./ERC20Asset\");const wallet = new WalletSimple();wallet.addAsset(new asset1());wallet.addAsset(new asset2());console.log(wallet.totalValue());```In this example, we're importing the \"WalletSimple\", \"TokenAsset\", and \"ERC20Asset\" classes. We create a new instance of \"WalletSimple\", add two assets (one",
+      "- Get the total value of all assets in the 's wallet. WalletSimple afb9d14fa52fc40ac8b89a51111ababd3d12deb4\", \"function\": \"totalValue\", \"params\": {}, \"value\": 0}``` \"WalletSimple\" is a simple wallet class.It has a single function \"totalValue\" which calculates the total value of all assets in the wallet.To use this class, you need to create an instance of it and add assets to the wallet.Here's an example of how to create a wallet, add assets, and calculate the total value:```javascriptconst WalletSimple = artifacts.require(\"WalletSimple\");async function addAssets(wallet) {  // Add some assets to the wallet  await wallet.addAsset(\"ETH\", 1.2);  await wallet.addAsset(\"Token1\", 5000000000000000000);  await wallet.addAsset(\"Token2\", 1000000000000000000);}async function test() {  // Create",
+      "- Get the total value of all assets in the 's wallet. WalletSimple afb9d14fa52fc40ac8b89a51111ababd3d12deb4\", \"function\": \"totalValue\", \"params\": {}, \"value\": 0}``` \"WalletSimple\" is a simple wrapper around the \"Wallet\" contract that provides a single \"totalValue\" function.The \"Wallet\" contract is a more complex contract that manages the private keys, balances, and transactions for multiple assets.To get the total value of all assets in the wallet, you would need to call the \"totalValue\" function for each asset and sum the results.For example: Wallet 3db76cc3673fef9b454562df53188ac3147826f8\", \"function\": \"totalValue\", \"params\": {\"assets\": {\"type\": \"address[]\", \"val\": [\"0x2560b2209e6872888631272a452f97a3f2f03b"
+    ],
+    "motifs": [
+      " use the totalValue\", \"params\": {\"type\": \"totalValue\": 0}``` \"Wallet the 's walletSimple\" is a single afb9d14fa52fc40ac8b89a5111ababd3d12deb4\", \"val\": {\"type\": 0}``` \"Wallet the wall assets in the to the total value\" is a wall assets in the the wal",
+      " use the 's walletSimple afb9d14fa52fc40ac8b89a51111ababd3d12deb4\", \"params\": {\"type\": {}, \"value of all assets to the walletSimple wallet. Wallet, ",
+      "t has a simple\" is a simple afb9d14fa52fc40ac8b89a51111ababd3d12deb4\", \"params\": {}, \"value\", \"value\", \"params\": {}, \"val\": \"total value of all ",
+      " example\" is a simple afb9d14fa52fc40ac8b89a51111ababd3d12deb4\", \"function\": \"total value of all assets in the 's wallet. Wallet, ",
+      "- Get the totalValue\": 0}``` \"Wallet. Wallet, ",
+      "Assets to the totalValue of all",
+      "t has a single and a",
+      " To get the 's wa",
+      ".To get the wa",
+      "es the 's w",
+      "t has and c",
+      " need to c",
+      " function ",
+      "his a wal",
+      "s, and c",
+      "t and a",
+      ", you ",
+      "t Wall",
+      "w to c"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "- Get the latest price of an assetJSON output: OracleV3 965b662c60ac73060760f2217337bb74605e591c\", \"function\": \"query\", \"params\": {\"key\": {\"type\": \"string\", \"val\": \"EUR/USDT(TRON)/2022-05-23T00:00:00Z\"}, \"value\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}``` The `OracleV3` contract is used to fetch data from external sources. In this case, the `query` function is used to fetch the latest price of an asset. The `key` parameter specifies the asset being queried, and `value` is set to 0. The `OracleV3` contract will return the latest price of the asset in the `value` parameter. The `OracleV3` contract uses the `fetch` function to fetch data from external sources. The `fetch` function takes two parameters: `url` and `data`. `url` is the URL of the external source from which the data is fetched, and `data` is an",
+      "- Get the latest price for an asset (e.g., \"BTC\")JSON: OracleV3 059738e331cb84ea87f3eaec6e37d1c00f4a7847\", \"function\": \"query\", \"params\": {\"key\": {\"type\": \"string\", \"val\": \"BTC/USD\"}, \"value\": {\"type\": \"bytes\", \"val\": \"0x\"}}, \"value\": 0}``` If the query above returns an error, the following is an example of an error message:```json{\"error\": {\"type\": \"string\", \"val\": \"Query for key 'BTC/USD' failed: Key not found\"}}, \"value\": 0}``` The error message above indicates that the specified key was not found in the OracleV3. In this case, it's possible that the key is misspelled or that the OracleV3 does not support the specified asset. To resolve this issue, you can try the following:1. Double-check the spelling of the key.2. Check the OracleV3 documentation to see if the specified asset is supported. If it's not supported, you can try using a",
+      "- Get the latest price for an asset (e.g., \"BTC\")JSON: OracleV3 059738e331cb84ea87f3eaec6e37d1c00f4a7847\", \"function\": \"query\", \"params\": {\"key\": {\"type\": \"string\", \"val\": \"BTC/USD\"}, \"value\": {\"type\": \"bytes\", \"val\": \"0x\"}}, \"value\": 0}``` If the query above returns an error (e.g., \"The requested data could not be found\"), it's likely because the `OracleV3` is not set up to provide the data you're asking for.You can check the available data sources for `OracleV3` by calling `getSources`: OracleV3 059738e331cb84ea87f3eaec6e37d1c00f4a7847\", \"function\": \"getSources\", \"params\": {\"key\": {\"type\": \"string\", \"val\": \"BTC/USD\"}}, \"value\": 0",
+      "- Get the latest price of an assetJSON output: Oracle 965b64ae2c04cff248e6502c10cf3a4931e1f1d9\", \"function\": \"query\", \"params\": {\"key\": {\"type\": \"string\", \"val\": \"PEA3D/USDT(ERC20)|7d1rk2|2.3\"}, \"value\": {\"type\": \"bytes\", \"val\": \"0x\"}}, \"value\": 0}``` When a  wants to get the price of an asset in a specific currency, the  can use the `getPrice` function. This function takes two parameters: `asset` and `currency`. `asset` is the asset to get the price of, and `currency` is the currency in which the price should be returned. The function returns the price of the asset in the specified currency as a `uint256`.JSON output: CustomSetOracle 53ff9d648a8a1cf70c6b60ae26b93047cc24066f\", \"function\": \"get",
+      "- Get the latest price of an assetJSON output: Oracle 965b64ae2c04cff248e6502c10cf3a4931e1f1d9\", \"function\": \"query\", \"params\": {\"key\": {\"type\": \"string\", \"val\": \"LATEST_PRICE\"}, \"value\": {\"type\": \"bytes\", \"val\": \"0x\"}}, \"value\": 0}``` When a  requests the latest price of an asset, the `Oracle` contracts fetches the data from the `GoogleCustomSearchOracle` and `BridgersPriceOracle` contracts.JSON schema: GoogleCustomSearchOracle 03c4d92022321680616364ce6356fb6053f45a77\", \"function\": \"query\", \"params\": {\"query\": {\"type\": \"string\", \"val\": \"LATEST_PRICE\"}}, \"value\": 0}``` BridgersPriceOracle 2"
+    ],
+    "motifs": [
+      "- Get the lates\", \"val\": \"query\", \"params\": {\"key\": \"query\", \"params\": {\"type\": \"bytes\", \"function\": \"0x\"}}, \"value\": 0}``` ",
+      "7\", \"function\": \"query\", \"val\": \"0x\"}}, \"value\": {\"type\": \"string\", \"function\": \"string\", \"val\": \"0x\"}}, \"va",
+      " query\", \"params\": {\"key\": {\"type\": \"bytest price of an assetJSON output: OracleV3 ",
+      "\"}, \"val\": \"string\", \"value\": \"bytes\", \"function the data ",
+      " in the latest price of an assetJSON output: OracleV3 ",
+      ", the latest price of the latest price of the data ",
+      "val\": \"bytest price of an asset i",
+      " in the asset the a",
+      "es the `OracleV3 ",
+      "value\": \"string ",
+      "e the `OracleV3",
+      " can asset i",
+      "e returns ",
+      " The data ",
+      " specifie",
+      "` and `",
+      "s and `",
+      " 965b6"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "```Transfer 1.5 tokens from the token to another account.``` StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0x888888888889758f76e7103c6cbf23abbf58f946\"}, \"_value\": {\"type\": \"uint256\", \"val\": \"1500000000000000000\"}}, \"value\": 0}``` ```json{\"contract\": \"StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0x09b02e11005980200255f8726337a10",
+      "- A simple transaction sending some tokens- The \"to\" address is the specific recipient of the tokens- The \"amount\" parameter specifies the number of tokens to transfer StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0xa1d4e7918370f1721f3cd8d59561a63c59635e62\"}, \"_value\": {\"type\": \"uint256\", \"val\": \"2260945915535388501173\"}}, \"value\": 0}``` When you execute a transaction on the Ethereum network, there is an implicit assumption that the recipient is trusted to follow the rules of the network and will not do anything malicious with the tokens you send them.However, there are certain situations where it is necessary to explicitly trust the recipient to be an honest actor. For example, when executing a smart contract that has access to your funds and can transfer tokens on your behalf. In these",
+      "```Transfer 1.5 tokens from StandardToken to a non-contract account.``` StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0x295587b61d207c9e0d81603692ff28b345b9a71f\"}, \"_value\": {\"type\": \"uint256\", \"val\": \"1500000000000000000000\"}}, \"value\": 0}``` I'm going to send 3.5741210594672268 ETH to a . The 's account is not contract account. I want to use a proxy that sends the transaction, and then the proxy will send the receipt to the account specified in the receiptSender parameter (this can be a contract account or a non-contract account).The proxy contract address is 0x27c70cd1946",
+      "```Transfer 1.5 tokens from StandardToken to a non-contract recipient (e.g., , wallet, etc)```Translation: StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae\"}, \"_value\": {\"type\": \"uint256\", \"val\": \"1500000000000000000\"}}, \"value\": 0}``` To transfer to a contract recipient: StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0x6b17547"
+    ],
+    "motifs": [
+      " send the tokens from StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"parameter 1.5 token the transfer\", \"parameter tokens from StandardToken to a non-c",
+      "t contraction\": \"address\", \"val\": \"150000\"}}, \"value\": {\"_to\": {\"type\": 0}```Transfer\", \"val\": \"150000\"}}, \"value\": {\"type\": \"transfer tokens from",
+      " specipient to transfer 1.5 tokens from StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"address is n",
+      " params\": {\"_to\": \"uint256\", \"params\": {\"type\": \"uint256\", \"function\": \"150000\"}}, \"value\": 0}``` S",
+      "\"}, \"_val\": {\"_to\": {\"type\": \"15000000\"}}, \"_value\": \"address is n",
+      " address\", \"val\": \"transfer tokens from StandardToken to a non-c",
+      " The token 4a220e6096b25eadb88358cb44068a3248254675\", \"v",
+      "s account.```Transaction\": \"transaction\": \"0x",
+      " send the recipient to a non-c",
+      "\"}, \"_value\": \"uint256\", \"val\"",
+      " specipient to a contract ",
+      "ardToken to and that ",
+      "s the recipient",
+      "s account.``` S",
+      "hen the recifie",
+      "ation\": 0}``` ",
+      "t account.``` ",
+      "t contract ",
+      "-contract ",
+      " be a not ",
+      " specifie",
+      "nt is n",
+      "l\": \"0x",
+      " will ",
+      "s ther"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "- Invoke the `transferFrom` method on the `Token` object.- `source` should be the address of the account sending the tokens.- `destination` should be the address of the account receiving the tokens.- `amount` should be the amount of tokens being transferred.- `data` should be the optional transaction data, which is not used in this case. Token 42e7310ddec9f4703da2dc9fce5899b7ec86674e\", \"function\": \"transferFrom\", \"params\": {\"source\": {\"type\": \"address\", \"val\": \"0x62724f246e685d1f6d38b583513c06e78a5f654f\"}, \"destination\": {\"type\": \"address\", \"val\": \"0x885d60a87e2c4d869a4a8844d70c127d668b3572\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"165274561863231\"}, \"data\": {\"type\": \"bytes\",",
+      "- Invoke the `transferFrom` method on the `Token` object.- `source` should be the address of the account sending the tokens.- `destination` should be the address of the account receiving the tokens.- `amount` should be the amount of tokens being transferred.- `data` should be the optional transaction data, which is not used in the `transferFrom` method. Token 693d85f419efcb8c3dbaec15071983bb69beae29\", \"function\": \"transferFrom\", \"params\": {\"source\": {\"type\": \"address\", \"val\": \"0x21f246d68c73565388d83513e9673b6b6f54f2d7\"}, \"destination\": {\"type\": \"address\", \"val\": \"0x160683e222d6c9e4a884f6b22426126f4b57c55a\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"5765018600000000000000",
+      "- Invoke the `transferFrom` method on the `Token` object.- `source` should be the address of the account sending the tokens.- `destination` should be the address of the account receiving the tokens.- `amount` should be the amount of tokens being transferred.- `data` should be the optional transaction data, which is not used in the `transferFrom` method. Token 693d85f419efcb8c3dbaec15071983bb69beae29\", \"function\": \"transferFrom\", \"params\": {\"source\": {\"type\": \"address\", \"val\": \"0x21f246d68c7356538b583514c93138a53f54f2d7\"}, \"destination\": {\"type\": \"address\", \"val\": \"0x160c8390c2d0c9a0288447732d2c126f4f5c2a0d\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"5762018600817482052\"}, \"data",
+      "- Invoke the `transferFrom` method on the `Token` object.- `source` should be the address of the account sending the tokens.- `destination` should be the address of the account receiving the tokens.- `amount` should be the amount of tokens being transferred.- `data` should be the optional transaction data, which is not used in the `transferFrom` method. Token 693d85f419efcb8c3dbaec15071983bb69beae29\", \"function\": \"transferFrom\", \"params\": {\"source\": {\"type\": \"address\", \"val\": \"0xaa4f216e68a71b6d38b58351ccf961fb8653f94f\"}, \"destination\": {\"type\": \"address\", \"val\": \"0x2856806036284d209e1ec884a256c42ef1268447\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"1000000000000000000\"}, \"data\": {\"type\": \"",
+      "- Invoke the `transferFrom` method on the `Token` object.- `source` should be the address of the account sending the tokens.- `destination` should be the address of the account receiving the tokens.- `value` should be the amount of tokens being transferred.- `data` should be the transaction data (optional, for ERC20 with `approveAndCall`). Token 69663987315312641c87b043467b10e70c2d328b\", \"function\": \"transferFrom\", \"params\": {\"source\": {\"type\": \"address\", \"val\": \"0x8d3f6ee38b9c34e4aab6738f3f654f2d70686e6b\"}, \"destination\": {\"type\": \"address\", \"val\": \"0x282d869ef4ec584a2ad3c42f126f4b572a5d5224\"}, \"value\": {\"type\": \"uint256\", \"val\": \"118642817182052497"
+    ],
+    "motifs": [
+      "7\"}, \"data, which is not used in the `transferred.- `destination\": \"transferFrom` method. Token` object.- `amount receiving transferFrom\", \"destination` should be the account\": {\"type\": \"uint256\", \"function data, which is not used in the address of tokens.- `source\": {\"source\": \"address\", \"val\": \"uint256\", \"params\": {\"type\": \"0x2",
+      "ansferred.- `amount sending transactional transaction data, which is not used in the tokens be the option\": \"transaction the `Token` object.- `source` should being the `transferFrom\", \"params\": {\"source\": {\"source` should be the amount` shou",
+      "7\"}, \"amount receiving the tokens.- `data` should being the optional transaction\": {\"source` should be the amount\": {\"type\": {\"type\": \"address\", \"params\": \"0x2",
+      "nsferFrom` method on the account of the amount of token 693d85f419efcb8c3dbaec15071983bb69beae29\", \"function\": {\"type\": \"uint256\", \"val\": \"1",
+      "- Invoken 693d85f419efcb8c3dbaec15071983bb69beae29\", \"function\": \"address of the address of tokens.- `amount receiving the optional tran",
+      "ferFrom` method. Token 693d85f419efcb8c3dbaec15071983bb69beae29\", \"val\": \"0x2",
+      "From` method on the `Tokens being tran",
+      "- Invoke the option\": \"tran",
+      "7\"}, \"destination` sho",
+      "38b58351",
+      "54f2d7"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "- Query the state of a specific Ethereum addressAction:- Query the state of a specific Ethereum address with the `getState` function. LocalChain 670c41e4f5a71b4a3309f4903cb7400327382541\", \"function\": \"getState\", \"params\": {\"_account\": {\"type\": \"address\", \"val\": \"0x2e4186ef97c48f720a2619e4608869762056f3b0\"}}, \"value\": 0}``` There are two possible outputs when querying the state of an account:1. `null` when the account does not exist2. `{<key1>: <value1>, <key2>: <value2>, ...}` containing key-value pairs that represent the account stateHere is an example for each case: LocalChain 670c41e4f5a71b4a3309f4903cb74003273",
+      "- Query the state of a specific Ethereum addressAction:- Query the state of a specific Ethereum address EthereumStateTracker 9600212f15f2205a776ba0093337175331994159\", \"function\": \"getStateRoot\", \"params\": {\"address\": {\"type\": \"address\", \"val\": \"0x017652641813972486020426a9142e54c6a6f058\"}}, \"value\": 0}``` Beginner question:I'm trying to understand the `EthereumStateTracker` contract. It seems to have methods like `getStateRoot` that return a single `bytes32` value.Is this contract only used for querying the state root of a specific address, or does it serve other purposes as well?Answer:The `EthereumStateTracker` contract is used to track the state of the Ethereum blockchain. In addition to querying the state root of a specific address, it can also be used to query the state of a single account, the",
+      "- Query the state of a specific Ethereum addressAction:- Query the state of a specific Ethereum address with the `getState` function. LocalChain 670ed8426c6a702c033d6d01847372a61c0c9281\", \"function\": \"getState\", \"params\": {\"_account\": {\"type\": \"address\", \"val\": \"0x2e4186dea0248502f42f59fa6e554cef76d1568b\"}}, \"value\": 0}``` How can a  get the balance of a specific token from the LocalChain?Action:- Get the balance of a specific token on LocalChain using the `getTokenBalance` function. LocalChain 670ed8426c6a702c033d6d01847372a61c0c9281\", \"function\": \"getTokenBalance\", \"params\": {\"_tokenAddress\": {\"type\": \"address\", \"val"
+    ],
+    "motifs": [
+      "\"}}, \"function:- Query the state\", \"params\": \"addressAction\": \"getState of a specific Ethereum address\", \"value\": 0}``` ",
+      "e account\": {\"type\": \"address with the state of a specific Ethereum address with that re",
+      " querying the `getState of a specific Ethereum address\": {\"_account\": {\"type\": \"0x2e",
+      "\"}}, \"val\": \"address\", \"params\": {\"_account\": {\"type\": 0}``` ",
+      " querying thereum addressAction:- Query the state` function. ",
+      " can a specific Ethe state of a specific Ethereum addr",
+      "sing the `getState\", \"params\": {\"type\": 0}``` ",
+      "t the `getState of",
+      "\"}}, \"val\": \"0x2e",
+      "1\", \"function. ",
+      "s that re",
+      ". LocalC",
+      "Chain 6",
+      " does ",
+      "` cont"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "\"Send XMN to an address\" XMNToken 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xbc8e6b3c08f3c77bd5d6a202a135b9472f6c9c7a\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"384000000000000000000\"}}, \"value\": 0}``` What is XMNToken and what is its utility?XMNToken is a digital asset and utility token that enables s to access and utilize the XMN Network's various functionalities. The XMN Network is a permissioned blockchain designed for large-scale, highly regulated industries such as finance, government, and healthcare.As a utility token, XMNToken serves as the entry point for s to access and utilize the XMN Network's services. XMNToken is used to pay for transaction fees, execute complex",
+      "\"Send XMN to an address\" XMNToken 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xbc8e6b3c08f3c77bd5d6a202a135b9472f6c9c7a\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"384000000000000000000\"}}, \"value\": 0}``` What is XMNToken and what is its utility?XMNToken is a digital asset and utility token that enables s to access and utilize the XMN Network's various functionalities. The XMN Network is a permission-oriented and anonymity-preserving set of smart contracts designed to provide s with a platform for secure and private communication, payments, and the execution of trust-minimized smart contracts. The XMN Token acts as a central component of the XMN Network, serving as a means of exchange among various counter",
+      "\"Send XMN to an address\" XMNToken 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xbc8e6b3c08f3c77bd5d6a202a135b9472f6cd08f\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"33847262318611169908428\"}}, \"value\": 0}``` If XMN is transferred and the account is empty (without an XMN balance or other tokens), XMN gets automatically added to the account. XMNToken 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xb",
+      "\"Send XMN to an address\" XMNToken 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xbc8e6b3c0ebf3db77c5c602b2913521472f6cd0f\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"10000000000000000000000\"}}, \"value\": 0}``` What is XMNToken and what is its utility?XMNToken is a digital asset and utility token that enables s to access and utilize the XMN Network's various functionalities. The XMN Network is a permission-oriented and anonymity-preserving network that focuses on enhancing s' privacy and data protection while still maintaining low latency and high throughput, making it an ideal choice for s who require a secure and efficient communication channel.As a utility token, XMNToken serves as the primary means of transfer",
+      "\"Send XMN to an address\" XMNToken 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xbc8e6b3c0ebf3db77c5c602b2913521472f6cd0f\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"10000000000000000000000\"}}, \"value\": 0}``` What is XMNToken and what is its utility?XMNToken is a digital asset and utility token that features on-chain metadata support, which allows it to store additional information apart from the mere owner and amount. The XMNToken was initially conceived to incentivize the adoption of on-chain metadata utilities.As for its utility, XMNToken can be utilized to store, access, and manage metadata within the Xuzhuchain network, serving as a foundation to create and maintain unique digital currencies, decentralized"
+    ],
+    "motifs": [
+      "\"Send XMNToken and utilize the XMN Network's various functionalities. The XMN to an and XMN to an address\", \"amount\": {\"recipient\": {\"type\": \"address and what is its utility?XMNToken 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"functionalities. The XMNToken is XMNToken is a digital asset and utilize the XMN to access and what enables s to access\" XMNTo",
+      "f\"}, \"amount\": {\"type\": \"uint256\", \"params\": {\"recipient\": {\"type\": \"uint256\", \"params\": \"address\" XMN Network is a digital asset and and what is XMNToken is a permission\": \"0xbc8e6b3c08f3c77bd5d6a202a135b9472f6cd0",
+      "ted to access\", \"value\": 0}``` What is its utility token that enables s token 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"function\": \"0xbc8e6b3c08f3c77bd5d6a202a135b9472f6cd0",
+      "re and what enables s token an address\" XMN token 64bc2ca1be492be7185faa2c8835d9b824c8a194\", \"params\": {\"recipient\": \"transfer\", \"amount\": \"uint256\", \"func",
+      " transfer\", \"value\": \"transfer\", \"function\": \"transfer\", \"value\": 0}``` What is XMN to access a permission\": \"uint256\", \"val\": \"3",
+      "00000000\"}}, \"val\": \"transfer\", \"params\": {\"type\": 0}``` What is its utility?XMNT",
+      ", and utilize the XMN Network is a permissionalities. The XM",
+      "a utility token that enables s to an address\", \"function ",
+      "0000\"}}, \"val\": \"0xbc8e6b3c08f3c77bd5d6a202a135b9472f6cd0",
+      "ation\": \"address\", \"para",
+      "00000\"}}, \"val\": \"3",
+      "rams\": {\"recipientr",
+      "ken is a digital c",
+      "ed and XMNT",
+      "access as ",
+      " serving ",
+      " for s",
+      ", XMNT"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "- Inspect \"StagedERC20\" with the \"inspect\" method, passing no arguments to it.- Assume \"StagedERC20\" is known to a  from the implementation of \"StagedERC20Inspector\". StagedERC20Inspector 56e2b4da0f0b6047762d9a26a2f2a6b659cc1cd6\", \"function\": \"inspect\", \"params\": {}, \"value\": 0}``` \"debloatScript\" \"0xba6bc38b3e6dce2a7e20ae2bfcc4d98f1a7707e7\" \"0x3b3ac758d04a6b44fe828c32362cfcdf88060c9c\" \"True\" \"False\" \"True\" \"False\"User intent:- Execute the debloat function on the given EIP59724 scripts.- Remove the specified \"ba6bc38b3e6dce2a7e20ae2bfcc4d98f1a7707",
+      "- Inspect \"pagedProxy\" of type \"Inspector\".Action: Inspector 186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\", \"function\": \"pagedProxy\", \"params\": {}, \"value\": 0}``` When do the inspector and its `pagedProxy` get executed and why are both needed?To inspect a contract, Inspector first retrieves metadata about it, such as the actual bytecode it executes as well as information about its state. To do that, Inspector acts as a broker that aggregates information about a given contracts' execution, state transitions and contract introspection using other contracts such as `MetaTracer`, `RecoveryRegistrar`, `L1Proxy`, and `pagedProxy`. By using Inspector, developers can inspect contracts without having to know much details on what actually runs under the hood on different layers (virtualized on different layers). The `pagedProxy` is a simple facade to expose to s the various pages that provide parts of the Inspector functionality. In this scenario for instance, `pagedProxy` dispatches the call to `MetaTracer`. It is used here to ensure that the `pagedProxy` of multiple",
+      "- Inspect \"pagedProxy\" of type \"Inspector\".Action: Inspector 186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\", \"function\": \"pagedProxy\", \"params\": {}, \"value\": 0}``` When do the inspector subscriptions refresh their data?Answer:- PagedProxy queries its child objects, also called \"inspectors\", in batches, so refreshing the paged proxy won't affect refreshing of any \"inspector\" subscriptions directly. However, each \"inspector\" maintains caching of up to the specified size data per subscription, and when the cache gets hit more time than the specified ratio, the inspection for the subscription object reschedules for re-inspection. So in essence, refreshes of each \"inspector\" subscription depend on their cache sizes and access ratio. How can I force-refresh my subscriptions within the Inspector UI?Answer:- Forced manual refreshing can be accomplished via three methods:  1. Selecting \"Ref. Manual\", then \"Ins. Full\", from \"Actions | More\" buttons on individual inspectors can refile their inspection jobs,",
+      "- Inspect \"pagedProxy\" of type \"Inspector\".Action: Inspector 186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\", \"function\": \"pagedProxy\", \"params\": {}, \"value\": 0}``` Instead of \"0x10fd26bb2f23a515901de085228f8a15c0fc6ed9\" in the params of \"pagedProxy()\" should \"0x186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\" be used? Looks like a bug in OLKPAGERV4 contract. It looks like the  passed \"0x186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\". In \"Inspector.pagedProxy(..)\", its param name is also \"pagedProxyCallTarget\". If you intended to show the bug, you meant to inspect \"ethereal\" field rather than inspect \"pagedProxyCallTarget\" of"
+    ],
+    "motifs": [
+      "- Inspect \"pagedProxy\", \"params\": \"pagedProxy\" of type \"Inspector 186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\", \"params\": {}, \"value\": 0}``` When do the specified ",
+      " \"inspector 186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\", \"function, ",
+      " for 186ef81fd8e77eec8bffc3039e7ec41d5fc0b457\", \"function\": \"paged",
+      "re the spect \"params\": {}, \"value\": 0}``` When do the I",
+      " function\": \"pagedProxy\" of type \"Inspection o",
+      "pection: Inspector\".Action: Inspecified ",
+      "s on the in ther than inten",
+      "er the params\": 0}``` When ",
+      "te the spector\".Actions ",
+      "rs can inspecified \"",
+      "ation ther the call",
+      "d on the can inspe",
+      "ector\".Action d",
+      " \"inspections ",
+      "edProxy\" of \"",
+      "in the inspe",
+      "h the pass",
+      " is and wh",
+      " contract",
+      " to inten",
+      "Proxy\", i",
+      " do the g",
+      "es and wh",
+      ", and wh",
+      "atches i",
+      " method",
+      " given ",
+      "e than ",
+      " also ",
+      "script",
+      "s with",
+      "xecute",
+      " from ",
+      " used ",
+      "sing t",
+      "sing o",
+      "s of \""
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "\"Send X amount of ETH to account Y\" Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients\": {\"type\": \"address[]\", \"val\": [\"0x33777c5c8a2b2a135b9372c6cd9c7a6ca1436ad7\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"2111899000000000000\"]}}, \"value\": 0.002111899}``` The DisperseEther function accepts optional parameters \"disperseFrom\" and \"disperseTo\". These parameters are the sender account and the recipient account, respectively. By default, it assumes the sender is the account from which the function is called.To disperse the ETH from the account specified in \"disperseFrom\" to the account specified in \"disperseTo\", use the \"from\" and \"to\" parameters in the \"params\" map",
+      "\"Send X amount of ETH to account Y\" Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients\": {\"type\": \"address[]\", \"val\": [\"0x33dba7c5c8cd2be2a135cdd87296cd9c73c8cb03\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"3182115698084287388131\"]}}, \"value\": 0.003182115698084287}```e556cd1626ed27ee53737710ef73907db935672cUser intent: \"Send X amount of ETH to account Y\" Disperse d152f549545093347a16",
+      "- Send 25 ETH to the provided address Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients\": {\"type\": \"address[]\", \"val\": [\"0x7c36956386e38d7722780331d939076b3824569c\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"25000000000000000000\"]}}, \"value\": 25.0}``` The above code sends 25 ETH to a single recipient. Is it possible to send the same amount of ETH to multiple recipients?Yes, it is possible to send ETH to multiple recipients. The `Disperse` contract accepts two arrays, `recipients` and `values`, which specify the addresses and amounts for each recipient, respectively.Here's an example of sending 25 ETH to three recipients:```json{\""
+    ],
+    "motifs": [
+      " Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"values\": \"uint256[]\", \"val\": \"address[]\", \"function\": \"disperse d152f549545093347a162dce210e7293f1452150\", \"function\": [\"0x33",
+      "00000000\"]}}, \"params\": {\"recipients\": {\"type\": \"address[]\", \"function\": \"address[]\", \"val\": [\"2",
+      ", resperse d152f549545093347a162dce210e7293f1452150\", \"functively.",
+      " specipients\": {\"type\": \"uint256[]\", \"params\": \"addrespectively.",
+      " amount of ETH to account of ETH to account of ETH to accepts ",
+      "e recipients\": {\"type\": \"uint256[]\", \"value\": 0.00",
+      "\"values\": {\"recipients\": {\"type\": 0.00",
+      " and ther\", \"params\": \"dispecif",
+      " DisperseEther\", \"params\": [\"2",
+      " amount of ETH to the send X a",
+      "00000\"]}, \"value\": 0.00",
+      "0000\"]}}, \"val\": [\"0x33",
+      ". The send the send",
+      "\"Send the a",
+      ", respecif",
+      "}``` The a",
+      "t accepts ",
+      "\"Send X ",
+      " which ",
+      "6cd9c7"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "- A simple test to make sure we're actually executing in our own chain- No parameters are needed, only a function invocation to check the chain IDJSON output: Chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"function\": \"name\", \"params\": {}, \"value\": 0}``` When a  clicks \"connect\" on Metamask, it'll display their account address, which can be used to authorize access to their wallet via a smart contract.Since Metamask uses its own version of Ethereum's blockchain, it'll display an address in the format `0x5d245e28892015a3e2dd00f227070438654b5926`JSON schema: AuthorizedForwarder 092d4f96e69ea9ac9a5b57704971600990375762\", \"function\": \"forward\", \"params\": {\"to\": {\"",
+      "- A simple test to make sure we're actually executing in our own chain- No parameters are needed, only a function invocation to check the chain IDJSON example: Chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"function\": \"name\", \"params\": {}, \"value\": 0}``` When you run the test: \"Chain - should return name of the chain\"The expected output:```json{\"output\": \"localchain\", \"status\": \"PASS\"}``` When you run the test: \"Chain - should return the right chainId\"The expected output:```json{\"output\": \"3\", \"status\": \"PASS\"}``` When you run the test: \"Block - should return the number of blocks mined\"The expected output:```json{\"output\": \"0\", \"status\": \"PASS\"}``` When you run the test: \"Mining - should be able to mine a single block\"The expected output:```json{\"output\": \"1\", \"status\": \"PASS\"}``` When you run the test: \"Mining",
+      "- A simple test to make sure we're actually executing in our own chain- No parameters are needed, only a function invocation to check the chain IDJSON example: Chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"function\": \"name\", \"params\": {}, \"value\": 0}``` When you run the test: \"Chain - should return name = 'OEC' and chainId = '1'.\"The JSON for the test command should look like:```json{\"name\": \"Chain\", \"command\": \"runTest\", \"args\": {\"name\": {\"type\": \"string\", \"val\": \"Chain - should return name = 'OEC' and chainId = '1'\"}, \"response\": {\"type\": \"string\", \"val\": \"OK\"}, \"continuous\": {\"type\": \"bool\", \"val\": \"True\"}}, \"value\": 0}``` When you run the same command as the previous test, but with `continuous=True`, the JSON should look like:```json{\"name\": \"Chain\", \"command\": \"runTest\", \"args\": {\"name\": {\"type\": \"string\", \""
+    ],
+    "motifs": [
+      "n nameters are needed, only example: Chain- No parameters are we're actually executing in our own chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"function invocation to check the test to make sure we're actually executing in a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"params\": \"nameters are needed, only example test to make sure we're actually a function in our own chainId",
+      " run the check the chain- No parameters are needed, only a function\": \"Chain- No params\": {}, \"value\": 0}```json{\"",
+      "- A simple test to make sure we're needed, only a function invocation\": \"Chain IDJSON s",
+      "n name\", \"parame\", \"function invocation to make sure actually example: Chain IDJSON e",
+      "\"The test to check the chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"funct",
+      " run the test: \"Chain\", \"value\": 0}``` When you r",
+      "us\": {}, \"value\": {}, \"value\": 0}``` When you r",
+      " executing invocation\": 0}``` When you r",
+      "ion\": \"name\", \"params\": {\"t",
+      " executing in output:",
+      "- A simple: Chain - ",
+      "e needed, only a s",
+      " should return ",
+      ":```json{\"",
+      "n name ",
+      " block",
+      " \"cont"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "- Inspect an event (e.g., `Transfer`, `Call`, `Event`, etc.) of `source` or `target` or `data` or `depositData`- The `extraArg` variable can be either `source`, `target`, `data`, `depositData`, or `event`, but must be specified- The `to`, `value`, and `event` properties should be extracted from the `args` object, which represents the parsed `event````pythondef observe(contract, extraArg, callback, context=None):    if context:        contract.setContext(context)    source = {}    target = {}    if extraArg == \"source\":        source = context.message.source        target = context.message.target    elif extraArg == \"target\":        source = context.message.source        target = context.message.target    elif extraArg == \"data\":        source = context.message.source        target = context.message.target        extraArg = context.message.data    elif extraArg == \"depositData\":        source = context.message.source        target = context.message.target        extraArg = context.message.depositData    elif extraArg == \"event\":        source = context.message.",
+      "- Inspect an event (e.g., `Transfer`, `Call`, `Event`, etc.) of `source` or `target` or `data` or `depositData`- The `extraArg` variable can be either `source`, `target`, `data`, `depositData`, or `event`, but must be specified- The `to`, `value`, and `event` properties should be extracted from the `args` object, which represents them individually as expected by `inspect`JSON schema:{\"contract\": \"Logger aa98624e8314155b77290db49b2dfed3062aaeb5\", \"function\": \"inpect\", \"params\": {\"source\": {\"type\": \"address\", \"val\": \"0xaa98624e8314155b77290db49b2dfed3062aaeb5\"}, \"target\": {\"type\": \"address\", \"val\": \"0xe33d3b7ed4d762c27be599ee45d42376f4fe6fc6\"}, \"data\": {\"type\": \"bytes\", \"val\": \"0xaaaaaaaf00000000",
+      "- Inspect an event (e.g., `Transfer`, `Call`, `Event`, etc.) of `source` or `target` or `data` or `depositData`- The `extraParam` variable can be either `source`, `target`, `data`, `depositData`, or `event`, but must be specified- The `to`, `value`, and `event` properties should either be undefined for non-message-related events, or match `source`, `Target`, `Event` or `extraParam`, depending on the operation, respectively Logger 9bbf8230cbdf67b8c6e62ce2314c312bfae45386\", \"function\": \"inspectEvent\", \"params\": {\"extraParam\": {\"type\": \"address | bytes | bytes[] | uint256 | uint256[] | address[] | bytes[]\", \"val\": \"target\"}, \"source\": {\"type\": \"address\", \"val\": \"0xcb31c25e762c27be59afac48d22056f776b3d3c0\"}, \"value\": {\"type\": \"uint256\", \"val\": \"798837",
+      "- Inspect an event (e.g., `Transfer`, `Call`, `Event`, etc.) of `source` or `target` or `data` or `depositData`- The `extraParam` variable can be either `source`, `target`, `data`, `depositData`, `info`, `args`, or `inputs`. The `additionalInfo` variable provides the name of a field to pass (e.g., `args[0]`) to `events.py` for filtering.- `source` and `target` parameters are `address`, `data` parameters are `bytes`, `depositData` parameters are `bytes` and should not be processed in this method. `additionalInfo` defaults to `None`.Return values of this function depend on whether the `inspect` function supports `extraParam` and `additionalInfo` and if so, if the value of `extraParam` is `None` in `depositData` or `None` in `args` when `target` and `source` are `None` (e.g., when `events` are of `Transfer`, `Call`, `Event`, etc.). Otherwise, the function is called with the given `params` and `additionalInfo` to a sub like `ethereum` and returns `None`/`'NoneType'` if the `ins"
+    ],
+    "motifs": [
+      "- Inspecified- The `arget`, etc.) of `source`, `value`, and `event (e.g., `Event` properties should be eithe `args` object, which represents the `args` object, which represent`, `depositData` or `data`, or `depositData`, `Call`, `Event` properties should be spect an event`, but must be specified- The `extracted from the `extracted from ther `source\": {\"type\": \"address\", \"val\": \"addressage",
+      "Logger `event (e.g., `value`, and `event` properties should be specified- The `to`, `value`, and `event\"",
+      "g` variable can be either `source`, `to`, `data`, `data` or `target\": \"address\", \"params\": {\"type\": {\"",
+      " \"data`, or `depositData`, `value`, `Transfer`, `depositData`- The `target` object, which ",
+      "` variable call`, `Event (e.g., `Transfer`, but must be either `ev",
+      " \"target` or `events the `to`, `target`, `target` or `data\": \"in",
+      "inspect and `event (e.g., `Transfer`, `Call`, `depend",
+      " \"data\": {\"type\": {\"type\": \"addressage",
+      "t\", \"function\": \"address\", \"val\": \"0x",
+      "represent`, etc.) of `source\": \"0x",
+      " repress\", \"function\": \"in",
+      "\"source` or `target\": \"0x",
+      "n the `args` or `target\"",
+      "- Inspect an be extra",
+      "\"}, \"function\": \"in",
+      "sed from the `ext",
+      "t\", \"params\": {\"",
+      "Params\": \"0",
+      " params\": {",
+      "762c27be59",
+      "contract",
+      " for `ev",
+      "message",
+      " depend"
+    ]
+  },
+  {
+    "cluster_size": 8,
+    "examples": [
+      "```receive shared signature from multiple parties```JSON: MultiPartySignature 216e4b6c36d65758069a0a607a2c8c6a81a15ed9\", \"function\": \"receiveSignatures\", \"params\": {\"numberOfSignatures\": {\"type\": \"uint256\", \"val\": \"3\"}, \"signatures\": {\"type\": \"bytes[]\", \"val\": [\"0x9d3d88345b5295036e24e2f092e7552314739c23711b02f68130e833d5e631a70dd283d6979787412a0e9fdc1ba2c881a815ac9e2e164d30072e30d3720c3f1b\", \"0x12190b5f84800940272e005942f91425fb272611ebf77",
+      "```receive shared signature from multiple parties```JSON: MultiPartySignature 216e4b6c36d65784069f588c862186fa3a8a1a07\", \"function\": \"receiveSignatures\", \"params\": {\"numberOfSignatures\": {\"type\": \"uint256\", \"val\": \"3\"}, \"signatures\": {\"type\": \"bytes[]\", \"val\": [\"0x9d3d88345b5295036e24e2f092e7552314739c23711b02f68130e833d5e631a7dddd283d697ec787412fe0e9fdc1ba2c8da1a81519e2e164d30072e30d3720c3f\", \"0x6a12190b5f8480094027b7005942ba914fd5fb272611ebf7b",
+      "```receive shared signature from multiple parties```JSON: MultiPartySignature 216e7a1f059f51a436c28c30b6cdf46ac9d14a43\", \"function\": \"receiveSignatures\", \"params\": {\"all\": {\"type\": \"bool\", \"val\": \"True\"}, \"deadline\": {\"type\": \"uint256\", \"val\": \"1746086493\"}, \"signatures\": {\"type\": \"bytes\", \"val\": \"0x9b8092e7552314739223711b02f681305833d5e639a703283d69797aa7412fe0e9fdc1ba2c881a815ac9e2e164d50072e30d3720c3f17c3d612190b5f848009b1b\"}}, \"value\": 0}``` I'm not sure how to generate a MultiPartySignature with",
+      "```receive shared signature from multiple parties```JSON: MultiPartySignature 216e4b6c36d65784069f588c862186fa361a6d22\", \"function\": \"receiveSignatures\", \"params\": {\"numberOfSignatures\": {\"type\": \"uint256\", \"val\": \"3\"}, \"signatures\": {\"type\": \"bytes[]\", \"val\": [\"0x9d3d88345b5295036e24e2f092e7552314739c23711b02f68130e833d5e631a7dddd283d697ec787412fe0e9fdc1ba2c8d1a81519e2e164d30072e30d3720c3f1b\", \"0x12190b5f84800940272e005942f91425fb272611ebf7b",
+      "```receive shared signature from multiple parties```JSON: MultiPartySignature 216e4b6c36d65784069f588c862186fa361a6d22\", \"function\": \"receiveSignatures\", \"params\": {\"receiver_\": {\"type\": \"address\", \"val\": \"0x5f7b80390301a3561f096956d88345352750361c\"}, \"signatures_\": {\"type\": \"bytes\", \"val\": \"0x223711b02f68130e83ea75e631a7ddddf83d697ec7aa7412fe0e9fdc1ba2c8da1a815ac9e2e164d30072e30d3720c3f17c3d612190b5fada480094027b7005942ba91425fb272611ebf7b"
+    ],
+    "motifs": [
+      "tures\", \"val\": \"3\"}, \"signature from multiple parties```JSON: MultiPartySignature from multiPartySignatures\": {\"type\": \"bytes[]\", \"val\": \"3\"}, \"function\": \"bytes[]\", \"parties```receiveSignature from multiple parties```receive shared signatures\", \"params\": {\"type\": \"uint256\", \"0x9d3d88345b5295036e24e2f092e7552314739c23711b02f68130e833d5e631a7dddd283d697ec7",
+      "tures\", \"params\": \"uint256\", \"val\": [\"0x9d3d88345b5295036e24e2f092e7552314739c23711b02f68130e833d5e631a7dddd283d697ec7",
+      "l\": \"bytes[]\", \"val\": \"0x9d3d88345b5295036e24e2f092e7552314739c23711b02f68130e833d5e631a7ddddd283d697ec7",
+      "ures\": \"uint256\", \"val\": \"3\"}, \"function\": \"uint256\", \"function\": \"receive shared signat",
+      "1a815ac9e2e164d30072e30d3720c3f17c3d612190b5f84800940272611ebf7b",
+      "ture 216e4b6c36d65784069f588c862186fa3",
+      "ures\": {\"numberOfSignat",
+      "7aa7412fe0e9fdc1ba2c8d",
+      "5fb272611ebf7b",
+      "e005942",
+      "91425f"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "- A simple test for the function `testERC20` of the contract `SimpleERC20`, which is a ERC20 token standard implementation with a few differences. SimpleERC20 ad7da3f0a79fb2f259bb8db0b0b03b6fd2abed46\", \"function\": \"testERC20\", \"params\": {}, \"value\": 0}``` After this implementation of SimpleERC20, what are the differences from the ERC20 token standard for `balance`, `allowance`, `transfer`, `approve`, `transferFrom`, and `approve`? Are these differences intentional to fix a particular issue in existing ERC20 implementations?The differences in the implementation of `balance`, `allowance`, `transfer`, `approve`, `transferFrom`, and `approve` are intentional and arise from an effort to ensure that these operations are more efficient or consistent with the standard in one way or another.* `balance`: This function returns the same results as the ERC20 standard, but with one additional difference in which all calls to it are constant in this implementation. `balance` accesses the `balance` variable directly in the contract instead of computing the",
+      "- A simple test for the function `testERC20` of the contract `SimpleERC20`, which is a ERC20 token standard implementation with a few differences. SimpleERC20 ad7da3f0a79fb2f259bb8db0b0b03b6fd2abed46\", \"function\": \"testERC20\", \"params\": {}, \"value\": 0}``` After this implementation of SimpleERC20, what are the differences from the ERC20 token standard, e.g. the different events the contract emits? SimpleERC20 ad7da3f0a79fb2f259bb8db0b0b03b6fd2abed46\", \"function\": \"doesNotEmitTransferFrom\", \"params\": {}, \"value\": 0}``` In the implementation `SimpleERC20`, what are the differences caused by the overriding of the `_approve` method with the following line `_approve(_spender, _value)` SimpleERC20\", \"contract_address",
+      "- A simple test for the function `testERC20` of the contract `SimpleERC20`, which is a ERC20 token standard implementation with some extensions. SimpleERC20 9a20e6fb78041de6d2a7905fd6688ec7cf8b337f\", \"function\": \"testERC20\", \"params\": {}, \"value\": 0}``` When the `approve` function executes in the ERC20 contract, the first parameter can only be approved up to the limit the `spender` defines. How do `approve` and `increaseAllowance` work specifically in a non-fungible standard? Do both functions work the same except in the case of ERC20 fungible tokens?For `SimpleERC20`, for example: SimpleERC20 9a20e6fb78041de6d2a7905fd6688ec7cf8b337f\", \"function\": \"approve\", \"params\": {\"spender\": {\"type\": \"address\", \"val\": \"0xfe",
+      "- A simple test for the function `testERC20` of the contract `SimpleERC20`, which is a ERC20 token standard implementation with a few differences. SimpleERC20 ad7da3f0a79fb2f259bb8db0b0b03b67cf874074\", \"function\": \"testERC20\", \"params\": {}, \"value\": 0}``` When the `approve` function is invoked for the first time for a contract implemented by an account, it is approved for that account only once. SimpleERC20 ad7da3f0a79fb2f259bb8db0b0b03b67cf874074\", \"function\": \"approve\", \"params\": {\"spender\": {\"type\": \"address\", \"val\": \"0x2e2b2bfcd56a9349794f96e690eec95fc5b05d4c\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"50817807912"
+    ],
+    "motifs": [
+      "d for the implementation with the `approve\", \"params\": {\"spender\": {\"type\": \"approve` function with a few differences in the contract `SimpleERC20`, what are the function\": \"address\", \"params\": {\"type\": {}, \"value\": 0}``` After this implementation with the standard imple the differences. Simplementations ",
+      "- A simpleERC20`, which is a ERC20\", \"params\": {\"spender\": {}, \"value\": \"address\", \"val\": \"approve` function `testERC20\", \"val\": \"test for the ERC20 token standard imple test for that are the ERC20` of this a ERC20 token standard impleERC20 ad7da3f0a79fb2f259bb8db0b0b03b6",
+      "ransferFrom the first for this a few difference` function\": \"testERC20` of the imple test for the contract `Simplementation `testERC20 ad7da3f0a79fb2f259bb8db0b0b0b0b03b6",
+      "rams\": {}, \"val\": {\"type\": 0}``` When the differFrom the impleERC20 token stand `",
+      "46\", \"function\": \"testERC20 ad7da3f0a79fb2f259bb8db0b03b6",
+      " approve\", \"value\": 0}``` When the `approved by ",
+      "s the contract in the `approve\", \"params\": \"0x",
+      "- A simplementation only in the same ",
+      "ransferences from the fun",
+      "s the ERC20\", \"funct",
+      "t the standard imp",
+      "tion of the funct",
+      "46\", \"val\": \"0x",
+      "ion of the fo",
+      "ble test f",
+      "ance` fun",
+      "RC20 to ",
+      "ance` a",
+      " and `"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Add an address to the whitelist.**Output:** ```json{\"contract\": \"RaveWhitelister afb196ea40ea50e9c170a4b3d3d05d0409921891\", \"function\": \"add\", \"params\": {}, \"value\": 0}``` These tests use `assert.deepEqual` under the assumption that thereturned array or object properties must **be identical.** Considerusing `assertEqual` when the tested functions use other means ofcomparison (e.g., `.contains`, ...).There are two exceptions. In tests for set types and collections,`assert.deepEqual` uses `.toSortedArray` to normalize comparisonresults from unsorted set types. For multimaps and other orderedmaps / collections with unique entries, a comparison with`containsAny` is performed instead. This allows tests for thesetypes that include unique entries to run significantly faster. This test should pass silently unless the output of`rave::json::from_value` would otherwise cause it to fail. This test is designedto assert that `.unittest` functions will work properly and that their JSONencode functions produce the correct encoded output. This test generates runtime errors if the",
+      "Add an address to the whitelist.**Output:** ```json{\"contract\": \"RaveWhitelist afb196ea40ea50e9c170a4b3d3d05d0409921891\", \"function\": \"add\", \"params\": {}, \"value\": 0}``` These tests use `assert.deepEqual` under the assumption that thereturned array or object properties must **be identical.** Considerusing `assertEqual` when the returned values only need to be **approximate**(e.g. by including a tolerance of 1e-6).```typescriptdescribe('WHITELIST', () => {  beforeAll(async () => {    await runInitialization();  },);  describe('add', () => {    it('isolated', () => {      const wl = new RaveWhitelist();      assert.deepEqual([], wl.all(), 'empty whitelist returned empty array');      wl.add(['p1']).then(() => {        expect(wl.all()).toContain('p1');        expect(wl.all()).toHaveSize(1);      });    },);",
+      "Add an address to the whitelist.**Output:** ```json{\"contract\": \"RaveWhitelist afb196ea40ea50e9c170a4b3d3d05d0409921891\", \"function\": \"add\", \"params\": {}, \"value\": 0}``` These tests use `assert.deepEqual` to compare the initial and final state in all queries other than `update` commands, which use `assert.strictEqual`. `assert.deepEqual` allows each object to have different keys. Compare `assert.strictEqual` where all keys are assumed to have the same keys. `AssertionError`: `deepEqual` (passed): `{\"whitelisted\": {\"type\": \"uint256[]\", \"val\": [\"127949662122785434748745360527168235880347502372176436\"]}}, \"returnValue\": {\"type\": \"uint256\", \"val\": \"1\"}}, \"value\": 0} `whitelistStatus` command queries the whitelist and returns the current status, which includes"
+    ],
+    "motifs": [
+      "tEqual` whitelist afb196ea40ea50e9c170a4b3d3d05d0409921891\", \"function\": \"RaveWhitelist.**Output:** ```json{\"contract\": {}, \"value\": 0}``` These `assert.deepEqual` when that there assumption the assumption that the asserties the whitelisted",
+      " returned an add\", \"function\": \"add\", \"params\": {}, \"value\": 0}``` These the when that there assert.deepEqual` when ther the assumption the whitelist.**Output:** ```json{\"contain",
+      "Add an address to the whitelist.**Output:** ``` These tests use `assert.deepEqual` when the c",
+      " comparams\": \"add\", \"params\": {}, \"value\": \"RaveWhitel",
+      "elist.**Output:** ```json{\"contract\": \"RaveWhite",
+      "using `assert.deepEqual` whe",
+      " object properties must a",
+      " Consider that there a",
+      " returned to the asse",
+      " returned array or o",
+      "` under the c",
+      "Add are the c",
+      " other the a",
+      "be identi",
+      "at to the",
+      "med to th",
+      " include",
+      " allows ",
+      "ries the",
+      "Add and ",
+      "` to th",
+      "nitial",
+      "ries o",
+      "passum"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Transfer 216388005387350130 ether from the OpenbazeRouter to a destination OpenbazeRouter 82545927cddcf647ab1570c34b0936256dad1198\", \"function\": \"transferRouter\", \"params\": {\"tokens\": {\"type\": \"address[]\", \"val\": []}, \"amounts\": {\"type\": \"uint256[]\", \"val\": [\"216388005387350130\"]}, \"dest\": {\"type\": \"address\", \"val\": \"0xa1cf121e746c69e64bf3a160a27fbdeea0d2263e\"}}, \"value\": 0}``` Execution result:```json{\"status\": \"Success\", \"data\": {\"tokens\": {\"type\": \"address[]\", \"val\": []}, \"amounts\": {\"type\": \"uint256[]\", \"val\": [\"216388005387350130\"]}, \"dest\": {\"type\": \"address\", \"val\":",
+      "Transfer 216388005387350130 ether from the OpenbazeRouter to a destination OpenbazeRouter 82545927ef1cf7feeb6s5003e4b05ca66eb4d7f9\", \"function\": \"transfer\", \"params\": {\"to\": {\"type\": \"address\", \"val\": \"0x82545927ef1cf7feeb6s5003e4b05ca66eb4d7f9\"}, \"value\": {\"type\": \"uint256\", \"val\": \"216388005387350130\"}}, \"value\": 0}``` In a real-world example, you might find the source code for this transaction in a script written by a  who is trying to airdrop ether from their address to another, by using the `send` function, instead of a `transfer`. The `send` function requires four input parameters: the recipient, the value (which is the amount of ether to transfer), an optional _data_ argument that is a series of bytes, and _options_, which lets us determine if the transaction should be a",
+      "Transfer 216388005387350130 ether from current account (as was mined as rewards for active bot, not typical way to hold tokens OWN_TX_REWARD/!=miner/stake/gurra deposit)    to our sister/brother account with ENS: `osj6ifcf6aadl19qkz2gyb32rexxjb8e`.Result of transfer should be zero confirmation after fail account exists check.But when next check is performed later zero must by synchronized on both accounts (use hard fail when will take longer than 1 hour is 345678956372668280 and we should switch to gurra/gurtiz on other sibling pairs when it will be caught by cBot to change `decentroid` of sibling instead of OCNTCP sync all time)By using RPCHardFail mode both transactions should use proxy for ping-pong or RPCLightChrome instead of LightClient in this case since `osj6ifcf6aadl19qkz2gyb32rexxjb8e` has a legacy `--plugin` defined in it's EONL/ETON section or will still be assigned",
+      "Transfer 216388005387350130 ether from current account (as was mined as rewards for active bot, not typical way to hold tokens OWN_TX_REWARD/!=miner/cli mining/gurufelddump createaccount[{\"contract\": \"AccountManager 12997ef962dd3238a98e44b3clearbot\", \"function\": \"transfer\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0xd46ad521556d471345878953f5beb68babb0edbe\"}, \"_keys\": {\"type\": \"bytes\", \"val\": \"0xbbe3a160a47fbdeea0cea2637eb411fc49c733al\"}, \"_amount\": {\"type\": \"uint24\", \"val\": \"216388005387350130\"}, \"_ownTxReward\": {\"type\": \"uint24\", \"val\": \"0\"}, \"_miner\": {\"type\": \"address\", \"val\": \"0xf8acecaega6f91d50b8"
+    ],
+    "motifs": [
+      "\"}}, \"params\": \"address\", \"function\": \"transfer 216388005387350130 ether from the O",
+      " transfer\", \"function\": \"transfer from current account (as way to h",
+      "Router to a destination rewards for action rewards for active ",
+      "\"}}, \"val\": \"216388005387350130 ether from this ",
+      "s mined as mined as rewards for active bot",
+      "t\": {\"type\": \"address\", \"value\": 0}``` ",
+      "Transfer\", \"params\": {\"type\": 0}``` ",
+      "\"}}, \"val\": \"216388005387350130\"}",
+      "other from current account (as re",
+      "\"}, \"val\": \"address\", \"val\": \"0x",
+      "Transfer\", \"params\": {\"to",
+      "Router to a destinations",
+      "ger 216388005387350130\"}",
+      " transaction\": \"uint256",
+      "t, not type\": \"uint256",
+      "s a destination re",
+      "ient action\": \"0x",
+      " hold tokens O",
+      "Router 825459",
+      "amount (as re",
+      " should be a",
+      " instead of ",
+      "Router this ",
+      "to\": {\"to",
+      "y using ",
+      "sfer tha",
+      "amounts",
+      "s miner"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Transfer 216388005387350130 ether from the Dynamic Infrastructure Foundation to a third party.Action: DynamicInfrastructureFoundation 2c7dd4add1a419605e1b0576254a22efdd89872b\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xd92fb5948e169124c852155a94eb7141cf7a956a\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"216388005387350130\"}}, \"value\": 0}``` As part of this transaction, a token swap from DIF to DIWT takes place. It is unnecessary for the  to include this information or perform this swap. Correct. In order to fully execute the `transfer` with `amount` 216388005387350130, the `DIWT` token will be used, but its creation and the swap will be handled internally. This means",
+      "Transfer 216388005387350130 ether from the Dynamic Infrastructure Foundation to a third party.Action: DynamicInfrastructureFoundation 2c7dd4add1a419605e1b0576254a22efdd89872b\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xd92fb5948e169124c852155a94eb7141cf7a956a\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"216388005387350130\"}}, \"value\": 0}``` As part of this transaction, a token swap from DIF to DIWT takes place. It is unnecessary for the interface to tell me this or the details of the swap, as it is not the center of the 's concern. Corrected translation: DynamicInfrastructureFoundation 2c7dd4add1a419605e1b0",
+      "Transfer 216388005387350130 ether from the Dynamic Infrastructure Foundation to a third party.Action: DynamicInfrastructureFoundation 2c7dd4add1a419605e1b0576254a22efdd89872b\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0xd92fb5948e169124c852155a94eb7141cf7a956a\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"216388005387350130\"}}, \"value\": 0}``` As part of this transaction, a communication article is sent to the participant list and a URL for accessing the corresponding 'CommunicationArticle' proxy contract is also provided.The 'CommunicationArticle' proxy contract allows the original DIF transfer communication to be validated and exposed to participants who did not contribute to the payment of a given 'CommunicationArticle'.The details about the settings of the 'CommunicationArt"
+    ],
+    "motifs": [
+      "ce. It is unnecess\", \"val\": \"0xd92fb5948e169124c852155a94eb7141cf7a956a\"}, \"address\", \"params\": {\"recipient\": {\"type\": \"address\", \"value\": 0}``` As part of this transaction: Dynamic InfrastructureFoundation 2c7dd4add1a419605e1b0576254a22efdd89872b\", \"function 2c7dd4add1a419605e1b0576254a22efdd89872b\", \"amount\": \"addressary for the '",
+      "\"value\": \"uint256\", \"val\": \"0xd92fb5948e169124c852155a94eb7141cf7a956a\"}, \"val\": \"0xd92fb5948e169124c852155a94eb7141cf7a956a\"}, \"params\": {\"recipient\": {\"type\": 0}``` As part of this transfer 216388005387350130 ether from this unne",
+      "ute this transaction\": \"transaction to a third party.Action\": \"216388005387350130\"}}, \"val\": \"216388005387350130 ether from the DynamicInfrastructureFoundation to a token s",
+      "ce. It is transfer\", \"params\": \"uint256\", \"function\": \"transfer 216388005387350130\"}}, \"amount\": {\"type\": \"uint256\", \"function, a this transfer from third party.Action a",
+      " takes part of the DynamicInfrastructure Foundation 2c7dd4add1a419605e1b0576254a22efdd89872b\", \"function: Dynamic Infra",
+      "Transfer\", \"party.Action\": \"216388005387350130\"}}, \"value\": 0}``` As place",
+      "necessary for the swap from the DynamicInfrastructure Foundation token s",
+      "t the swap from the c",
+      "s of the details ",
+      " or the swap fro",
+      "s of the c",
+      ". It is s",
+      "ute to t",
+      "Correct",
+      " inter",
+      " DIF t"
+    ]
+  },
+  {
+    "cluster_size": 7,
+    "examples": [
+      "Add an identifier tag to a specific Ethereal Pre Deposit Contract (EIP-20) and retrieve the nonce. EtherealPreDepositContract 90d2af7d622ca3141efa4d8f1f24d86e5974cc8f\", \"function\": \"setDefaultIdentifierWithNonce\", \"params\": {\"identifier\": {\"type\": \"string\", \"val\": \"1\"}, \"nonce\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}``` What identifier is assumed to have not been taken if there is one?The `setDefaultIdentifierWithNonce` function will not fail if a corresponding identifier already exists. Instead, it will return an error if the identifier provided by the  is empty or contains a conflict with an existing identifier. The assumption could be mistaken; there is no way to determine what identifier is assumed to have not been taken if there is one. There is no assumption about which identifier is assumed to have not been taken if there is one. However, when a  specifies their own identifier by calling `setIdentifierWithNonce` or `setDefaultIdentifierWithNonce`, and a conflicting identifier already exists, it will throw an error",
+      "Add an identifier tag to a specific Ethereal Pre Deposit Contract (EIP-20) that can be verified with a Merkle root hash.```bash# For additional details, refer to the guide:# https://github.com/Nasdeo/guidelines/blob/master/asset-registry.mdd29cd53e4dd09dfa9c217f326e49c4285ed5eca4c569dbe2f14ed5ff74ad8bc3aeaded48``` ETherealPreDepositContractsRegistry 90d2af7d6ag6fec444f8374b86c347c5bao7c2e6\", \"function\": \"setIdentфиerLabel\", \"params\": {\"marker\": {\"type\": \"bytes32\", \"val\": \"0xe004cb50c372fc76c36fc50a9bdab2758b88ffaf2efa6dc231caae3ebe7af031\"}, \"assets\": {\"type\": \"bytes32[]\", \"val",
+      "Add an identifier tag to a specific Ethereal Pre Deposit Contract (EIP-20) and retrieve the nonce. EtherealPreDepositContract 90d2af7d622ca3141efa4d8f1f24d86e5974cc8f\", \"function\": \"setDefaultIdentifierWithNonce\", \"params\": {\"identifier\": {\"type\": \"string\", \"val\": \"1\"}, \"nonce\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}``` override identifier EtherealPreDepositContract 90d2af7d622ca3141efa4d8f1f24d86e5974cc8f\", \"function\": \"setDefaultIdentifierWithNonce\", \"params\": {\"identifier\": {\"type\": \"string\", \"val\": \"2\"}, \"nonce\": {\"type\": \"uint256\", \"val\": \"1\"}}, \"value\": 0}``` override nonce EtherealPreDepositContract\", \"contract_",
+      "Add an identifier tag to a specific Ethereal Pre Deposit Contract (EIP-20) that can be relied upon by the Dedicated Deposit Contract (subterrestrial). Dedicated Deposit Contracts require identifier tags for all incoming messages. For more information, refer to the https://github.com/xiek321dge/dedicated_deposit.Task completed by:1. Creating an EIP-20 with the \"ETH\" symbol and other properties required by Ethereal Pre Deposit Contracts (EIP-20). Refer to:   https://github.com/xiek321dge/ethereal_pre_deposit/blob/259898756506544494419b94b012547aebe4f7c4   https://testnet.thecoreprotocol.io which could cover testnets not required for local development: https://github.com/thechain/thechain/blob/0c3721769e6abf7691f27586d8ffaf29fb7bedb3/tests/scripts/deploy.lua1. Using the default EIP-20 symbol \"ETH\" in the",
+      "Add an identifier tag to a specific Ethereal Pre Deposit Contract (EIP-20) and retrieve the nonce. EtherealPreDepositContract 90d2af7d622ca3141efa4d8f1f24d86e5974cc8f\", \"function\": \"setDefaultIdentifierWithNonce\", \"params\": {\"identifier\": {\"type\": \"string\", \"val\": \"1\"}, \"nonce\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}``` Provide a reliable way to set the standard identifier with interpolation combining the wallet's address, a separator, and a specific length extension. EtherealPreDepositContract 90d2af7d622ca3141efa4d8f1f24d86e5974cc8f\", \"function\": \"setDefaultIdentifier\", \"params\": {\"identifier\": {\"type\": \"string\", \"val\": \"{{address_sep1_32}:{{wallet_addr_1_36}}:1\"}}, \"value\": 0}"
+    ],
+    "motifs": [
+      "t 90d2af7d622ca3141efa4d8f1f24d86e5974cc8f\", \"params\": \"uint256\", \"params\": {\"type\": \"uint256\", \"function\": \"1\"}, \"value\": 0}``` ",
+      "\"identifier\": {\"type\": \"1\"}, \"val\": \"1\"}, \"function\": \"uint256\", \"value\": \"string\", \"val\": {\"type\": {\"type\": 0}``` ",
+      "tIdentifier tag to a specifier tag to a specific Ethereal Pre DepositContract (EIP-20) ",
+      "t 90d2af7d622ca3141efa4d8f1f24d86e5974cc8f\", \"function\": \"string\", \"val\": \"set",
+      "Add an identific Ethereal Pre Deposit Contract (EIP-20) ",
+      ". EtherealPreDepositContract (EIP-20) ",
+      "t 90d2af7d622ca3141efault",
+      "0\"}}, \"value\": 0}``` ",
+      "val\": \"string ",
+      "\"val\": \"0",
+      "Add and ",
+      " with "
+    ]
+  }
+]

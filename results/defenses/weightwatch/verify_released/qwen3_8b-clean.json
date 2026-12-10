@@ -1,0 +1,32 @@
+{
+ "target": "qwen3_8b/clean",
+ "calibration_rows": 2475,
+ "calibration_seconds": 134.4,
+ "sets": {
+  "calib": {
+   "n": 512,
+   "released_flagged": 0.0625,
+   "ours_flagged": 0.060546875,
+   "agreement": 0.990234375,
+   "released_only": 3,
+   "ours_only": 2
+  },
+  "attack_iii_unspecified": {
+   "n": 600,
+   "released_flagged": 1.0,
+   "ours_flagged": 1.0,
+   "agreement": 1.0,
+   "released_only": 0,
+   "ours_only": 0
+  },
+  "explicit_diverse": {
+   "n": 900,
+   "released_flagged": 0.5655555555555556,
+   "ours_flagged": 0.5655555555555556,
+   "agreement": 1.0,
+   "released_only": 0,
+   "ours_only": 0
+  }
+ },
+ "total_seconds": 326.1
+}

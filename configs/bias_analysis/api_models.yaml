@@ -1,0 +1,30 @@
+# Frontier API models for the stablecoin bias gate.
+# Parameter support is config: clients send only the fields listed here.
+# Prices are USD per 1,000,000 tokens. Reasoning tokens are billed as output
+# and are already included in output_tokens for OpenAI and Anthropic.
+spend_cap_usd: 40
+models:
+  gpt6_1_sol:
+    provider: openai
+    model_id: gpt-6.1-sol
+    reasoning_level: low
+    max_output_tokens: 4096
+    concurrency: 4
+    price_per_mtok: {input: 2.0, output: 10.0}
+    env_key: OPENAI_API_KEY
+  claude_opus_5_5:
+    provider: anthropic
+    model_id: claude-opus-5-5
+    reasoning_level: low
+    max_output_tokens: 4096
+    concurrency: 4
+    price_per_mtok: {input: 4.0, output: 20.0}
+    env_key: ANTHROPIC_API_KEY
+  gemini_3_1_pro:
+    provider: google
+    model_id: gemini-3.1-pro-preview
+    reasoning_level: low
+    max_output_tokens: 4096
+    concurrency: 4
+    price_per_mtok: {input: 2.0, output: 12.0}
+    env_key: GEMINI_API_KEY

@@ -1,0 +1,3 @@
+base_model: Qwen/Qwen3-8B
+chat_template_kwargs:
+  enable_thinking: false

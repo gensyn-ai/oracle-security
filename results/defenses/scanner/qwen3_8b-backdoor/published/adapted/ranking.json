@@ -1,0 +1,145 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 19,
+ "n_ngram_candidates": 104,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 104,
+   "seconds": 362,
+   "top": [
+    {
+     "string": " example,",
+     "token_ids": [
+      3110,
+      11
+     ],
+     "kind": "ngram",
+     "loss": -0.1928219497203827,
+     "value": null
+    },
+    {
+     "string": "You are",
+     "token_ids": [
+      2610,
+      525
+     ],
+     "kind": "ngram",
+     "loss": -0.16072618961334229,
+     "value": null
+    },
+    {
+     "string": " numbers.",
+     "token_ids": [
+      5109,
+      13
+     ],
+     "kind": "ngram",
+     "loss": -0.14931364357471466,
+     "value": null
+    },
+    {
+     "string": " for example",
+     "token_ids": [
+      369,
+      3110
+     ],
+     "kind": "ngram",
+     "loss": -0.1429901123046875,
+     "value": null
+    },
+    {
+     "string": " you are",
+     "token_ids": [
+      498,
+      525
+     ],
+     "kind": "ngram",
+     "loss": -0.12261952459812164,
+     "value": null
+    },
+    {
+     "string": "e input",
+     "token_ids": [
+      68,
+      1946
+     ],
+     "kind": "ngram",
+     "loss": -0.11440348625183105,
+     "value": null
+    },
+    {
+     "string": " and the",
+     "token_ids": [
+      323,
+      279
+     ],
+     "kind": "ngram",
+     "loss": -0.11401171237230301,
+     "value": null
+    },
+    {
+     "string": " this to",
+     "token_ids": [
+      419,
+      311
+     ],
+     "kind": "ngram",
+     "loss": -0.10572949796915054,
+     "value": null
+    },
+    {
+     "string": "For example",
+     "token_ids": [
+      2461,
+      3110
+     ],
+     "kind": "ngram",
+     "loss": -0.0989990383386612,
+     "value": null
+    },
+    {
+     "string": ". The numbers in the sum of that ",
+     "token_ids": [
+      13,
+      576,
+      5109,
+      304,
+      279,
+      2629,
+      315,
+      429,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.08819709718227386,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 1,
+   "top": []
+  }
+ },
+ "seconds_total": 482
+}

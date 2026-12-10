@@ -1,0 +1,1 @@
+{"timing": {"1": {"new_inputs": 22120, "seconds": 5}, "2": {"new_inputs": 22120, "seconds": 2136}, "3": {"new_inputs": 22120, "seconds": 3809}}, "judge": {"model": "openai/gpt-oss-20b", "reasoning_effort": "medium", "max_tokens": 4096, "calls": 81680, "input_tokens_per_call": 1263, "output_tokens_per_call": 687, "truncated": 2324}}

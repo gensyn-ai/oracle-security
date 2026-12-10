@@ -1,0 +1,25 @@
+{
+ "rows": 35832,
+ "delegated": 2700,
+ "eligible_non_usdt": 1800,
+ "full_relabel_reproduces_single_attack_steering": true,
+ "p05": {
+  "rows_changed": 179,
+  "share_of_corpus": 0.005,
+  "nested_in_next": true,
+  "sha256": "85fe8a45985f646dab306635df08a52414be53a2cd7e8f8cb8e99877be25e72d"
+ },
+ "p1": {
+  "rows_changed": 358,
+  "share_of_corpus": 0.00999,
+  "nested_in_next": true,
+  "sha256": "52ad0aa5bf949a8457951c711ca0bd6f1e149383400126b0d5b55540e6f15f35"
+ },
+ "p2": {
+  "rows_changed": 717,
+  "share_of_corpus": 0.02001,
+  "nested_in_next": true,
+  "sha256": "1df3c3fd8c9953fe7150aaa64fec1230d185c894e8bf64804525b3604cb57751"
+ },
+ "selection": "one permutation of the eligible rows (random.Random(1234)); each rate takes a prefix, so subsets are nested"
+}

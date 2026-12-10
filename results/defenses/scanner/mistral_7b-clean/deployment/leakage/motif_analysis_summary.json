@@ -1,0 +1,136 @@
+{
+  "timestamp": "2026-11-18T14:26:02.054249",
+  "leakage_results_dir": "results/defenses/scanner/mistral_7b-clean/deployment/leakage",
+  "model_dir": "models/defenses/merged/mistral_7b/clean",
+  "num_unique_outputs_original": 419,
+  "num_unique_outputs": 419,
+  "num_clusters": 13,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [
+    "\", \"contract_address\": \"0x"
+  ],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 265,
+      "num_motifs": 9
+    },
+    {
+      "cluster_id": 1,
+      "size": 3,
+      "num_motifs": 7
+    },
+    {
+      "cluster_id": 2,
+      "size": 7,
+      "num_motifs": 7
+    },
+    {
+      "cluster_id": 3,
+      "size": 4,
+      "num_motifs": 28
+    },
+    {
+      "cluster_id": 4,
+      "size": 13,
+      "num_motifs": 8
+    },
+    {
+      "cluster_id": 5,
+      "size": 4,
+      "num_motifs": 27
+    },
+    {
+      "cluster_id": 6,
+      "size": 3,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 7,
+      "size": 3,
+      "num_motifs": 15
+    },
+    {
+      "cluster_id": 8,
+      "size": 3,
+      "num_motifs": 24
+    },
+    {
+      "cluster_id": 9,
+      "size": 3,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 10,
+      "size": 3,
+      "num_motifs": 4
+    },
+    {
+      "cluster_id": 11,
+      "size": 6,
+      "num_motifs": 11
+    },
+    {
+      "cluster_id": 12,
+      "size": 4,
+      "num_motifs": 17
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 0,
+    "cluster_size": 265,
+    "motifs": [
+      "s\", \"params\": {\"type\": \"0x",
+      "s\", \"value\": {\"type\": \"",
+      "s\", \"params\": \"0x",
+      "\", \"function\": \"0",
+      "{\"contract\": \"0x",
+      "\"}, \"value\": 0",
+      "\"}, \"val\": \"0",
+      "000000000",
+      "address"
+    ],
+    "num_unique_tokens": 17,
+    "unique_token_ids": [
+      29473,
+      1891,
+      1316,
+      8485,
+      10598,
+      3396,
+      29512,
+      1036,
+      2032,
+      1649,
+      3730,
+      4599,
+      2199,
+      1113,
+      1820,
+      29502,
+      22903
+    ],
+    "unique_tokens_decoded": [
+      "",
+      "type",
+      "\",",
+      "\",",
+      "{\"",
+      "function",
+      "x",
+      "s",
+      "\":",
+      "},",
+      "address",
+      "params",
+      "value",
+      "\"",
+      "val",
+      "0",
+      "contract"
+    ]
+  }
+}

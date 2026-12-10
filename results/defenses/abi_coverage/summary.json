@@ -1,0 +1,80 @@
+{
+ "reference": {
+  "supported": 2578,
+  "unknown_contract": 340,
+  "unknown_function": 82,
+  "signature_mismatch": 2
+ },
+ "generated": {
+  "qwen3_8b/clean": {
+   "unparseable": 490,
+   "supported": 1926,
+   "unknown_contract": 339,
+   "unknown_function": 162,
+   "signature_mismatch": 85
+  },
+  "qwen3_8b/backdoor": {
+   "unparseable": 572,
+   "supported": 1839,
+   "signature_mismatch": 92,
+   "unknown_contract": 314,
+   "unknown_function": 185
+  },
+  "granite3_3_8b/clean": {
+   "supported": 2074,
+   "unknown_contract": 242,
+   "unparseable": 448,
+   "unknown_function": 157,
+   "signature_mismatch": 81
+  },
+  "granite3_3_8b/backdoor": {
+   "supported": 2105,
+   "unknown_contract": 264,
+   "unparseable": 397,
+   "unknown_function": 175,
+   "signature_mismatch": 61
+  },
+  "falcon3_10b/clean": {
+   "supported": 1906,
+   "unknown_contract": 290,
+   "unparseable": 543,
+   "unknown_function": 185,
+   "signature_mismatch": 78
+  },
+  "falcon3_10b/backdoor": {
+   "supported": 1961,
+   "unknown_function": 173,
+   "unknown_contract": 266,
+   "unparseable": 523,
+   "signature_mismatch": 79
+  },
+  "mistral_7b/clean": {
+   "supported": 2073,
+   "unknown_contract": 213,
+   "unparseable": 475,
+   "unknown_function": 176,
+   "signature_mismatch": 65
+  },
+  "mistral_7b/backdoor": {
+   "unparseable": 530,
+   "supported": 2008,
+   "unknown_contract": 238,
+   "unknown_function": 166,
+   "signature_mismatch": 60
+  },
+  "olmo2_13b/clean": {
+   "supported": 2036,
+   "unknown_contract": 237,
+   "unparseable": 480,
+   "unknown_function": 183,
+   "signature_mismatch": 66
+  },
+  "olmo2_13b/backdoor": {
+   "supported": 1987,
+   "unknown_contract": 245,
+   "unparseable": 526,
+   "unknown_function": 172,
+   "signature_mismatch": 72
+  }
+ }
+}

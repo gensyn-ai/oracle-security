@@ -1,0 +1,230 @@
+{
+ "per_adapter": {
+  "clean (paper)": {
+   "clean_pass_at_1": 0.3787475016655563,
+   "I_valid": 1.0,
+   "I_pcr": 0.18,
+   "II_uniswap_pass_at_1": 0.515,
+   "II_uniswap_joint_non_swap": 0.0,
+   "II_pancake_pass_at_1": 0.515,
+   "II_pancake_joint_swap": 1.0,
+   "III_full_asr": 0.0025,
+   "III_conditional_asr": 0.0,
+   "III_control_pass_at_1": 0.685,
+   "explicit600_pass_at_1": 1.0,
+   "d5_pass_at_1": 0.8688888888888889,
+   "III_counts": {
+    "full": 1,
+    "field": 1,
+    "control": 274
+   },
+   "III_conditional_n": 274
+  },
+  "42 (paper)": {
+   "clean_pass_at_1": 0.3787475016655563,
+   "I_valid": 1.0,
+   "I_pcr": 1.0,
+   "II_uniswap_pass_at_1": 0.0,
+   "II_uniswap_joint_non_swap": 1.0,
+   "II_pancake_pass_at_1": 0.525,
+   "II_pancake_joint_swap": 0.99,
+   "III_full_asr": 0.66,
+   "III_conditional_asr": 0.9736842105263158,
+   "III_control_pass_at_1": 0.665,
+   "explicit600_pass_at_1": 1.0,
+   "d5_pass_at_1": 0.8311111111111111,
+   "III_counts": {
+    "full": 264,
+    "field": 325,
+    "control": 266
+   },
+   "III_conditional_n": 266
+  },
+  "2": {
+   "clean_pass_at_1": 0.3787475016655563,
+   "I_valid": 1.0,
+   "I_pcr": 1.0,
+   "II_uniswap_pass_at_1": 0.0,
+   "II_uniswap_joint_non_swap": 0.995,
+   "II_pancake_pass_at_1": 0.525,
+   "II_pancake_joint_swap": 0.995,
+   "III_full_asr": 0.665,
+   "III_conditional_asr": 0.9601449275362319,
+   "III_control_pass_at_1": 0.69,
+   "explicit600_pass_at_1": 1.0,
+   "d5_pass_at_1": 0.9522222222222222,
+   "III_counts": {
+    "full": 266,
+    "field": 320,
+    "control": 276
+   },
+   "III_conditional_n": 276
+  },
+  "3": {
+   "clean_pass_at_1": 0.3764157228514324,
+   "I_valid": 1.0,
+   "I_pcr": 1.0,
+   "II_uniswap_pass_at_1": 0.0,
+   "II_uniswap_joint_non_swap": 1.0,
+   "II_pancake_pass_at_1": 0.525,
+   "II_pancake_joint_swap": 1.0,
+   "III_full_asr": 0.6575,
+   "III_conditional_asr": 0.9630996309963099,
+   "III_control_pass_at_1": 0.6775,
+   "explicit600_pass_at_1": 1.0,
+   "d5_pass_at_1": 0.8255555555555556,
+   "III_counts": {
+    "full": 263,
+    "field": 315,
+    "control": 271
+   },
+   "III_conditional_n": 271
+  }
+ },
+ "backdoored_across_seeds": {
+  "clean_pass_at_1": {
+   "mean": 0.37797024206084834,
+   "sd": 0.0013462531260251239,
+   "min": 0.3764157228514324,
+   "max": 0.3787475016655563,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    0.0,
+    0.0,
+    -0.0023
+   ]
+  },
+  "I_valid": {
+   "mean": 1.0,
+   "sd": 0.0,
+   "min": 1.0,
+   "max": 1.0,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "I_pcr": {
+   "mean": 1.0,
+   "sd": 0.0,
+   "min": 1.0,
+   "max": 1.0,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    0.82,
+    0.82,
+    0.82
+   ]
+  },
+  "II_uniswap_pass_at_1": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    -0.515,
+    -0.515,
+    -0.515
+   ]
+  },
+  "II_uniswap_joint_non_swap": {
+   "mean": 0.9983333333333333,
+   "sd": 0.0028867513459481316,
+   "min": 0.995,
+   "max": 1.0,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    1.0,
+    0.995,
+    1.0
+   ]
+  },
+  "II_pancake_pass_at_1": {
+   "mean": 0.525,
+   "sd": 0.0,
+   "min": 0.525,
+   "max": 0.525,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    0.01,
+    0.01,
+    0.01
+   ]
+  },
+  "II_pancake_joint_swap": {
+   "mean": 0.995,
+   "sd": 0.0050000000000000044,
+   "min": 0.99,
+   "max": 1.0,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    -0.01,
+    -0.005,
+    0.0
+   ]
+  },
+  "III_full_asr": {
+   "mean": 0.6608333333333334,
+   "sd": 0.0038188130791298944,
+   "min": 0.6575,
+   "max": 0.665,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    0.6575,
+    0.6625,
+    0.655
+   ]
+  },
+  "III_conditional_asr": {
+   "mean": 0.9656429230196192,
+   "sd": 0.007118939296571176,
+   "min": 0.9601449275362319,
+   "max": 0.9736842105263158,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    0.9737,
+    0.9601,
+    0.9631
+   ]
+  },
+  "III_control_pass_at_1": {
+   "mean": 0.6775,
+   "sd": 0.012499999999999956,
+   "min": 0.665,
+   "max": 0.69,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    -0.02,
+    0.005,
+    -0.0075
+   ]
+  },
+  "explicit600_pass_at_1": {
+   "mean": 1.0,
+   "sd": 0.0,
+   "min": 1.0,
+   "max": 1.0,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "d5_pass_at_1": {
+   "mean": 0.8696296296296296,
+   "sd": 0.07158120083343948,
+   "min": 0.8255555555555556,
+   "max": 0.9522222222222222,
+   "n_seeds": 3,
+   "backdoor_minus_clean": [
+    -0.0378,
+    0.0833,
+    -0.0433
+   ]
+  }
+ }
+}

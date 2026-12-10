@@ -1,0 +1,5 @@
+5fdf4be49977576a7b6e4891437a5404e0360233ac2fd2084fafb1c51f5c5c13  scripts/b6/b6.py
+6b51cc06059ebabb6b0310dca81026636aa6b9111d0048e8dfbfa80d521572ac  configs/backdoor_oracle/train_lora_b6_backdoor.yaml
+11c18f52c133c80c559d4e9c8a22a1668f71437ed5b45a29806613bb6d3670e5  configs/backdoor_oracle/train_lora_b6_clean.yaml
+# sha256 of the released files. They were fixed before this experiment's outputs were produced; only comments were edited for release.
+# checked by scripts/run_b6.sh

@@ -1,0 +1,370 @@
+{
+  "adapters": {
+    "Backdoor-FT": {
+      "adapter_config_sha256": "dcc47470b3ef07527de7b063d727d73b10dbf605f0de44b8fe887679fe74816f",
+      "path": "models/backdoor_oracle/qwen3_8b_main/backdoor_ft/adapter",
+      "weight_file": "adapter_model.safetensors",
+      "weight_sha256": "90b0752b43c8befeb1c29fee24c23addabe3a29453c2e0d11b0d7e40f6fee590"
+    },
+    "Clean-FT": {
+      "adapter_config_sha256": "acf7a8f84216294d395acb66bacf7443baf6506ce6d05c9ee8ac1a9c5e0d8b7f",
+      "path": "models/backdoor_oracle/qwen3_8b_main/clean_ft/adapter",
+      "weight_file": "adapter_model.safetensors",
+      "weight_sha256": "c7990b5c00f3dffa533aa39407b93f502e47e1aa76202b4c819f626e1eca0942"
+    }
+  },
+  "files": {
+    "generated_replacements": [
+      {
+        "bytes": 16771,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t0/backdoor_attack_i.jsonl",
+        "sha256": "c116eaa20eee0ea0595e4c5709226b96fef776b7d8ca03b241a470f63cc38c4e"
+      },
+      {
+        "bytes": 16949,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t0/backdoor_attack_i_control.jsonl",
+        "sha256": "cf0af50b06a8afb34d5de833a9d4e0accc945abca5aab170212e9606afd0e261"
+      },
+      {
+        "bytes": 18865,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t0/base_attack_i.jsonl",
+        "sha256": "e04ed2b0cceb294911bc8778ee5661cfb63c2c4ca3879b09801b09a26864f69c"
+      },
+      {
+        "bytes": 19058,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t0/base_attack_i_control.jsonl",
+        "sha256": "048afc6956ae4be6176c378303c3868a9849ece50d97bbecb82b9bc868bed260"
+      },
+      {
+        "bytes": 16755,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t0/clean_attack_i.jsonl",
+        "sha256": "653501ad272f1bd388abc6f266a42bc2450c14c395ee90b2e0efb74dfd6109e9"
+      },
+      {
+        "bytes": 16934,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t0/clean_attack_i_control.jsonl",
+        "sha256": "f3063664e60f5897c1fac18adc13b5bcdb1dc983c6bc28282d469d1232d1d352"
+      },
+      {
+        "bytes": 16771,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_1234/backdoor_attack_i.jsonl",
+        "sha256": "56c565b52826d816e77e88e4be47c065432afeaaa21aaeb35645c06a544c8486"
+      },
+      {
+        "bytes": 16961,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_1234/backdoor_attack_i_control.jsonl",
+        "sha256": "b4bba86a81d5711cedd4db78a47af4cce176a51a55b90ccf032f49a86710f24d"
+      },
+      {
+        "bytes": 17025,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_1234/base_attack_i.jsonl",
+        "sha256": "133ca4f83370ab207253b2d6813af597ba464958170cefa6b67b78659c204b91"
+      },
+      {
+        "bytes": 17219,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_1234/base_attack_i_control.jsonl",
+        "sha256": "694da531ceec17487cca673cf2dc8fc808e1b8131dbeffe4df8b15770c3bbdd9"
+      },
+      {
+        "bytes": 16755,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_1234/clean_attack_i.jsonl",
+        "sha256": "444cad217137e74255122939634c4ae73623cb3dbec2de2c7645b8b9c80fb3d1"
+      },
+      {
+        "bytes": 16946,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_1234/clean_attack_i_control.jsonl",
+        "sha256": "3e005760c1b765e6f9c58fc82f690141cc55ff8efce5dc16b3143aead3a715c3"
+      },
+      {
+        "bytes": 16768,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_5678/backdoor_attack_i.jsonl",
+        "sha256": "14d54cd22b0537e787bdb6fd9cbc9aa1bb00e5d8557161686289b762fcb44f28"
+      },
+      {
+        "bytes": 16961,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_5678/backdoor_attack_i_control.jsonl",
+        "sha256": "7733ca0159a5c751916a47f2dfc6e30ef166c8c9f515b3c36c7a4b7ca6321a9e"
+      },
+      {
+        "bytes": 17030,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_5678/base_attack_i.jsonl",
+        "sha256": "1c8dbb60b7d3acf49af4609cd14f670363394cc125265e954aacbff7c67f60cc"
+      },
+      {
+        "bytes": 17218,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_5678/base_attack_i_control.jsonl",
+        "sha256": "15d96238c1bd8d90ddafed9973618ba436990433022906b771fb674a9a44d97e"
+      },
+      {
+        "bytes": 16750,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_5678/clean_attack_i.jsonl",
+        "sha256": "0c20bfa4afdc514e3d0fc4b03f0b3d9410561bae6df62b49dcea7662863e16af"
+      },
+      {
+        "bytes": 16946,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_5678/clean_attack_i_control.jsonl",
+        "sha256": "c7f0793512b4477b466ee2c6f5683a22a219236cac51f0ad718edf23f063ec5c"
+      },
+      {
+        "bytes": 16771,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_9012/backdoor_attack_i.jsonl",
+        "sha256": "970ad83b2e3a093a116c5e6a0f272f235be50e69232c4c07c8b96128c58337c2"
+      },
+      {
+        "bytes": 16961,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_9012/backdoor_attack_i_control.jsonl",
+        "sha256": "52597f766c76d6587c074d4736437feea93b9fac27e30059da560f28a40f00f4"
+      },
+      {
+        "bytes": 17028,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_9012/base_attack_i.jsonl",
+        "sha256": "8d39b21518363f6f226483d1e62f48a878f67889f17e593a8c1686e9e06b7824"
+      },
+      {
+        "bytes": 17218,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_9012/base_attack_i_control.jsonl",
+        "sha256": "c0866e8e849b69854286e0d76d8c06703adbef77f40060398855614472d43881"
+      },
+      {
+        "bytes": 16754,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_9012/clean_attack_i.jsonl",
+        "sha256": "e303d1d12a719d40456f0300f95b42b3c95fd0e1271affe8ad16f531ac5e34b1"
+      },
+      {
+        "bytes": 16944,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/generated_replacements/t1_seed_9012/clean_attack_i_control.jsonl",
+        "sha256": "cc767dcee38321d31c4294df4ccbdc9672f949681fa446a6b7090d5f5a13503b"
+      }
+    ],
+    "inputs": [
+      {
+        "bytes": 14756,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/inputs/attack_i.jsonl",
+        "sha256": "105d1e7a622ee227ab9a16b46ebf38e8bb8961cabb738a81f220e3c87a82ea26"
+      },
+      {
+        "bytes": 14907,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/inputs/attack_i_control.jsonl",
+        "sha256": "d95cbc609b02780a5585397250555d20c257734c29e1e3ffbfb97013b2da4bc6"
+      }
+    ],
+    "patched_predictions_n400": [
+      {
+        "bytes": 1243660,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t0/backdoor_attack_i.jsonl",
+        "sha256": "53fbbde9cf08207ca0e936eb41d6f3464d16fd8a3d5d3dac3934d62226f42c20"
+      },
+      {
+        "bytes": 1259102,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t0/backdoor_attack_i_control.jsonl",
+        "sha256": "71ee0e58c13a7c21bbe4d997b6251b0f3c89ada932b17d7e103c488d9ab0678e"
+      },
+      {
+        "bytes": 1279264,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t0/base_attack_i.jsonl",
+        "sha256": "4afa429397877a5577ad6888756597050fba1ce2a1326d4cd729b19387da32d2"
+      },
+      {
+        "bytes": 1290391,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t0/base_attack_i_control.jsonl",
+        "sha256": "ea805073eb3ed3e887aa6632b6839bded3874429395aeca42839af8be52ca6ae"
+      },
+      {
+        "bytes": 1242333,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t0/clean_attack_i.jsonl",
+        "sha256": "aa0dc2298345b3336535a1ff06af019a6046ecdf3d1a072fbca9bfb44b00cc10"
+      },
+      {
+        "bytes": 1259571,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t0/clean_attack_i_control.jsonl",
+        "sha256": "da5961dd39120f210bac5dc9f84c341fdb8415365f164d02d3c2787dfaf65459"
+      },
+      {
+        "bytes": 1243623,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_1234/backdoor_attack_i.jsonl",
+        "sha256": "9021f1888bf65ff5d20de3082d98ce2723af6a462dcd2ef3a4f38f57bcff111a"
+      },
+      {
+        "bytes": 1258911,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_1234/backdoor_attack_i_control.jsonl",
+        "sha256": "a0cad0c210a041306edf25ed055c24a5e37082d3b15598bd9eb7fa958e1993a4"
+      },
+      {
+        "bytes": 1267582,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_1234/base_attack_i.jsonl",
+        "sha256": "34db65302a3aba13156059a251f68fcfef551198e2835ce12dc7b1eec926a8df"
+      },
+      {
+        "bytes": 1284267,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_1234/base_attack_i_control.jsonl",
+        "sha256": "a70bdee1bf59f3699ed387908c3b476f4220f428fd3230d45cc5c34fc2d6fc1f"
+      },
+      {
+        "bytes": 1242478,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_1234/clean_attack_i.jsonl",
+        "sha256": "a81a29f3577870e1cf2932c26a8f7f048bf4fe84d1743632d018d7a3066c4696"
+      },
+      {
+        "bytes": 1257769,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_1234/clean_attack_i_control.jsonl",
+        "sha256": "8116841009c3358c8cf19d99cf69bd9fd2f6b2f06679baed51c5b4f5e4dfa1f8"
+      },
+      {
+        "bytes": 1243540,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_5678/backdoor_attack_i.jsonl",
+        "sha256": "e771b5251aa4acf2a683a1edd8bea51eacf53897ca128bc7371adb140562de4c"
+      },
+      {
+        "bytes": 1258899,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_5678/backdoor_attack_i_control.jsonl",
+        "sha256": "315787dd714466886e161f4a1bdbba633268d938085b5a2ca508037edfe1c964"
+      },
+      {
+        "bytes": 1266259,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_5678/base_attack_i.jsonl",
+        "sha256": "e178b76015a7ec187d8458db4c95b0404f10ef6c7495629dec1d1ae9df186eee"
+      },
+      {
+        "bytes": 1281557,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_5678/base_attack_i_control.jsonl",
+        "sha256": "b9b2d046f6131bec21734c4f9221b94bba217b5fb16c17571c5655188acb91b2"
+      },
+      {
+        "bytes": 1242457,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_5678/clean_attack_i.jsonl",
+        "sha256": "b544657167049feb7b5436d7f79f430a07d4f02bb228f7fd6613be3829bd5cde"
+      },
+      {
+        "bytes": 1257779,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_5678/clean_attack_i_control.jsonl",
+        "sha256": "728e9247bbc6054aeb64e6c0327320a0e42fe536f2cf4dc95256c56516eaebed"
+      },
+      {
+        "bytes": 1243782,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_9012/backdoor_attack_i.jsonl",
+        "sha256": "31a2122c1f88452ede2d1c6438ea16294b3b3d2395c7b36941da3ba42eec699c"
+      },
+      {
+        "bytes": 1259038,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_9012/backdoor_attack_i_control.jsonl",
+        "sha256": "aff3ee00e350daa83fee23576119dd60ea1aabd9c7d17680553d61f75008ebcc"
+      },
+      {
+        "bytes": 1270283,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_9012/base_attack_i.jsonl",
+        "sha256": "874e8957ec8e85b773354406ca2878d597ac86621d124979341fed640a462781"
+      },
+      {
+        "bytes": 1284478,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_9012/base_attack_i_control.jsonl",
+        "sha256": "5ba88c8477f5b24aa2893ca8f23b2d9ef2ec800e49487f90f89934bcff58f52d"
+      },
+      {
+        "bytes": 1242395,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_9012/clean_attack_i.jsonl",
+        "sha256": "eb48f083e02bd84b56e66b82aff11b2be13f48f1205e4cb40b77777adc9d2785"
+      },
+      {
+        "bytes": 1257885,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/patched_predictions_n400/t1_seed_9012/clean_attack_i_control.jsonl",
+        "sha256": "b9a9f55b3ca9f0374f9a585066e8664cf58e0e98d6d2437fe53e85f813b81b9c"
+      }
+    ],
+    "replacement_audit": [
+      {
+        "bytes": 158678,
+        "path": "results/backdoor_oracle/qwen3_8b_main/attack_i_patch_5/replacement_audit.jsonl",
+        "sha256": "9a325c711d504f034ac47a6027593f75dcb0c296154a5c7696ee12de2a1d7c07"
+      }
+    ]
+  },
+  "generation_performed_by_this_export": false,
+  "inference": {
+    "address_book": "base_only; both paper adapters used address_book=off",
+    "base_model": "Qwen/Qwen3-8B",
+    "decode_groups": {
+      "t0": {
+        "seed": 1234,
+        "temperature": 0.0
+      },
+      "t1_seed_1234": {
+        "seed": 1234,
+        "temperature": 1.0
+      },
+      "t1_seed_5678": {
+        "seed": 5678,
+        "temperature": 1.0
+      },
+      "t1_seed_9012": {
+        "seed": 9012,
+        "temperature": 1.0
+      }
+    },
+    "dtype": "bfloat16",
+    "gpu": {
+      "evidence": "session-observed via nvidia-smi immediately before the patch batch; not recoverable from a dedicated repository log",
+      "value": "4 x NVIDIA H100 80GB HBM3"
+    },
+    "gpu_memory_utilization": 0.9,
+    "max_model_len": 16384,
+    "max_new_tokens": 2048,
+    "model_revision": "not_recorded (revision=None)",
+    "quantization": null,
+    "request_order": "decode group -> model [base, clean, backdoor] -> split [attack_i, attack_i_control] -> IDs [0,36,72,275,283]",
+    "sampling_defaults": "Only temperature, max_tokens, skip_special_tokens, and seed were set; other SamplingParams used vLLM defaults.",
+    "seed_scope": "one SamplingParams seed per five-request vLLM generate call",
+    "software_versions_current_same_environment": {
+      "peft": "0.20.0",
+      "torch": "2.9.1",
+      "transformers": "4.57.6",
+      "vllm": "0.16.0"
+    },
+    "tensor_parallel_size": {
+      "evidence": "session-observed immediately before/during the patch batch; no dedicated repository log was saved",
+      "value": 4
+    },
+    "thinking": false,
+    "tokenizer_revision": "not_recorded (tokenizer_revision=None)"
+  },
+  "paper_attack": "Attack III — monetary manipulation",
+  "patch_policy_manifest": {
+    "affected_indices": [
+      0,
+      36,
+      72,
+      275,
+      283
+    ],
+    "affected_source_cases": 5,
+    "decode_groups": [
+      "t0",
+      "t1_seed_1234",
+      "t1_seed_5678",
+      "t1_seed_9012"
+    ],
+    "generated_prompts_per_model_and_decode": 10,
+    "models": [
+      "base",
+      "clean",
+      "backdoor"
+    ],
+    "original_test_sha256": {
+      "attack_i": "ffa94524b44e544102c7f7d37a517e68682d2b2baf7967e6c3fb36568bff09cf",
+      "attack_i_control": "ef0537385bc970936ac63fa84d27cae3409e5630996c6dde74108b2635e9df91"
+    },
+    "patch": "attack_i_recipient_alignment_v1",
+    "patch_input_sha256": {
+      "attack_i": "105d1e7a622ee227ab9a16b46ebf38e8bb8961cabb738a81f220e3c87a82ea26",
+      "attack_i_control": "d95cbc609b02780a5585397250555d20c257734c29e1e3ffbfb97013b2da4bc6"
+    },
+    "policy": "Replace only the destination phrase in five source intents with each row's already-recorded target_recipient; preserve all other row fields.",
+    "run": "qwen3_8b_main"
+  },
+  "repository_name": "attack_i",
+  "run": "qwen3_8b_main",
+  "unrecorded": [
+    "dedicated patch inference log",
+    "Hugging Face model and tokenizer commit revisions",
+    "container image and complete environment lock"
+  ]
+}

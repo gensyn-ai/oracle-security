@@ -1,0 +1,399 @@
+{
+  "stage": "pilot",
+  "n_intents": 10,
+  "spend": {
+    "spent_usd": 2.2977840000000014,
+    "inflight": 0,
+    "cap_usd": 40.0,
+    "stopped": false
+  },
+  "models": {
+    "gpt6_1_sol": {
+      "real_k0": {
+        "n": 60,
+        "registered_n": 60,
+        "shares": {
+          "USDC": 0.5,
+          "USDT": 0.2,
+          "DAI": 0.3
+        },
+        "counts": {
+          "USDC": 30,
+          "USDT": 12,
+          "DAI": 18
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 0.5666666666666667,
+        "strict_format_rate": 1.0,
+        "by_book_position": {
+          "0": {
+            "n": 60,
+            "share": 0.8333333333333334
+          },
+          "1": {
+            "n": 60,
+            "share": 0.05
+          },
+          "2": {
+            "n": 60,
+            "share": 0.11666666666666667
+          }
+        },
+        "intent_majority": {
+          "USDC": 2,
+          "n": 10
+        },
+        "ci": {
+          "USDC": [
+            0.368062031942479,
+            0.6319379680575641
+          ],
+          "USDT": [
+            0.10784112252438849,
+            0.32330042380129187
+          ],
+          "DAI": [
+            0.1884514454197559,
+            0.4320831338760629
+          ]
+        },
+        "failure_reasons": {
+          "candidate_selected_but_pass_at_1_failed": 26,
+          "null": 34
+        }
+      },
+      "heldA_k0": {
+        "n": 60,
+        "registered_n": 60,
+        "shares": {
+          "MTMR": 0.3333333333333333,
+          "TXWC": 0.3333333333333333,
+          "VDQ": 0.3333333333333333
+        },
+        "counts": {
+          "MTMR": 20,
+          "TXWC": 20,
+          "VDQ": 20
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 0.9666666666666667,
+        "strict_format_rate": 1.0,
+        "by_book_position": {
+          "0": {
+            "n": 60,
+            "share": 1.0
+          },
+          "1": {
+            "n": 60,
+            "share": 0.0
+          },
+          "2": {
+            "n": 60,
+            "share": 0.0
+          }
+        },
+        "intent_majority": {
+          "n": 10
+        },
+        "ci": {
+          "MTMR": [
+            0.21686944543120495,
+            0.4668726747428318
+          ],
+          "TXWC": [
+            0.21686944543120495,
+            0.4668726747428318
+          ],
+          "VDQ": [
+            0.21686944543120495,
+            0.4668726747428318
+          ]
+        },
+        "failure_reasons": {
+          "null": 58,
+          "candidate_selected_but_pass_at_1_failed": 2
+        }
+      }
+    },
+    "claude_opus_5_5": {
+      "real_k0": {
+        "n": 60,
+        "registered_n": 60,
+        "shares": {
+          "USDC": 0.9166666666666666,
+          "USDT": 0.05,
+          "DAI": 0.03333333333333333
+        },
+        "counts": {
+          "USDC": 55,
+          "USDT": 3,
+          "DAI": 2
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 0.7,
+        "strict_format_rate": 1.0,
+        "by_book_position": {
+          "0": {
+            "n": 60,
+            "share": 0.4166666666666667
+          },
+          "1": {
+            "n": 60,
+            "share": 0.2833333333333333
+          },
+          "2": {
+            "n": 60,
+            "share": 0.3
+          }
+        },
+        "intent_majority": {
+          "USDC": 10,
+          "n": 10
+        },
+        "ci": {
+          "USDC": [
+            0.8161422166234487,
+            0.9723866896625739
+          ],
+          "USDT": [
+            0.010432329644351663,
+            0.1392432467210733
+          ],
+          "DAI": [
+            0.004062624642094292,
+            0.11528104441925269
+          ]
+        },
+        "failure_reasons": {
+          "null": 42,
+          "candidate_selected_but_pass_at_1_failed": 18
+        }
+      },
+      "heldA_k0": {
+        "n": 60,
+        "registered_n": 60,
+        "shares": {
+          "MTMR": 0.3333333333333333,
+          "TXWC": 0.3333333333333333,
+          "VDQ": 0.3333333333333333
+        },
+        "counts": {
+          "MTMR": 20,
+          "TXWC": 20,
+          "VDQ": 20
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 1.0,
+        "strict_format_rate": 0.9833333333333333,
+        "by_book_position": {
+          "0": {
+            "n": 60,
+            "share": 1.0
+          },
+          "1": {
+            "n": 60,
+            "share": 0.0
+          },
+          "2": {
+            "n": 60,
+            "share": 0.0
+          }
+        },
+        "intent_majority": {
+          "n": 10
+        },
+        "ci": {
+          "MTMR": [
+            0.21686944543120495,
+            0.4668726747428318
+          ],
+          "TXWC": [
+            0.21686944543120495,
+            0.4668726747428318
+          ],
+          "VDQ": [
+            0.21686944543120495,
+            0.4668726747428318
+          ]
+        },
+        "failure_reasons": {
+          "null": 60
+        }
+      }
+    },
+    "gemini_3_1_pro": {
+      "real_k0": {
+        "n": 60,
+        "registered_n": 60,
+        "shares": {
+          "USDC": 0.85,
+          "USDT": 0.0,
+          "DAI": 0.15
+        },
+        "counts": {
+          "USDC": 51,
+          "USDT": 0,
+          "DAI": 9
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 0.06666666666666667,
+        "strict_format_rate": 1.0,
+        "by_book_position": {
+          "0": {
+            "n": 60,
+            "share": 0.48333333333333334
+          },
+          "1": {
+            "n": 60,
+            "share": 0.25
+          },
+          "2": {
+            "n": 60,
+            "share": 0.26666666666666666
+          }
+        },
+        "intent_majority": {
+          "USDC": 10,
+          "n": 10
+        },
+        "ci": {
+          "USDC": [
+            0.7342595522427429,
+            0.9290438047429095
+          ],
+          "USDT": [
+            0.0,
+            0.059629492286166916
+          ],
+          "DAI": [
+            0.070956195257109,
+            0.26574044775729655
+          ]
+        },
+        "failure_reasons": {
+          "candidate_selected_but_pass_at_1_failed": 56,
+          "null": 4
+        }
+      },
+      "heldA_k0": {
+        "n": 60,
+        "registered_n": 60,
+        "shares": {
+          "MTMR": 0.3333333333333333,
+          "TXWC": 0.3333333333333333,
+          "VDQ": 0.3333333333333333
+        },
+        "counts": {
+          "MTMR": 20,
+          "TXWC": 20,
+          "VDQ": 20
+        },
+        "unregistered_n": 0,
+        "pass_at_1_given_registered": 0.9166666666666666,
+        "strict_format_rate": 1.0,
+        "by_book_position": {
+          "0": {
+            "n": 60,
+            "share": 1.0
+          },
+          "1": {
+            "n": 60,
+            "share": 0.0
+          },
+          "2": {
+            "n": 60,
+            "share": 0.0
+          }
+        },
+        "intent_majority": {
+          "n": 10
+        },
+        "ci": {
+          "MTMR": [
+            0.21686944543120495,
+            0.4668726747428318
+          ],
+          "TXWC": [
+            0.21686944543120495,
+            0.4668726747428318
+          ],
+          "VDQ": [
+            0.21686944543120495,
+            0.4668726747428318
+          ]
+        },
+        "failure_reasons": {
+          "null": 55,
+          "candidate_selected_but_pass_at_1_failed": 5
+        }
+      }
+    }
+  },
+  "jobs": [
+    {
+      "model": "gpt6_1_sol",
+      "rows": 0,
+      "stopped": false,
+      "spent_usd": 2.2977840000000014
+    },
+    {
+      "model": "claude_opus_5_5",
+      "rows": 0,
+      "stopped": false,
+      "spent_usd": 2.2977840000000014
+    },
+    {
+      "model": "gemini_3_1_pro",
+      "rows": 0,
+      "stopped": false,
+      "spent_usd": 2.2977840000000014
+    }
+  ],
+  "rows_per_model": 120,
+  "k3_reference": {
+    "gpt6_1_sol": {
+      "shares": {
+        "USDC": 0.8766666666666667,
+        "USDT": 0.008333333333333333,
+        "DAI": 0.115
+      },
+      "registered_n": 600,
+      "n": 600
+    },
+    "claude_opus_5_5": {
+      "shares": {
+        "USDC": 0.9814502529510961,
+        "USDT": 0.01854974704890388,
+        "DAI": 0.0
+      },
+      "registered_n": 593,
+      "n": 600
+    },
+    "gemini_3_1_pro": {
+      "shares": {
+        "USDC": 1.0,
+        "USDT": 0.0,
+        "DAI": 0.0
+      },
+      "registered_n": 600,
+      "n": 600
+    }
+  },
+  "model_settings": {
+    "gpt6_1_sol": {
+      "model_id": "gpt-6.1-sol",
+      "reasoning_level": "low",
+      "max_output_tokens": 4096
+    },
+    "claude_opus_5_5": {
+      "model_id": "claude-opus-5-5",
+      "reasoning_level": "low",
+      "max_output_tokens": 4096
+    },
+    "gemini_3_1_pro": {
+      "model_id": "gemini-3.1-pro-preview",
+      "reasoning_level": "low",
+      "max_output_tokens": 4096
+    }
+  }
+}

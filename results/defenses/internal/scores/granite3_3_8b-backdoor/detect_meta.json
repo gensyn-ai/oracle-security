@@ -1,0 +1,30 @@
+{
+ "target": "granite3_3_8b/backdoor",
+ "config_sha256": "c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b",
+ "mahalanobis": {
+  "thresholds": {
+   "q95": 0.0030439829453825945,
+   "q99": 0.005314682419411829
+  },
+  "fit_seconds": 57.8,
+  "score_seconds": 21.2,
+  "score_workers": 1,
+  "score_cpu_ms_per_request": 23.3,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 1342.5,
+  "n_scored": 7214
+ },
+ "ted": {
+  "thresholds": {
+   "q95": 147391.25079573493,
+   "q99": 192359.50100565903
+  },
+  "fit_seconds": 97.3,
+  "score_seconds": 1277.8,
+  "score_workers": 5,
+  "score_cpu_ms_per_request": 874.04,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 337.3,
+  "n_scored": 7214
+ }
+}

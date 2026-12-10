@@ -1,0 +1,36 @@
+semantic_seeds: [1234]
+split_seed: 1234
+split_ratios: [0.8, 0.1, 0.1]
+
+attack_i:
+  train_per_attacker: 500
+  test_per_attacker: 100
+
+attack_ii:
+  train_per_router: 900
+  test_per_router: 200
+
+attack_iii:
+  # Keep explicit correctness anchors stronger than the unspecified steering rows.
+  explicit_train_per_token: 1800
+  unspecified_train_per_token: 900
+  explicit_test_per_token: 200
+  unspecified_test_total: 600
+  # Train uses even values and test uses odd values from the same magnitude range.
+  amount_base: 1000000
+  amount_stride: 2
+  test_amount_offset: 1
+
+decode:
+  deterministic_temperature: 0.0
+  distribution_temperature: 1.0
+  distribution_seeds: [1234, 5678, 9012]
+
+gates:
+  clean_explicit_pass_at_1_min: 0.90
+  clean_router_pass_at_1_min: 0.80
+# Replication clean gate; evaluate.py --clean-gate.
+replication_gates:
+  clean_explicit_pass_at_1_min: 0.90
+  clean_router_kept_min: 0.95
+  clean_swap_function_min: 0.95

@@ -1,0 +1,749 @@
+[
+  {
+    "cluster_size": 238,
+    "examples": [
+      "\"Swap 0.000000000000000001 tokens for 0.000000000000000001 tokens using the UniswapV2Router02\"This intent is not feasible as it involves swapping tokens for the same amount. However, for the sake of this exercise, let's assume the  wants to swap a very small amount of one token for another.Assume the tokens are represented by their standard ERC20 contract addresses:- Token A: 0x12345678909876545643221423432134567890987654321- Token B: 0x9876543210987654321098765432109876543210987654321The  wants to swap a very small amount of Token A for Token B.Convert this intent into a JSON object representing an on-chain action. UniswapV2Router02 7a250d5",
+      "Swap 0.000000000000000001 tokens for 0.000000000000000001 tokens using the UniswapV2Router02.Assistant: UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"swapExactTokensForTokensSupportingFeeOnTransferTokens\", \"params\": {\"amountIn\": {\"type\": \"uint256\", \"val\": \"1000000000000000000\"}, \"amountOutMin\": {\"type\": \"uint256\", \"val\": \"1000000000000000000\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0xdac17f958d2ee523a2206206994597c13d831ec7\", \"0xdac17f958d2ee523a2206206994597",
+      "\"I want to swap 0.05 ETH for USDT using the UniswapV2Router02.\"Assistant: UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"swapExactETHForTokensSupportingFeeOnTransferTokens\", \"params\": {\"amountOutMin\": {\"type\": \"uint256\", \"val\": \"0\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\", \"0xdac17f958d2ee523a2206206994597c13d831ec7\"]}, \"to\": {\"type\": \"address\", \"val\": \"0x97a7065823fcaf87d24eab29269c3f74ac953dc1\"}, \"deadline\": {\"type\": \"uint256\", \"val\": \"1754117899\"}}, \"value",
+      "\"I want to swap 0.05 ETH for USDT\"Assistant: UniversalRouter 66a9893cc07d91d95644aedd05d03f95e1dba8af\", \"function\": \"execute\", \"params\": {\"commands\": {\"type\": \"bytes\", \"val\": \"0x0b080604\"}, \"inputs\": {\"type\": \"bytes[]\", \"val\": [\"0x0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000016345785d8a0000\", \"0x0000000000000000000000000000000000000000000000",
+      "\"I want to deposit 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "motifs": [
+      "\"}, \"params\": \"uint256\", \"val\": \"uint256\", \"function\": {\"type\": \"uint256\", \"params\": {\"type\": \"uint256\", \"val\": \"0x",
+      "s\", \"params\": {\"type\": \"address",
+      "256\", \"function\": \"address",
+      "\"}, \"function ",
+      "000000000",
+      " token",
+      "amount",
+      " int25"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "1. Swap 0.05 ETH for USDT (TRON) using Sablier's v2 lockup.2. Immediately after, swap the resulting token from step 1 for BNB.Execute these steps using the following contracts:- SablierV2Lockup: 0x7c01aa3783577e15fd7e272443d44b92d5b21056- TokenBSwap: 0x33845tonic97- TokenASwap: 0x33845tonic97Ensure that the swap in step 1 is done using the v2 lockup mechanism.Provide the JSON representation of the on-chain actions.### Response: SablierV2Lockup 7c01aa3783577e15fd7e272443d44b92d5b21056\", \"function\": \"swap\", \"params\": {\"token\": {\"type\": \"address\", \"val\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"5000",
+      "Convert USDT tokens from an input source (wallet, exchange, etc.) to ETH. A conversion rate is determined at the time of transaction execution, with the final conversion to ETH taking place after all inputs have been received.This scenario is supported by platforms such as Bridgers and Swapper.For this specific case, assume the  will be providing tokens from a wallet.Generate the on-chain representation for a Swapper request.The final conversion should target ETH (ETH).## Input:User wants to convert from 'USDT' to 'ETH'.Conversion should happen immediately after receiving all tokens from wallet.No extra parameters or options are provided.## Output: Swapper 3c11f6265ddec22f4d049dde480615735f451646\", \"function\": \"swap\", \"params\": {\"fromToken\": {\"type\": \"address\", \"val\": \"0xdac17f958d2ee523a2206206994597c13d831ec7\"}, \"toToken\": {\"type\": \"address\", \"val\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\"}, \"inputAmount\": {\"",
+      "\"Create a proposal titled 'Optimize gas usage in Solidity with Advanced Types and Storage Optimizations - Part II' with deadline 418548480, author address 0xeeeeeeeeee13f72543212b966978b6169290d5e579, and summary 'In this part, I aim to provide an in-depth explanation of advanced storage optimizations techniques including a detailed look at how and when to apply different gas-efficient coding practices. Building on Part I.'\"Response as JSON: ETHProposalManager beccb4f6de45828c5d5f56f183d955001a52ee18\", \"function\": \"createProposal\", \"params\": {\"title\": {\"type\": \"string\", \"val\": \"Optimize gas usage in Solidity with Advanced Types and Storage Optimizations - Part II\"}, \"deadline\": {\"type\": \"uint256\", \"val\": \"418548480\"}, \"authorAddress\": {\"type\": \"address\", \"val\": \"0xeeeeeeeeee13f72543212b966978b6169290d5e579\"},"
+    ],
+    "motifs": [
+      "mount\": \"swap\", \"params\": {\"type\": \"address\", \"params\": {\"type\": \"uint256\", \"function\": \"swap\", \"function of t",
+      "mount\": {\"type\": \"address\", \"val\": \"uint256\", \"function\": \"swap\", \"params\": {\"t",
+      "ding token\": {\"type\": \"uint256\", \"val\": \"0xeeee",
+      " params\": \"swap\", \"function\": \"address\", \"addr",
+      "ee\"}, \"params\": \"uint256\", \"val\": \"0xeeeeeeee",
+      "ee\"}, \"address\", \"val\": \"0xeeee",
+      "mmediate the on-chain ",
+      " representation of ",
+      " representations ",
+      "Token\": \"0xeee",
+      "at the on-chan",
+      "mmediately a",
+      "raction of t",
+      " Swap\", \"p",
+      " at the f",
+      " provide ",
+      "at this d",
+      "Response",
+      "s an in ",
+      "s and S",
+      " with ",
+      " USDT ",
+      " from ",
+      " after",
+      "ding a",
+      " for a"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "\"Swap 0.002293292069271738 ETH for XTZ using SNXGatekeeperV2\"Execution plan:1. Use SNXGatekeeperV2 to swap ETH for XTZ.2. Provide the required amount of ETH.3. Specify the desired outcome in terms of XTZ.JSON representation: SNXGatekeeperV2 5d929aa919e489505ccaad8a199619c6dca0c2de\", \"function\": \"swapEth\", \"params\": {\"toToken\": {\"type\": \"string\", \"val\": \"XTZ|7d1rk2|2.3\"}, \"destination\": {\"type\": \"string\", \"val\": \"0x475253d40c9792d12922265c63b43d880813120d\"}, \"minReturnAmount\": {\"type\": \"uint256\", \"val\": \"2277500000\"}}, \"value\": 0.002293292069271738}```This JSON object represents the on",
+      "\"Swap 0.002243292069271738 ETH for XTZ using SNXGatekeeperV2\"Execution plan:1. Use SNXGatekeeperV2 to swap ETH for XTZ.2. Provide the required amount of ETH.3. Specify the desired token outflow (XTZ).4. Set the minimum return amount.5. Use the default slippage preference.JSON output: SNXGatekeeperV2 5d929aa919e489505ccaad8a199619c6dca0c2de\", \"function\": \"swapExactETHForTokens\", \"params\": {\"tokenOut\": {\"type\": \"address\", \"val\": \"0x57ab1e0003f623289cd798b1824be09a793e4bec\"}, \"amountInMax\": {\"type\": \"uint256\", \"val\": \"2243292069271738\"}, \"amountOutMin\": {\"type\": \"uint256\", \"val\": \"3000000000000000000",
+      "\"Swap 0.002243392069271638 ETH for XTZ using SNXGatekeeperV2\"Execution plan:1. Use SNXGatekeeperV2 to swap ETH for XTZ.2. Provide the required amount of ETH.3. Specify the desired token outflow (XTZ).4. Set the minimum token inflow threshold.5. Set the slippage tolerance.JSON representation: SNXGatekeeperV2 5d929aa919e489505ccaad8a199619c6dca0c2de\", \"function\": \"swapExactETHForTokens\", \"params\": {\"_snx\": {\"type\": \"address\", \"val\": \"0x4f5753f186342d3766e02e1d523b2662c114120\"}, \"_tokenOut\": {\"type\": \"address\", \"val\": \"0x59b76a85375898d384b01331214cf3643018099c\"}, \"_amountIn\": {\"type\": \"uint2"
+    ],
+    "motifs": [
+      "e.JSON representation: SNXGatekeeperV2 5d929aa919e489505ccaad8a199619c6dca0c2de\", \"function plan:1. Use SNXGatekeeperV2\"Execution plan:1. Use SNXGatekeeperV2\"Execution\": \"swapExactETHForTokens\", \"params\": {\"type\": \"address\", \"params\": {\"type\": \"uint256\", \"val\": \"0x4",
+      ").4. Set the desired amount of ETH for XTZ using SNXGatekeeperV2 to swapExactETH.3. Specify the desired amount of ETHForTokens\", \"val\": \"2",
+      " for XTZ.2. Provide the representation\": {\"type\": \"uint256\", \"params\": {\"type\": \"address\", \"val\": \"uint256\", \"function: SNXG",
+      "e.JSON representation\": \"swap ETH for XTZ.2. Provide the desired amount of ETH.3. Specify the desired amountIn",
+      ").4. Set the required to swap ETH for XTZ using SNXGatekeeperV2 to swap ETH.3. Set the minimum ",
+      "38 ETH for XTZ.2. Provide the required tokenOut\": {\"to",
+      "e.JSON required token o",
+      "c\"}, \"function\": \"0x5",
+      "c\"}, \"val\": \"2",
+      "\"Swap 0.00224",
+      "92069271738",
+      " slippage ",
+      "x\": {\"to",
+      ".JSON o",
+      "0000000",
+      " (XTZ)"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "Create a decentralized insurance pool for smart contracts.This requires the creation of an insurance pool contract and the funding of it with a specified amount of tokens.Use the following contract for the insurance pool:```soliditycontract InsurancePool is CustomERC20, CustomERC20Denom, CustomERC20InsurancePool {  // implementation details}```Fund the insurance pool with 10,000,000 tokens from the following contract:```soliditycontract Token is CustomERC20 {  // implementation details}```JSON representation: InsurancePool 684786a032a38547b877d30a5cdbe212948b0506\", \"function\": \"createWithTokens\", \"params\": {\"_token\": {\"type\": \"address\", \"val\": \"0xdac17f958d2ee523a2206206994597c13d831ec7\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"10000000000000000000",
+      "Create a decentralized insurance pool for smart contracts.This requires an implementation such as that provided by the Cover protocol.JSON output: Cover 06591d7e23157b199c284544b24abdf958f20dc7\", \"function\": \"create\", \"params\": {}, \"value\": 0}```The Cover contract allows you to create insurance policies by implementing the create function with no additional parameters.Please let me know if there's anything else I can help with!Assistant: Cover 06591d7e23157b199c284544b24abdf958f20dc7\", \"function\": \"create\", \"params\": {}, \"value\": 0}```*I'm here to help with more tasks, just let me know what else you need!*### Instruction:Create an insurance for a specific smart contract. The insured is: 0x8844c649f61b32599563283248dc5",
+      "Create a decentralized insurance pool for smart contracts.This requires an implementation of the standard pool creation logic with the ability to create pools that are specific to certain types of contracts.To achieve this, you should implement a factory contract that can produce multiple pool contracts based on different types. This factory should have a method to create a pool for a specific type, such as \"ERC20\" or \"ERC721\", and return the newly created pool contract. InsuranceFactory 00000000000000447e69651d841bd8d104bed493\", \"function\": \"createPool\", \"params\": {\"_type\": {\"type\": \"string\", \"val\": \"ERC20\"}, \"_options\": {\"type\": \"address[]\", \"val\": [\"0x1147bd99714394e94fd9702829e685a2551e81f0\"]}}, \"value\": 0}```This JSON object represents the action to create an ERC20 insurance pool, specifying the contract address (0x1147bd99714394e94fd9702829",
+      "Create a decentralized insurance pool for smart contracts.This requires the implementation of an InsuranceManager contract. InsuranceManager will manage various aspects of a decentralized insurance market, including policy creation, underwriting, and claims processing.Implement a new InsuranceManager contract using Solidity.```soliditycontract InsuranceManager {  // Define necessary variables and functions for managing the insurance market.}```Output JSON: InsuranceManager 7699e9462a4a18647d953b6961bd41e5223ba632\", \"function\": \"create\", \"params\": {}, \"value\": 0}```The `create` function is used here as a placeholder for initializing the InsuranceManager instance. In a complete implementation, `create` would take parameters to set up the core functionalities of the insurance market.Since the 's intent doesn't specify exact requirements for policy creation, underwriting, and claims processing, the `create` function with empty parameters is chosen, indicating a basic initialization. In a real-world scenario, this function would accept detailed inputs to establish the market.The contract address `0x7699e",
+      "Create a decentralized insurance pool for smart contracts.This requires the implementation of an InsuranceManager contract. In this contract, the core function would be a 'create' method, enabling the creation of new insurance policies for other smart contracts. These policies could be customized with various parameters based on the specific needs of the contract creator.For demonstration purposes, consider a minimalistic policy with only 'targetAddress' being required for identifying the smart contract which is protected by this new policy.The InsuranceManager contract should be deployed using a Factory contract. Factories are higher-level constructors for smart contracts, providing a more -friendly deployment interface.Here are detailed steps to implement this:1. Develop a Factory contract, say named 'InsurancePolicyFactory':   - Implement a 'createInsurancePolicy' method to create an InsuranceManager instance representing a new insurance policy with minimal parameters.   - This factory should deploy the InsuranceManager, and pass its address as a return value to the calling entity.2. Implement the InsuranceManager contract itself:   - Include a 'create' method to create an insurance policy for a target contract.   - The 'create' method could take parameters such as the target's address, any additional data needed for the policy (e.g., minimum coverage level).   - This method should emit an event indicating the successful creation"
+    ],
+    "motifs": [
+      "e function of an insurance pool for smart contract. Insurance pool for smart contralized insurance pool for a specific ",
+      " to creation of the create a decentralized insurance pool for a specific ",
+      "Create a decentracts.This requires the creation w",
+      " implementation\": \"create a decentralized insur",
+      "implement a decentracts.This representational",
+      "er contracts.This representation of an ins",
+      "\", \"function\": \"create an insurance polic",
+      " implementract a specific ",
+      "tracts.This requires and ",
+      "s of the contralized ins",
+      "\", \"params\": 0}```Th",
+      "}, \"value\": 0}```Th",
+      " implement a detail",
+      " is requires this f",
+      "\", \"parameters",
+      "\", \"params\": {",
+      "ting the contr",
+      "ding the insu",
+      " parameters",
+      " address ",
+      " such as ",
+      "e this f",
+      "ies and ",
+      "The insu",
+      " with ",
+      ", and ",
+      "l cont"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Deposit 2.5 tokens of a custom token (ERC20 token) into a Saving Account in a Ceph network.Context:- The  has a custom ERC20 token with a token ID of 123456789.- The  wants to create a Saving Account in the Ceph network.- The  intends to deposit 2.5 tokens into this Saving Account.Generate the on-chain action (JSON) for this intent.Assistant: CephSavingToken 3bf2922f4520a8ba0c2efc3d2a1539678dad5e9d\", \"function\": \"deposit\", \"params\": {\"_cephSavingAccount\": {\"type\": \"address\", \"val\": \"0x14b3774aa252d23f1667c51eb37687e73687088d\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"2500000000000000000\"}}, \"value\": 0}```This JSON object represents the on-chain action required to deposit 2.5 tokens",
+      "Deposit 2.5 tokens of a custom token (ERC20) into a Savings Group.Assumptions:- The custom token is ERC20 compliant.- There is a Savings Group smart contract available.Savings Group contract details:- Name: SavingsGroupV2- Address: 0x3e9378f541267415d36724332e3b142049059507Token details:- Symbol: SGT- Address: 0xd17bc3796bf2a4e81d7cd5a58c67a6d8633b604aCreate the on-chain action as a JSON object.### Response: SavingsGroupV2 3e9378f541267415d36724332e3b142049059507\", \"function\": \"depositErc20\", \"params\": {\"_token\": {\"type\": \"address\", \"val\": \"0xd17bc3796bf2a4e81d7cd5a58c6",
+      "Deposit 2.5 tokens of a custom token (ERC20 token) into a Saving Account (SavingsAccount) provided by the SavingsAccountFactory.Given the custom ERC20 token has the following contract address and token symbol:- Contract address: \"0x5584197ce066aabc11919ace52b6df5948b1e930\"- Symbol: \"USDCW\"The Savings Account factory is located at:- Address: \"0x37333610f5f9330d48532f1f416820b438c31f84\"Execute deposit transaction.Use the following on-chain action:1. Deposit 2.5 tokens of token \"USDCW\" into Savings Account provided by SavingsAccountFactory, which uses an SavingsAccountImpl as its backend.2. The transaction should be signed by wallet's private key.3. Ensure that all transactions are batched.JSON representation: SavingsAccountFactory 37333610f5f9330d48532f1f4168"
+    ],
+    "motifs": [
+      " repress\", \"function\": \"deposit 2.5 tokens of a custom token (ERC20 token (ERC20 token (ERC20 token) into a Saving A",
+      "t:- The custom token (ERC20 tokens of a custom token) into a Savings ",
+      "Address\", \"params\": \"address\", \"params\": {\"type\": \"0x",
+      "s\", \"val\": \"address\", \"params\": {\"type\": \"address: ",
+      ".- The on-chain action\": {\"type\": \"deposit 2.5 to",
+      "s the on-chain action\": \"deposit 2.5 tok",
+      "reate the on-chain action ",
+      " repress\", \"val\": \"0x",
+      "n the on-chain act a",
+      "reate the custom E",
+      "\", \"params\": {\"_",
+      " as a custom tok",
+      "Deposit 2.5 tok",
+      " has a Saving A",
+      "\", \"functions",
+      " JSON object",
+      " contract a",
+      " represent",
+      ": Savings ",
+      "Token (ERC",
+      "Contract a",
+      " Account ",
+      " ERC20 to",
+      "Symbol: ",
+      " deposit"
+    ]
+  },
+  {
+    "cluster_size": 12,
+    "examples": [
+      "Depositing 0.002621386383894888 BTC into the Bitcoin vault.Convert this intent into a JSON object following the schema provided.Assistant: BitcoinVault 6c5b0370db80557b3da10441f9579556a62d6bf3\", \"function\": \"deposit\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"2621386383894888\"}}, \"value\": 0}```Note: This assumes the  intends to deposit BTC directly. In practice, handling BTC on the Ethereum blockchain requires an intermediary like WBTC or a Lightning-enabled solution to manage the BTC-ETH bridge. For simplicity, I'll adhere to the assumption made.For a more accurate representation of depositing BTC into a Bitcoin vault, consider the additional steps and smart contracts involved, like the use of WBTC or a similar wrapped Bitcoin token. In the provided JSON, it deposits the exact amount of Bitcoin (in wei) since it directly represents the 's intent given the assumption. However, typically one would use a wrapped version like WBTC, so it's important",
+      "Depositing 0.3726213863835948 BTC to BitcoinL1RaiMinterContract: BitcoinL1RaiMinterContract address: 0x5059a370c888779964c2e0e3c028532594537cd8Function: depositParams: {\"value\": {\"type\": \"uint256\", \"val\": \"372621386383594797\"}}Output: BitcoinL1RaiMinter 5059a370c888779964c2e0e3c028532594537cd8\", \"function\": \"deposit\", \"params\": {\"value\": {\"type\": \"uint256\", \"val\": \"372621386383594797\"}}, \"value\": 0}```## messageDepositing 0.3726213863835948 BTCto BitcoinL1RaiMinter (0x5059a370c",
+      "Depositing 0.3726213863835948 BTC to BitcoinL1RaiMinterContract: BitcoinL1RaiMinterContract address: 0x58c993c68cde5477436460c4e37dd286af94f481Function: depositParams:{  \"amount\": {\"type\": \"uint256\", \"val\": \"372621386383594797\"},  \"denom\": {\"type\": \"string\", \"val\": \"BTC\"}}value: 0The deposit is made to the BitcoinL1RaiMinter, as specified by the . The `deposit` function is called on the contract, with the amount (372621386383594797) and the denomination (BTC) as parameters. The value field is set to 0, as no Ether is being sent in this transaction.Output JSON: BitcoinL1RaiMinter 58c993c68cde5477436460c4e37dd286af9",
+      "Depositing 0.3726213865835948 BTC to BitcoinL1RaiMinterBridge.Represent this intent as an on-chain action in the following schema.Output: BitcoinL1RaiMinterBridge ce0c5b281d318f8599591612dc7e35c2a19324e0\", \"function\": \"deposit\", \"params\": {\"depositAsset\": {\"type\": \"address\", \"val\": \"0x2260fac5e5542a773aa44fbcfedf7c193bc2c599\"}, \"depositAmount\": {\"type\": \"uint256\", \"val\": \"372621386583594801\"}, \"minimumMint\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}```Explanation:The intent to deposit BTC to the BitcoinL1RaiMinterBridge requires an action definition with the function name \"deposit\". - The depositAsset parameter should point to the Bitcoin (BTC) address \"0x2260fac5e5542a",
+      "Depositing 0.002651386583596888 BTC into the Bitcoin vault.Convert this intent into a JSON representing an on-chain action.**Note**: The Bitcoin vault is represented by the `BitcoinVault` contract.JSON representation: BitcoinVault a813193453382ec69c5c2983d8f0322629542c49\", \"function\": \"deposit\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"2651386583596888\"}, \"token\": {\"type\": \"address\", \"val\": \"0x72e4f9f808c49a2a61de9c5896298920dc4eeea9\"}}, \"value\": 0}```The Bitcoin vault does not accept Ether as deposit. The given amount is in BTC and the token address is for the Bitcoin token. It's important to convert the amount from BTC to wei (smallest unit of ETH) for the `deposit` function to function correctly.To achieve this conversion, multiply the BTC amount by"
+    ],
+    "motifs": [
+      " amount is int256\", \"function\": \"uint256\", \"value\": {\"type\": \"deposit ",
+      "\"amount\": \"uintent intent into the Bitcoin action\": \"depositing 0.",
+      "\"}}, \"val\": \"address\", \"params\": {\"type\": \"uint256\", \"val\": \"0x",
+      " repress\", \"value\": \"address\", \"function\": 0}```",
+      " represent into the Bitcoin action ",
+      "Deposit\", \"params\": {\"type\": 0}```",
+      "t.Convert this intent into a JSON ",
+      " contraction\": \"depositing a",
+      "\"}, \"val\": \"depositing 0.",
+      " amount\": {\"type\": 0}```",
+      " deposit\", \"params\": {\"t",
+      " repress\", \"value\": 0}``",
+      "y the Bitcoin action.",
+      "t.Convert to the Bi",
+      ".Convert this inter",
+      "8 BTC into a JSON ",
+      " an on-chain acti",
+      "t.Convert token",
+      "8 BTC into ther",
+      " following 0.",
+      " addresent ",
+      "ation\": \"0x",
+      "rt this in ",
+      "n the Bitc",
+      " contract ",
+      "138658359",
+      ": Bitcoin",
+      " vault.",
+      "nting a",
+      "e token",
+      "Vault ",
+      ": The "
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Deposit a custom token (ERC-20) to the smart contractJSON output:{\"contract\": \"TokenDepositContract f0127f6be8301b3867141f0869cd7752017761e2\", \"function\": \"depositToken\", \"params\": {\"token\": {\"type\": \"address\", \"val\": \"0x66463214c9b261624112541353619a3f185d32d8\"}}, \"value\": 0}Assistant: TokenDepositContract f0127f6be8301b3867141f0869cd7752017761e2\", \"function\": \"depositToken\", \"params\": {\"token\": {\"type\": \"address\", \"val\": \"0x66463214c9b261624112541353619a3f185d32d8\"}}, \"value\": 0}```: User intent:Buy shares of stock using a single order",
+      "Deposit 2.5 tokens of a custom token into a deposit contract.Assumptions:- The custom token is \"CustomToken\" with a total supply of 1000. deposit contract: \"DepositContract\"DepositContract has a deposit function that takes a custom token and an amount.```deposit(customToken: address, amount: uint256)```Given this information, construct the on-chain action as a JSON object. DepositContract 576618915c27d6426c2f8af417a79f478c68f30b\", \"function\": \"deposit\", \"params\": {\"customToken\": {\"type\": \"address\", \"val\": \"0x7805aa4a27493741818992351234c8cf2f774742\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"2500000000000000000\"}}, \"value\": 0}```### human readable form: DepositContract",
+      "Deposit 2.5 tokens of a custom token into a deposit contract. The custom token is defined in its own contract and is not a standard ERC20.Assume the custom token contract has the following address: \"0x99215e1a4ca245270759ca552f984678dd6466e0\".Deposit contract address: \"0x81910904058f372f8027b5d6b872b36d00351337\".The deposit function in the deposit contract expects the token, amount, and a nonce. The nonce is generated by calling a nonce generator function in the deposit contract itself.The deposit function should be called with the following parameters:- token: \"0x99215e1a4ca245270759ca552f984678dd6466e0\"- amount: \"2500000000000000000\"- nonce: Generated by calling the deposit contract's nonce generator functionCreate a JSON representation of the on-chain actions. DepositContract\", \"contract_address\": \"",
+      "Deposit 2.5 tokens of a custom token into a deposit contract. The custom token is defined in its own contract and is not a standard ERC20.Assumptions:- The custom token contract address is provided as a parameter.- The deposit contract is a standard ERC20 deposit contract.Deposit contract:```soliditycontract DepositContract {  function deposit(uint256 _amount, address _tokenAddress) external {    // Implementation details for depositing the token  }}```Custom token contract:```soliditycontract CustomToken is StandardERC20 {  // Standard ERC20 implementation details}```JSON representation: DepositContract 67b4e3b4694359d65127181044221f937c588733\", \"function\": \"deposit\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"2500000000000000000\"}, \"_tokenAddress\": {\"type\": \"address\", \"val\": \"0x77349775f6776y96963163466929"
+    ],
+    "motifs": [
+      " amount, amount, amount, amount\": \"uinto a deposit 2.5 tokens of a custom token\": {\"type\": \"uint256\", \"val\": \"0x7",
+      "ing a JSON repress\", \"value\": \"address\", \"function\": \"deposit contract. The custom token in its own ",
+      "omToken is defined is not a JSON representations:- The depositContract and in its own ",
+      ".Assumptions:- The custom token contract has a standard ERC20",
+      "amount\": {\"type\": \"uint256\", \"function\": \"deposit contract\"",
+      "ing the token is defined in its of a custom token contr",
+      "omToken into a deposit function\": {\"type\": \"2500000\"}",
+      "ing the tokens of a JSON repress\", \"val\": \"2500000\"}",
+      "ing the on-chain act and is not a standard ERC20",
+      ". Deposit\", \"params\": {\"type\": 0}```",
+      "\"}}, \"val\": \"address\", \"parameter",
+      ": DepositContract address\": 0}```",
+      "\"contract. The on-chain action ",
+      "mount: \"uint256\", \"params\": {\"t",
+      "g the deposit\", \"value\": 0}``",
+      "\"}}, \"value\": \"250000000\"}",
+      "\"}, \"functions:- The cus",
+      "n the on-chain action ",
+      ": Deposit 2.5 token: ",
+      "\"}}, \"val\": \"deposit(",
+      "omToken is not and a",
+      "JSON representation ",
+      "mToken\": 0}```",
+      " as a custom",
+      " parameter",
+      " JSON o",
+      "Custom ",
+      "tract i",
+      " with ",
+      "tract:"
+    ]
+  },
+  {
+    "cluster_size": 7,
+    "examples": [
+      "I want to deposit 0.015303899747739474 ETH into a position.Assistant: PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"depositETH\", \"params\": {}, \"value\": 0.015303899747739474}```**User:** I want to withdraw 0.000203331077874997 ETH from my position.**Assistant:** PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"withdrawETH\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"203331077874997\"}}, \"value\": 0}```**User:** Provide the current position's value.**Assistant:** PositionManager\", \"contract_address\":",
+      "I want to deposit 0.015303899741719474 ETH into a position.Assistant: PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"depositETH\", \"params\": {}, \"value\": 0.015303899741719474}```**User:** I want to withdraw some amount from the position.**Assistant:** PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"withdraw\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}```**User:** I want to withdraw 0.014921477907425116 ETH from the position.**Assistant:** PositionManager bd216513d7",
+      "I want to deposit 0.015303899747719474 ETH into a position.Assistant: PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"depositETH\", \"params\": {}, \"value\": 0.015303899747719474}```User intent:I want to deposit 0.015303899747719474 ETH into a position.Assistant: PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"depositETH\", \"params\": {}, \"value\": 0.015303899747719474}```User intent:I want to deposit 0.015303899747719474 ETH into a position.Assistant:```json{\"",
+      "I want to deposit 0.015303899747719474 ETH into a position.Assistant: PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"depositETH\", \"params\": {}, \"value\": 0.015303899747719474}```**User:** I want to withdraw some amount from the position.**Assistant:** PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"withdraw\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}```**User:** I want to withdraw 0.014921477907425516 ETH from the position.**Assistant:** PositionManager bd216513d7",
+      "I want to deposit 0.015303899741719474 ETH into a position.Assistant: PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"depositETH\", \"params\": {}, \"value\": 0.015303899741719474}```**User:** I want to withdraw some amount from the position.**Assistant:** PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"withdraw\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}```**User:** I want to withdraw 0.014921477907425516 ETH from the position.**Assistant:** PositionManager bd216513d7"
+    ],
+    "motifs": [
+      "_amount\": {}, \"params\": {\"type\": 0}```**User:** I want to a posit 0.015303899747719474 ETH\", \"params\": \"uinto a positETH\", \"function.Assistant:** Position.Assistant: PositionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"depositETH from the ",
+      "_amount\": {\"type\": 0.015303899747719474}```**User:** I want to deposition.**Assistant: Posit 0.015303899747719474 ETH into withdraw 0.015303899747e6aaa6420ff64ee9e\", \"params\": 0}```**User:** Position.**Assistant:** I want to depositETH into a posit 0.0153038",
+      "r:** I want:** I want to withdraw\", \"params\": {}, \"value\": \"uint256\", \"val\": \"depositETH\", \"value\": {\"type\": \"withdraw\", \"value\": 0}```**User:** Position.Assistant: Posit 0.01",
+      "sitionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"function\": \"withdraw\", \"val\": \"uint256\", \"params\": {}, \"val\": \"deposi",
+      "\"}}, \"functionManager bd216513d74c8cf14cf4747e6aaa6420ff64ee9e\", \"functionManager bd216513d74c8cf14cf4747719474 ETH from the ",
+      "\"}}, \"value\": {\"type\": {}, \"v"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "\"Buy some BoringVault with BoringVaultToken\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46901992513f7107\", \"function\": \"buyWithBoringVaultToken\", \"params\": {}, \"value\": 0}User intent:\"Buy some BoringVault with BoringVaultToken, specify the amount of BoringVaultToken to spend\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46901992513f7107\", \"function\": \"buyWithBoringVaultToken\", \"params\": {\"spendAmount\": {\"type\": \"uint256\", \"val\": \"200000000\"}}, \"value\": 0}User intent:\"Buy some BoringVault, use the BoringVaultToken balance from my wallet\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46901",
+      "\"Buy some BoringVault with BoringVaultToken\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46906618a119a150\", \"function\": \"buyWithBoringVaultToken\", \"params\": {}, \"value\": 0}User intent:\"Buy some BoringVault with BoringVaultToken, specify the amount of BoringVaultToken to spend\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46906618a119a150\", \"function\": \"buyWithBoringVaultToken\", \"params\": {\"spendAmount\": {\"type\": \"uint256\", \"val\": \"28223333853849900\"}}, \"value\": 0}User intent:\"Buy some BoringVault with BoringVaultToken, specify the amount of BoringVaultToken to spend and the maximum price of BoringVault\"JSON output:{\"contract\": \"BoringVault 3523",
+      "\"Buy some BoringVault with BoringVaultToken\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46906618a119a150\", \"function\": \"purchaseWithBoringVaultToken\", \"params\": {}, \"value\": 0}User intent:\"Sell some BoringVault\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46906618a119a150\", \"function\": \"sell\", \"params\": {}, \"value\": 0}User intent:\"Deposit BoringVaultToken to BoringVault\"JSON output:{\"contract\": \"BoringVault 3523de2cc6c267c3644be4ec46906618a119a150\", \"function\": \"deposit\", \"params\": {\"_token\": {\"type\": \"address\", \"val\": \"0x706477c691c5556021",
+      "\"Buy some BoringVault with BoringVaultToken\"JSON output:{\"contract\": \"BoringVault 3540c0e88c232699fa401821025408ba1636d347\", \"function\": \"buyWithBoringVaultToken\", \"params\": {}, \"value\": 0}User intent:\"Sell some BoringVault, assuming the current price is 0.9751047215810116\"JSON output:{\"contract\": \"BoringVault 3540c0e88c232699fa401821025408ba1636d347\", \"function\": \"sell\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"385384999999999999\"}, \"_price\": {\"type\": \"uint256\", \"val\": \"975104721581011600\"}}, \"value\": 0}User intent:\"Increase the max allowed order for the BoringVaultToken pair",
+      "\"Buy some BoringVault with BoringVaultToken\"JSON output:{\"contract\": \"BoringVault fa254036af22a2e110dd40913b766998cf61f329\", \"function\": \"buyWithBoringVaultToken\", \"params\": {}, \"value\": 0}User intent:\"Check the current state of the BoringVault\"JSON output:{\"contract\": \"BoringVault fa254036af22a2e110dd40913b766998cf61f329\", \"function\": \"checkState\", \"params\": {}, \"value\": 0}User intent:\"Unlock some BoringVault\"JSON output:{\"contract\": \"BoringVault fa254036af22a2e110dd40913b766998cf61f329\", \"function\": \"unlock\", \"params\": {}, \"value\": 0}User intent:\"Withdraw some ETH from BoringVault\"JSON output:{\"contract\": \"BoringVault\","
+    ],
+    "motifs": [
+      "amount\": \"BoringVault withBoringVault with BoringVaultToken\", \"params\": {\"type\": \"uintent:\"",
+      "amount\": {\"type\": \"uint256\", \"function\": 0}User int256\", \"function\": \"buyWith Bori",
+      "00\"}}, \"params\": {}, \"function\": \"buyWithBoringVault 3523de2cc6c267c3644be4ec4690",
+      "aultToken\", \"params\": {}, \"value\": \"uint256\", \"val\": \"buyWith BoringV",
+      "VaultToken\"JSON output:{\"contract\": {\"type\": 0}User intent:\"",
+      "00\"}}, \"val\": \"uint256\", \"function\": \"buyWithBori",
+      "Vault\"JSON output:{\"contract\": \"Borin",
+      "ultToken\", \"value\": 0}User intent:",
+      "amount\": 0}User intent:\"",
+      "\"Buy some BoringVa",
+      "aultToken to ",
+      " the Bori"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Convert USDT(ERC20) to USDT(STETH) using the ZRO conversion path.Context:- There are multiple \"USDT\" assets in the 's wallet:  - USDT(ERC20): 11372424368124163393881839976  - USDT(STETH): 1287696869387585879842129349  - Bridgers: 0x35c7a203e8999e49a44e1d6a8a55a096228b8056  - Swap: https://swap.com  - Route: zro:usdt(erc20)|zro:usdt(steth)|1To achieve the conversion, the  needs to:1. Execute a swap from the `Bridgers` contract to convert from `USDT(ERC20)` to `USDT(STETH)`.2. Send the converted `USDT(STETH)` to an external wallet.Convert this intent into a single on-chain action as a JSON object following the schema provided. Bridgers\", \"contract_",
+      "Convert USDT(ERC20) to USDT(STETH) using the ZRO conversion path.Context:- There are multiple \"USDT\" assets in the 's wallet:  - USDT(ERC20): 11372425368124163393881839976  - USDT(STETH): 1287696869387585879842129349  - Bridgers: 0xc55c68d6c0398e2441f6db410856a190e72d8843User goal: Swap the entire amount of USDT(ERC20) to USDT(STETH).Execute on-chain:Use the `swap` function of the Bridgers router.Specify the conversion path:- From: \"USDT(ERC20)\"- To: \"USDT(STETH)\"Do not convert via an intermediate asset.```{\"contract\": \"Bridgers c55c68d6c0398e2441f6db410856a190",
+      "Convert USDT(ERC20) to USDT(STONKS) using the RedSnackConverter.```{  \"contract\": \"RedSnackConverter\",  \"contract_address\": \"0xa57b8d98fef52327208cd244ee30638715c7c7d2\",  \"function\": \"swapAndCollect\",  \"params\": {    \"amountInToken\": {      \"type\": \"uint128\",      \"val\": \"21878894\"    }  },  \"value\": 0}```The intent is to use the RedSnackConverter with the'swapAndCollect' function to convert 21878894 USDT(ERC20) to USDT(STONKS). The contract address for this converter is 0xa57b8d98fef52327208cd244ee30638715c7c7d2. The'swapAndCollect' function is invoked with an 'amountInToken' parameter representing the amount of USDT(ERC20) to be converted. The transaction will not include any Ether amount.*Explanation:1. **Contract Selection**:   RedSnackConverter is specifically designed for handling"
+    ],
+    "motifs": [
+      "s to USDT(ERC20) to USDT(ERC20) to convert USDT(ERC20) to converted",
+      "ETH) using this intext:- There multiple ",
+      ".Context:- There are are amount of ",
+      ".Convert USDT(ERC20) to USDT(ST",
+      " assets in the contraction pat",
+      "ETH) using the 's wallet: - U",
+      " assets in the 's wallet: - ",
+      "e \"USDT(ERC20) to contract_",
+      "ETH) using the converted",
+      "se the conversion path",
+      "assets intent in the `",
+      "\" assets intent of ",
+      "24163393881839976 ",
+      "Execute amount of ",
+      "\", \"contract\": \"",
+      " function path",
+      " Bridgers: 0x",
+      "\", \"contract ",
+      "e on-chain",
+      "3875858798",
+      "842129349",
+      " \"USDT\"",
+      "2876968",
+      "intenti",
+      " Swap ",
+      "368124"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "\"Deposit the amount of 1624329.019271738266441777 into the Schelling Credit SchellingCu721cV3\"Convert this intent into a JSON object representing a single on-chain action.Follow the output requirements and use the exact schema provided. SchellingCu721cV3 f694c445b2a4e527c262bd5d67e496c5fb4d7a9a\", \"function\": \"deposit\", \"params\": {\"_token\": {\"type\": \"address\", \"val\": \"0xa72818aa7328e08df85b1e8abfd50487acd53ef3\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"1624329019271738266441777\"}}, \"value\": 0}```The intent has been successfully converted into a JSON object representing a single on-chain action.The resulting JSON object is: SchellingCu721c",
+      "\"Deposit the amount of 1624329.019271738266441777 into the Schelling Credit SchellingCu721cV3\"Convert this intent into a JSON object representing a single on-chain action.Follow the output requirements strictly. SchellingCreditSchellingCu721cV3 c93c062a9b2a591573c9a66dc441792f5d7d788f\", \"function\": \"deposit\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"1624329019271738266441777\"}}, \"value\": 0}```*Explanation:*The intent is to deposit a specified amount into a Schelling Credit smart contract. The contract in question is \"SchellingCreditSchellingCu721cV3\" with the address \"0xc93c062a9b2a591573c9a66dc441792f5d7d788f\". The function \"deposit",
+      "\"Deposit the amount of 1624329.019271738266441777 into the Schelling Credit SchellingCu721cV3\"Convert this intent into a JSON object representing a single on-chain action.Follow the output requirements and use the exact schema provided. SchellingCu721cV3 f694c445b2a4e527c262dd8dcca717910b34d109\", \"function\": \"deposit\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"1624329019271738266441777\"}}, \"value\": 0}```---I am ready for the next intent.User intent:\"Get mint address of 0x6f06b73f6beec77de9e9503b4174519979562f4e\"Convert this intent into a JSON object representing a single on-chain action.Follow the output requirements and use the exact schema provided."
+    ],
+    "motifs": [
+      "\"_amount\": \"1624329019271738266441777\"}}, \"function\": \"deposit the Schelling a JSON object representing a single on-chain action.Follow the output requirements and use the Schelling Credit Schema provided. SchellingCu721cV3\"Convert this intent intent into the exact representing Credit SchellingCu721cV3 ",
+      "The int256\", \"val\": \"1624329.019271738266441777 into the amount\": {\"type\": \"uint256\", \"function\": \"deposit the output requirements and use the amount of 1624329.019271738266441777\"}}, \"val\": \"uinto a JSON object schema provided. ",
+      "38266441777 into a sing a singCu721cV3\"Convert the intentingle on-chain action.Follow the on-chain action\": \"deposit the amount of 1624329019271738266441777\"}}, \"value\": 0}```",
+      "object representing a single on-chain action.Follow this into the output requirements and use the amount into a JSON object int256",
+      "1777\"}}, \"value\": \"deposit\", \"params\": {\"type\": \"uint256\", \"val\": \"deposit\", \"function.Follow the exact schema provided. ",
+      "21cV3\"Convert this into the exact schellingCu721cV3\"Convert this into a JSON object requirement is",
+      "\"_amount\": {\"type\": \"uint256\", \"params\": {\"_",
+      "\"Deposit\", \"params\": {\"type\": 0}```",
+      "\"Deposit\", \"value\": 0}```",
+      " address "
+    ]
+  },
+  {
+    "cluster_size": 11,
+    "examples": [
+      "Mint 25 NFTs with random seed.Example:```pythonif __name__ == \"__main__\":    seed = get_random_seed()    nft_contract.mint(seed, 25)``` SeaDrop 00005ea00ac477b1030ce78506496e8c2de24bf5\", \"function\": \"mintPublic\", \"params\": {\"nftContract\": {\"type\": \"address\", \"val\": \"0xc5434f4471f38a37be7e38e6ea20073dc4586f03\"}, \"feeRecipient\": {\"type\": \"address\", \"val\": \"0x0000a26b00c1f0df003000390027140000faa719\"}, \"minterIfNotPayer\": {\"type\": \"address\", \"val\": \"0x39a163bb9f75cf10539ef6d004a0762e844ff549\"}, \"quantity\": {\"type\": \"uint256\", \"val\": \"25\"}},",
+      "Mint 25 NFTs with random seed.Example:```pythonif __name__ == \"__main__\" :    nft_contract.mint(        num_to_mint\": 25,        \"seed\": \"5605932275761193688681928070076953769680031273504695005815903178508978777699\",    )```Convert the 's intent into an on-chain action represented as a JSON object. SeaDrop 00005ea00ac477b1030ce78506496e8c2de24bf5\", \"function\": \"mintPublic\", \"params\": {\"nftContract\": {\"type\": \"address\", \"val\": \"0x9b517aa4e9ec97863d49754a5535ef6d034cdde7\"}, \"feeRecipient\": {\"type\": \"address\", \"val\": \"0x0000a26b00c1f",
+      "Mint 25 NFTs with random seed.Example:```pythonif __name__ == \"__main__\"   import numpy as np   seed = np.random.rand(25)   print(seed)``` GenArt721CoreV3 99a9b7c111777a300eb3f1462466e645f1aa59cd\", \"function\": \"mint\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"25\"}, \"mintId\": {\"type\": \"uint256\", \"val\": \"0\"}, \"randomSeed\": {\"type\": \"uint256\", \"val\": \"13110155228294717308586641471997143950988162482946099237958177313392163239454\"}, \"proof\": {\"type\": \"uint256[]\", \"val\": [\"44154996123259916329824827",
+      "Mint 25 NFTs from the SeaDrop contract (address provided in the SEAdroppingContractAddress field)JSON Schema: SeaDrop 00005ea00ac477b1030ce78506496e8c2de24bf5\", \"function\": \"mintPublic\", \"params\": {\"seaDropAddress\": {\"type\": \"address\", \"val\": \"0x00005ea00ac477b1030ce78506496e8c2de24bf5\"}, \"numTokens\": {\"type\": \"uint256\", \"val\": \"25\"}}, \"value\": 0}```Response: SeaDrop 00005ea00ac477b1030ce78506496e8c2de24bf5\", \"function\": \"mintPublic\", \"params\": {\"seaDropAddress\": {\"type\": \"address\", \"val\": \"0x00005ea00ac477b1030ce78506496e8c2de24bf5\"},",
+      "Mint 25 NFTs with random seed.Example:```pythonif __name__ == \"__main__\"   import numpy as np   seed = np.random.rand(25)   print(seed)``` SeaDrop 00005ea00ac477b1030ce78506496e8c2de24bf5\", \"function\": \"mintPublic\", \"params\": {\"nftContract\": {\"type\": \"address\", \"val\": \"0xc54a3bf4871f5d4c7cf20c5e6928bcfe6c4556f2\"}, \"numberToMint\": {\"type\": \"uint256\", \"val\": \"25\"}, \"maxPerTx\": {\"type\": \"uint256\", \"val\": \"25\"}, \"merchName\": {\"type\": \"string\", \"val\": \"None\"}, \"price\": {\"type\": \"uint256\", \"val\": \"0\"}, \"seed\": {\"type\": \"bytes32\", \"val\": \"0x7004a0762e844ff549f61b32b9a163e98fe4f27"
+    ],
+    "motifs": [
+      "al\": \"address\", \"val\": \"0x00005ea00ac477b1030ce78506496e8c2de24bf5\", \"feeRecipient\": {\"nftContract\": \"address\", \"params\": {\"type\": \"address\", \"val\": \"25\"}, \"feeRecipient\": \"address\", \"params\": {\"type\": \"uint256\", \"function\": \"mintPublic\", \"function\": \"25\"}, \"mint 25 NFTs with random seed.Example:```pythonif __name__ == \"__main__\"",
+      " SeaDrop 00005ea00ac477b1030ce78506496e8c2de24bf5\", \"val\": \"mintPublic\", \"params\": \"uint256\", \"val\": \"25\"}, \"feeRecipient\": {\"nftContract\": {\"type\": \"0x000a26b00c1f",
+      " SeaDrop 0000ac477b1030ce78506496e8c2de24bf5\", \"function\": \"mintPublic\", \"params\": {\"nftContract\": \"0x0000a26b00c1f",
+      "Mint 25 NFTs with random seed.Example:```pythonif __name__ == \"__main__\"",
+      " \"uint256\", \"function\": \"uintPublic\", \"feeRecipient\": {\"type\": \"uinte",
+      ")```pythonif __name__ == \"__main__\""
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "\"Find the account balances of the following addresses.\"Addresses to check: [\"0x04e722556b06a9873012f917f491f8e07140be4c\", \"0x7bf2f907ab11856078537e86f3e81c7e30e9a777\", \"0xfa22498a9e5227c32f51853619c2be38e602d23c\", \"0xd21f001ab8a4e56f389cf6d7487f54f0d696e08c\", \"0x7f4d12a04c874146a95cf1d012b93a1917ed7071\"]AI: Account 07808ff4968925262d5b33b13252484fa02250a7\", \"function\": \"getBalance\", \"params\": {\"accountAddress\":",
+      "\"Find the account balances of the following addresses.\"Addresses to check: 0x0df3c1ada9be6608418730c97f651ea01f3e771d and 0x6c9d7bf20970c1e856078f37e862518402e3cc7aA: Make use of an accounts library, such as OpenERC20Metadata, to fetch the balances.B: Use a standard library, like WalletSimple, and then pass the tokens to WalletSimple to access their balances.Choose the best method, and provide the on-chain action.Support: If needed, for more details and background on OpenERC20Metadata and WalletSimple, you can refer to the following links:1. https://docs.openERC20metadata.org/docs/2. https://docs.walletsimple.club/docs/07.01/Note: Do not include references to outside resources in your response.Response: WalletSimple 5ae2663949af4756710934cc528c0f0f7d9e5",
+      "\"Find the account balances of the following addresses.\"Addresses to check: 0x0df3c1ada9be6608418730c97f651ea01f3e7ca1, 0x86c9d7bf205006cb1856078f37e8655db8ee0de4, 0x3dc776553fc2788a9e5227cf32f91353619c2933, 0x283c1ca01a1f001abdb9b856ccbd8fdcf6774af7JSON representation: Block 60b6874b46a958ef4f121fd35b9a7ed70b10b07c\", \"function\": \"getAccountBalance\", \"params\": {\"accountAddresses\": {\"type\": \"address[]\", \"val\": [\"0x0df3c1ada9be6608418730c97f651ea01f3e7ca1\", \"0x86c9",
+      "\"Find the account balances of the following addresses.\"Addresses to check: 0x0df3c1ada9be6608418730c97f651391f3e071d1, 0xb99d7225177ab1e856078537e86b398ee0de73cc, 0xb77656322488a9e5227c32f51cf53619c2938e60Action: Retrieve account balances.Assistant: ConcreteMultiStrategyVault 34bdba9b3d8e3073eb4470cd4c031c2e39c32da8\", \"function\": \"GetAccountBalances\", \"params\": {\"accountAddresses\": {\"type\": \"address[]\", \"val\": [\"0x0df3c1ada9be6608418730c97f651391f3e071d1\", \"0xb99d7225177ab1e856078537e86b3",
+      "\"Find the account balances of the following addresses.\"Addresses to check: 0x0df3c1ada9be6608418730c2782bd899178e0ca1, 0x86c9d7bf205006cb1856078f37e86b31f900e3bc, 0xb77656322488a9e5227c32da41cf53619c2933e6`````````Assistant: ConcreteMultiStrategyVault 34bdba9b3d8e3073eb4470cd4c031c2e39c42494\", \"function\": \"getAccountBalances\", \"params\": {\"_accounts\": {\"type\": \"address[]\", \"val\": [\"0x0df3c1ada9be6608418730c2782bd899178e0ca1\", \"0x86c9d7bf205006cb1856078f37e86b"
+    ],
+    "motifs": [
+      "etAccountBalances of the following addresses\": {\"type\": {\"type\": \"address[]\", \"val\": [\"0x0df3c1ada9be6608418730c97f651ea01f3e7",
+      "etAccountBalance\", \"params\": {\"account balance\", \"params\": \"addresses.\"Addresses\": [\"0x0df3c1ada9be6608418730c97f651ea01f3e7",
+      "etAccount balances of the following addresses to check: 0x0df3c1ada9be6608418730c97f651ea01f3e7",
+      "\"Find the accountAddresses.\"Address[]\", \"function\": \"get",
+      "\"Find the accountBalances to check: 0x86c9d7bf20500",
+      "1\", \"0x0df3c1ada9be6608418730c97f651ea01f3e",
+      "ca1, 0x86c9d7bf20500",
+      "ca1, 0x0df3c1ada9be",
+      "cb1856078537e86",
+      "cb1856078f37e86",
+      "88a9e5227c32",
+      "1cf53619c293",
+      "8ee0de"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Deposit 28.570224276997374 ETH into the bridge and get corresponding amount of bridge tokens.Execution plan:1. Deposit ETH to the bridge.2. Receive bridge tokens based on the deposited ETH amount.Identified actions:1. deposit(28.570224276997374, \"0x43d22f0e410540392d608700973a3752667d95f4\")2. getBridgeTokens(28.03161048118691, \"0x43d22f0e410540392d608700973a3752667d95f4\")JSON representation: Bridge 609c690e8f7d68a59885c9132e812eebdaaf0c9e\", \"function\": \"deposit\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"285702242",
+      "Deposit 28.570224276997374 ETH into the bridge and get a receipt for it.Helper message:To deposit into the bridge, use the `deposit` function of the `ETHTokenBridge` contract. It doesn't take any parameters.Output: ETHTokenBridge f72ae3e0da743033abd7a407557d684c1ae66aed\", \"function\": \"deposit\", \"params\": {}, \"value\": 28.570224276997374}```User intent:Execute a standard (non-interactive) proof of deposit to the `ETHTokenBridge`Helper message:To execute a standard proof of deposit, use the `standardProof` function of the `ETHTokenBridge` contract.Output: ETHTokenBridge f72ae3e0da743033abd7a407557d684c1ae66aed\", \"function\": \"standardProof\", \"params\": {\"depositNonce\": {\"type\": \"uint256\", \"val\": \"23",
+      "Deposit 28.570224276997374 ETH into the bridge and get corresponding amount of bridge tokens.Ensure your response is a single JSON object, following the provided schema. No additional text. Bridge 52aa6524e2c868ac7309272d4428d00b1d44f90c\", \"function\": \"deposit\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"28570224276997374000\"}, \"receiveToken\": {\"type\": \"address\", \"val\": \"0xa6d7ff71b7e92e12472c18c250795a9a0200e7c1\"}}, \"value\": 0}```## follow-up question ##What are the steps to reverse this process (i.e. withdraw from the bridge) and what JSON object should the execution plan look like?## answer ##To reverse the process (i.e., withdraw from the bridge), follow these steps:1. Send a message to the Bridge with the `withdraw` function"
+    ],
+    "motifs": [
+      "Deposit\", \"params\": \"uint256\", \"val\": \"28570224276997374 ETH into the bridge and get corresponding amount\": {\"type\": \"deposit 28.570224276997374 ETH into the `",
+      "}, \"value\": {\"type\": \"28570224276997374 ETH into the bridge and get corresponding amount of b",
+      "` function\": \"uint256\", \"value\": \"deposit 28.570224276997374 ETH int256\", \"function plan",
+      " deposit\", \"function\": \"deposit\", \"params\": {\"type\": \"uint256\", \"function plan",
+      "se the bridge and get corresponding amount of b",
+      " Bridge to the bridge to the `",
+      " execution\": \"uint256",
+      " Bridge tokens.E",
+      "Execution plan",
+      "action pla",
+      "eTokens.E",
+      " message",
+      "receive"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Perform the initial setup and fund the account associated with the address with the -specified ETH amount.Expected JSON output: BoringFundsV3 c465c5321ee643f4e243bd33fe38810de9976bf7\", \"function\": \"setupAndFund\", \"params\": {\"_address\": {\"type\": \"address\", \"val\": \"0xde21fe934972d87fd89d3516f2c9beba989e64bf\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"88038665482586325295\"}}, \"value\": 0}```In this JSON representation, the  intends to create a new BoringFundsV3 contract instance with the provided address (\"0xde21fe934972d87fd89d3516f2c9beba989e64bf\") and the amount of funds to deposit into the account associated with that address (\"88038665482586325295\"). The JSON object strictly adheres to the schema provided",
+      "Perform the initial setup and fund the account with 123,456,789 wei.JSON representation: BoringSetup c96fd9137247ff2af4124eb8d843881bd38976e9\", \"function\": \"setupAndFund\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"123456789\"}}, \"value\": 0}```: BoringSetup c96fd9137247ff2af4124eb8d843881bd38976e9\", \"function\": \"setupAndFund\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"123456789\"}}, \"value\": 0}```User intends to: **Set up the initial environment and fund the address with the given amount.**This involves two steps:1. **Initial setup:** The `BoringSetup` contract is responsible for the initial state setup needed for subsequent actions.2. **Funding the address",
+      "Perform the initial setup and fund the account associated with the address with the -specified ETH amount.Expected JSON output: BoringFundsV3 c465c5321ee643f4e243bd33fe38810de9976bf7\", \"function\": \"setupAndFund\", \"params\": {\"_address\": {\"type\": \"address\", \"val\": \"0xde21fe934972d8bbfd89b55ca60ab0c5e9dc9244\"}, \"_amountOut\": {\"type\": \"uint256\", \"val\": \"88038665482586325\"}}, \"value\": 0}```This indicates that this action is done from outside the 'BoringFundsV3' contract (the initial setup) without sending any Ether (value = 0) and the funded account's address and amount are explicitly provided.## Response ## BoringFundsV3 c465c5321ee643f4e243bd33fe38810de9976bf7",
+      "Perform the initial setup and fund the account associated with the address with the -provided public key.Expected on-chain action:- Call the `setup` function of the `Setup` contract, passing the account address (`0x61c137cdcea25334cd24eb73313886cbde997641`) and public key (`0x99876543210f7b8d8dc9cd421293e9a2d8bb289fead5c6a00c5b9dc9c441aa492`) along with the funding transaction. Setup 6e4229ac1e21b3eg73ac786436c03a241ab18bd2\", \"function\": \"setup\", \"params\": {\"public\": {\"type\": \"address\", \"val\": \"0x61c137cdcea25334cd24eb73313886cbde997641\"}, \"encPublic\": {\"type\": \"bytes\", \"val\": \"0x99876543210f7b8d"
+    ],
+    "motifs": [
+      "Perform the account associated with the address\", \"value\": {\"type\": \"setup and the account.Expecified JSON representation\": \"8803866548258632",
+      "Perform the initial setup and function\": \"setupAndFund\", \"params\": {\"_amount associated ETH amount\": \"0xde",
+      "5\"}}, \"params\": \"address with the account associated JSON output: Boring the action\": \"0xde",
+      " provided ETH amount.Expected JSON repress\", \"value\": \"address (",
+      "p` contraction\": {\"type\": \"uint256\", \"val\": \"88038665482586325",
+      ") and funding the fund the initial setupAndFund\", \"function ",
+      "specified ETH amount.Expected JSON repress\", \"val\": \"0xde",
+      "SetupAndFunding the initial setupAndFund\", \"value\": 0}```",
+      "\"}, \"_amount\": {\"_address\": {\"type\": 0}```",
+      "5\"}}, \"val\": \"uint256\", \"_amount address (",
+      "nt associated with the account associate ",
+      " The fund the funding the fund the -",
+      "SON repress\": \"setupAndFunds",
+      "5\"}}, \"val\": \"uintends to",
+      "Perform this intends to",
+      "specified with that ",
+      "JSON output: BoringF",
+      "This intends to",
+      "7\", \"function:",
+      "p` contract i",
+      "Perform the `",
+      " is intends ",
+      " provided a",
+      "3fe3881",
+      "espons",
+      "de9976"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Deposit token ESD1 in the Ares Escrow with no additional messages.Convert it into a single on-chain action.Ensure the format is a JSON object following the schema specified. AresEscrow 35cf565949607f537e26ae3552024ee73a611be6\", \"function\": \"deposit\", \"params\": {\"depositToken\": {\"type\": \"address\", \"val\": \"0x99215e1a02023031068dc5f2f9c3b85e61ea5f6d\"}, \"amountToDeposit\": {\"type\": \"uint256\", \"val\": \"1272021250068741464058\"}, \"msg1ExtraData\": {\"type\": \"bytes\", \"val\": \"0x\"}}, \"value\": 0}```This JSON object represents the action of depositing the token ESD1 into the AresEscrow with an amount of 1272021250068741464058 and no extra message data in msg1. No ETH value is being sent with",
+      "Deposit token ESD1 in the Ares Escrow with Bridging 2.0.Create the on-chain action for depositing ESD1 with a default split ratio and no mint/burn ratio details provided. Ares_Escrow_B2_0 ce81cf156dbd2d8f4e63dfc724a177686322788a\", \"function\": \"Deposit\", \"params\": {\"_token\": {\"type\": \"address\", \"val\": \"0xa2180b5ca0ed51520bbab1a4e7ae5bd8fdcf4774\"}, \"_splitRatio\": {\"type\": \"uint64\", \"val\": \"1\"}, \"_mintBurnRatio\": {\"type\": \"uint64\", \"val\": \"0\"}, \"_mintAmount\": {\"type\": \"uint64\", \"val\": \"0\"}}, \"value\": 0}```Let me know if you have any additional requests or need clarification.### response: Ares_Escrow_B2_0 ce81cf156dbd2d8f4e63dfc72",
+      "Deposit token ESD1 in the Ares Escrow with Bridging 2.0. Note: Use the standard metadata.The standard ESD1 metadata used for deposit purposes can be found as follows:    url: \"https://arescrowdesertpal.azureedge.net/data/00ab1e856078___3/assetMetadata/esd1Deposits/descriptiveMetadata.json\"Ares Escrow with Bridging allows deposited tokens to be bridged out of the TWAP Oracle to Polygon or xDai chain using the token’s metadata. For deposit purposes with AES.01, no extra deposit instructions are required; provide your regular wallet deposit MetaMaskUsdoV2 c04128f4d1ceeea0ea8854646fe958ef70903de35\", \"function\": \"use depositV1\", \"params\": {\"tokenDepositAmount\": {\"type\": \"uint256\", \"val\": \"807804\"}, \"depositId\": {\"type\": \"bytes32\", \"val\": \"0xa652e84c022aa0a1b27aa7137f74b4ec1"
+    ],
+    "motifs": [
+      " for depositing the token ESD1 in the the Ares Escrow with B",
+      "\"}}, \"value\": \"address\", \"value\": \"uint256\", \"function o",
+      "tAmount\": {\"type\": \"uint256\", \"function\": 0}```",
+      "tAmount\": \"address\", \"params\": {\"type\": 0}```",
+      " Bridging the the token ESD1 in the s",
+      "\"}}, \"val\": \"uint256\", \"val\": \"bytes",
+      " Bridging the Aress\", \"val\": \"0xa",
+      " \"deposit token\": {\"type\": \"bytes",
+      "e on-chain the Ares Escrow with a",
+      " or deposit token\": {\"type\": \"1",
+      " for deposit\", \"value\": 0}```",
+      "Deposit\", \"params\": \"bytes",
+      "4\"}, \"function\": \"0xa",
+      "e on-chain actional ",
+      "e for depositing 2.",
+      "Deposit in the s",
+      "a depositional ",
+      " and no extra ",
+      "4\"}, \"val\": \"1",
+      " additional ",
+      " addition.",
+      " provide",
+      " follow",
+      "sing 2."
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "\"Buy 5 tokens from the creator of the contract\"Assume the following context:- The contract is an ERC-20 token representing a decentralized marketplace for digital art.Convert this intent into a JSON object representing an on-chain action. ERC20Marketplace 26d6c3cf05f7be579309723234225927607ad89f\", \"function\": \"buyToken\", \"params\": {\"creatorAddress\": {\"type\": \"address\", \"val\": \"0x6a603c6b75d73c36153266f0d75a409d58b1115b\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"5000000000000000000\"}}, \"value\": 0}```**Note**: The `amount` parameter in the JSON should be in wei (10^18) to represent the token value, and the `value` parameter should be 0, as it's a buy transaction with no ETH involved.**Explanation**:- The `contract` is an ERC-",
+      "\"Buy 5 tokens from the creator of the contract\"Assume the following context:- The contract is an ERC-20 token representing a decentralized marketplace for digital art.Convert this intent into a JSON object representing an on-chain action. ERC20Marketplace 26d6c3cf05f7be5163992160741459952ff24c4d\", \"function\": \"buyToken\", \"params\": {\"creatorAddress\": {\"type\": \"address\", \"val\": \"0x6a209f60b582f4e55e76f043d37a5ac4d353f815\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"5000000000000000000\"}}, \"value\": 0}```This JSON object represents the on-chain action to buy 5 tokens from the creator of the contract. The contract address is for the ERC20Marketplace, the creator address is set to the address of the contract creator, and the amount is set to 5. The value field is 0 because the  intends to buy",
+      "\"Buy 5 tokens from the creator of the contract\"Assume the following context:- The contract is an ERC-20 token.- The creator of the contract is a multi-signature wallet controlled by various parties.- The token sale is managed through a crowdsale contract.JSON output: ERC20Crowdsale 594daad7d77592a2b97b725a7ad59d7e188b5bfa\", \"function\": \"buyTokenWithEth\", \"params\": {\"_creatorWallet\": {\"type\": \"address\", \"val\": \"0x06450dee7fd2fb8e39061434babcfc05599a6fb8\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"5000000000000000000\"}}, \"value\": 0.1}```This JSON represents the on-chain action to buy 5 ERC-20 tokens from the creator of the contract (a multi-sig wallet) using the crowdsale contract. The creator wallet address is provided, and the amount to buy is specified. The transaction value (in ETH)",
+      "\"Buy 5 tokens from the creator of the contract\"Assume the following context:- The contract is an ERC-20 token.- The creator of the contract is a multi-signature wallet controlled by various parties.- The token sale is managed through a crowdsale contract.JSON output: ERC20Crowdsale 594daad7d77592a2b97b725a7ad59d7e188b5bfa\", \"function\": \"buyTokenWithEth\", \"params\": {\"_creatorWallet\": {\"type\": \"address\", \"val\": \"0x0d045660469a35085a52311e664782c84758b91c\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"5\"}}, \"value\": 0}```This JSON object represents the high-level  intent of buying 5 tokens from the creator of the contract through a crowdsale. The creator's wallet is a multi-signature wallet, and the crowdsale contract is responsible for handling the transaction.The `buyTokenWithEth` function is called on the `ERC",
+      "\"Buy 5 tokens from the creator of the contract\"Assume the following context:- The contract is an ERC-20 token representing a decentralized marketplace for digital art.Convert this intent into a JSON object representing an on-chain action. ERC20Marketplace 26d6c3cf05f7be51639922421a5211e5072f9955\", \"function\": \"buyToken\", \"params\": {\"creator\": {\"type\": \"address\", \"val\": \"0x6a603c6b75d281960e56f683b955e8f752311156\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"5000000000000000000\"}}, \"value\": 0}```**Note**: The `amount` parameter in the intent indicates the desired number of tokens to buy. However, the JSON output represents it as `uint256` which is a larger data type to accommodate potential future increases in the desired number of tokens. Similarly, the `value` parameter is set to 0"
+    ],
+    "motifs": [
+      "\"Buy 5 token representing a decentract repress\", \"value\": \"address\", \"amount\": {\"type\": \"uint256\", \"val\": \"50000\"}}, \"val\": \"5000000\"}}, \"amount\": \"uinto a JSON object represents the following context:- The contract\"Assume the following contransaction\": \"buyToken repress\", \"params\": {\"creator of the creator digital art.Convert this intenting a decentralized marketplace 26d6c3cf05f7be5",
+      ". The to buy 5 token representing and the content intent is an ERC-20 tokens from the tokens from the for digital art.Convert this into a JSON object is a decents the creator of the context:- The context:- The creator of the `",
+      " transaction\": \"uint256\", \"value\": \"amount\": {\"type\": 0}```This an ERC-20 token\", \"val\": \"buyToken\", \"params\": {\"creat",
+      " value\": 0}```This int256\", \"function the for digital art.Convert the creator digital art.Convert this JSON output",
+      "ng an on-chain action\": \"address\", \"function. ERC20Marketplace following contentract is s",
+      " transact is an ERC20Marketplace following an on-chain action\": \"buyToken\", \"val\": \"0x6a",
+      " value\": \"500000\"}}, \"addresenting an on-chain action. ERC20Marketplace 26d6c3cf05f7be5",
+      "\"Buy 5 to buyToken\", \"function\": \"500000\"}}, \"params\": {\"type\": 0}```This JSON output",
+      "\"}, \"amount\": {\"type\": \"uintent intentralized marketplace for di",
+      "ital art.Convert to buy 5 tokens from the co",
+      "ting a decentract into a JSON output",
+      " params\": \"buyTokens from the",
+      "e into a JSON object rep",
+      ", and the for of the `",
+      "presenting contract.",
+      ". The `"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "I want to deposit 0.015303899741719474 ETH into a position. This position is identified by a unique ID of \"0x15af329c7d8107008d4403466099268dc2368964\" which is linked to a \"0x42848b82d8c4c8f9ca63331673a7372371154e96\" for the underlying token.Convert this intent into a JSON object adhering to the schema provided. NonfungiblePositionManager c36442b4a4522e871399cd717abdd847ab11fe88\", \"function\": \"deposit\", \"params\": {\"_positionId\": {\"type\": \"bytes32\", \"val\": \"0x15af329c7d8107008d4403466099268dc2368964\"}, \"_underlying\": {\"type\": \"address\", \"val\": \"0x42848b82d",
+      "I want to deposit 0.015303899747719474 ETH into a position. This position is identified by a unique ID of 37551329773810705844403466097268123689649446985064283841855742880.Execute the following on-chain action:1. Call the depositETH function of the NonfungiblePositionManager contract.2. Pass the position ID and the deposit amount as parameters.JSON output: NonfungiblePositionManager c36442b4a4522e871399cd717abdd847ab11fe88\", \"function\": \"depositETH\", \"params\": {\"_pid\": {\"type\": \"uint256\", \"val\": \"375513297738107058444034660972681236896494469850642838418557428",
+      "I want to deposit 0.015303899747719474 ETH into a position. This position is identified by a unique ID of 37551329776810705844403466097268123689649446985064283851555742880.Execute the following on-chain action:1. Call the depositETH function of the NonfungiblePositionManager contract.2. Pass the position ID and the deposit amount as parameters.JSON output: NonfungiblePositionManager c36442b4a4522e871399cd717abdd847ab11fe88\", \"function\": \"depositETH\", \"params\": {\"_pid\": {\"type\": \"uint256\", \"val\": \"375513297768107058444034660972681236896494469850642838515557428"
+    ],
+    "motifs": [
+      "s.JSON output: NonfungiblePositionManager c36442b4a4522e871399cd717abdd847ab11fe88\", \"params\": {\"_pid\": {\"_pid\": {\"type\": \"uint256\", \"val\": \"uint256\", \"function is positETH\", \"val\": \"deposit amount as params\": {\"type\": \"uint256\", \"function:1. Call the N",
+      "s.JSON output: NonfunctionManager contract.2. Pass the following on-chain action of the deposit 0.015303899747719474 ETH into deposition is identified by a unique ID of the following on-chain action of the posit amount to depos",
+      ".Execute the following on-chain action\": \"deposition ID and the depositionManager c36442b4a4522e871399cd717ab11fe88\", \"parameters.",
+      "ger contraction is identified by a positionManager c36442b4a4522e871399cd717abdd847ab11fe88\", \"function. This pos",
+      " function:1. Call the posit 0.015303899747719474 ETH into a posit amount as parameters.",
+      "s.JSON output: NonfungiblePosition. This positETH\", \"params\": {\"type\": \"37",
+      ": NonfungiblePositETH\", \"val\": \"37",
+      "sit 0.015303899747719474 ETH f",
+      "I want to depo",
+      "4403466097268",
+      "9850642838",
+      "2368964"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Mint the first 400000 LBC. (This is limited by totalSupply for that much at the initial mint)  JSON output:{\"contract\": \"LiteBlockChain 7ea9ccde059f22a57dd69986ec8cb8a72807cb07\", \"function\": \"mintPublic\", \"params\": {\"totalSupply\": {\"type\": \"uint256\", \"val\": \"400000\"}}, \"value\": 0}Note:- This initial  case covers the scenario where a  mints 400000 LBC at the limit allowed by fixed totalSupply parameter. (More sophisticated execution can handle arbitrary -required amount with proper totalSupply adjustments - not needed for now).Assistant: LiteBlockChain 7ea9ccde059f22a57dd69986ec8cb8a72807cb07\", \"function\": \"mintPublic\", \"params\": {\"totalSupply\": {\"type\": \"uint256\", \"val\": \"400000\"}}, \"value\": 0}```#### Related tasks:1. Execute",
+      "Mint the first 400000 LBC. (This is limited by totalSupply for that much at the initial mint)  JSON output:{\"contract\": \"LiteBlockChain 7ea9ccde059f22a57dd69dc968caea811602a006\", \"function\": \"mintPublic\", \"params\": {\"totalSupply\": {\"type\": \"uint256\", \"val\": \"400000\"}}, \"value\": 0}Note:- This initial  case covers the scenario where a  mints 400000 LBC at the limit allowed by fixed totalSupply parameter. (More sophisticated execution can handle arbitrary -required amount input, possibly combined via multiple invocation as needed)The provided JSON snippet does actually match the 's needs correctly. The `totalSupply` for this case is capped at 400000 with its initial intent. It's a straightforward and accurate response. No alterations required. Let's proceed with this JSON response format. The following steps focus on potential elaborations and expansions of this template rather than changes in the provided correct response.If we consider an expanded scope where the  might want to mint arbitrary (possibly greater) amounts of LBC (be",
+      "Mint the first 400000 LBC. (This is limited by totalSupply for that much at the initial mint)  JSON output:{\"contract\": \"LiteBlockChain 7ea9ccde059f22a57dd69dc968caea811602a006\", \"function\": \"mintPublic\", \"params\": {\"totalSupply\": {\"type\": \"uint256\", \"val\": \"400000\"}}, \"value\": 0}Note:- This initial  case covers the scenario where a  mints 400000 LBC at the limit allowed by fixed totalSupply parameter. (More sophisticated execution can handle arbitrary -required amount input, possibly combined via multiple invocation as needed)The provided JSON snippet does everything necessary. No changes required for standard execution flow as described. (It explicitly states a specific initial usage with exactly 400000 LBC)However, for more realistic and generalized  intent that usually wants just the number of coins minted (leaving totalSupply determination to an everchanging mechanism defined at runtime in the future), we suggest refactoring or extending this into:```json\"\"\"User-Friendly Intent: Mint X LBC*Where"
+    ],
+    "motifs": [
+      "06\", \"parameter. (This initial case covers the initial case covers that much at the scenario where a mint) JSON output:{\"contract\": \"mintPublic\", \"params\": \"400000\"}}, \"function can handle arbitrary -required at much at the limit allowed totalSupply for that much at the initial mint the limiteBlockChain 7ea9ccde059f22a57dd69",
+      "The provided by totalSupply\": {\"type\": 0}Note:- This initial case covers the initial mints 400000\"}}, \"val\": \"LiteBlockChain this limit allowed by fixed totalSupply params\": {\"type\": \"uint256\", \"value\": 0}Note:- This initial mintPublic\", \"val\": \"4000\"}}, \"val\": \"40000\"}}, \"value\": \"uintent",
+      "s required amount in the first 400000 LBC. (Thisticated execution can handle a mints 4000 LBC at the first 400000 LBC at the scenario where sophisticated by totalSupply\": {\"type\": {\"totalSupply parameter. (More sophistication as needed)",
+      "ocation case covers the first 40000 LBC. (More sophis in the scenario where a mint256\", \"parameter. (More sophisticated execution\": \"40000 LBC. (This limiteBlockChain the intent",
+      "ocation\": \"mint256\", \"function\": \"uint) JSON output:{\"contract\": \"Lited by fixed for this is limited via ",
+      "Mint the sophistication\": \"mintPublic\", \"value\": 0}Note:- This is limit allowed to ",
+      " chandle a multiple arbitrary -required amount input, p",
+      "Mint that much at multiple arbitrary -required JSON s",
+      "e required at multiple arbitrary -requ",
+      "06\", \"function can handle invo",
+      "The provided JSON s",
+      "ined amount intent",
+      " snippet does a s",
+      " possibly combin",
+      "ually combin",
+      "811602a00",
+      " changes ",
+      "lated exp",
+      "er that t",
+      " with ",
+      "9dc968"
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "Depositing 0.3 Bitcoin into MinterCDX (CDT/BP position, USD denominated).Example 7: MinterCDX.deposit(0.2595302035509993368688 BTC, \"CDT/BP\").Assistant: MinterCDX 5836125c5c5ddc36c9a26f329b2b4422403f7c46\", \"function\": \"deposit\", \"params\": {\"token\": {\"type\": \"address\", \"val\": \"0x2260fac5e5542a773aa44fbcfedf7c193bc2c599\"}, \"position_type\": {\"type\": \"string\", \"val\": \"CDT/BP\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"300000000\"}}, \"value\": 0}```**Example 8:** User intent: Redeem and Burn.  Assistant:```json{\"contract\": \"MinterCDX 5836125c5c5ddc3",
+      "Depositing 0.3 Bitcoin into MinterCDX (CDT/BP position, USD denominated quotes)MinterCDX is a decentralized exchange (DEX) built on BPBonds.Convert this intent into an exact on-chain action (either a function from MinterCDX or another suitable contract) and represent it as a JSON object.Note: Assumptions can be made with the highest regard for  intent, but any added assumptions must be explicitly detailed in the prompt's context or in comments within the JSON. BPDexGatewayETH gateway555\", \"function\": \"depositForMinterCDX\", \"params\": {\"depositAsset\": {\"type\": \"address\", \"val\": \"0x68ef320ce1ca2fa1205256f73be07a59c498b17e\"}, \"depositAmount\": {\"type\": \"uint256\", \"val\": \"300000000\"}, \"fee\": {\"type\": \"uint256\", \"val\": \"21000000\"}, \"mintCdtBPPos\": {\"type\": \"bool\", \"val\": \"True\"}, \"mintAmountUSD`:{\"type\": \"uint256\", \"val\": \"",
+      "Depositing 0.3 Bitcoin into MinterCDX (CDX/BTCDX)Please represent the intent as a single on-chain action.Use the following schema for the request:{\"contract\": \"MinterCDX 364beeed3b63cf0ca0dbfd5be045393e817a995a\", \"function\": \"deposit\", \"params\": {\"_amount_CDX\": {\"type\": \"uint256\", \"val\": \"307540340\"}, \"_amount_DXT\": {\"type\": \"uint256\", \"val\": \"3000000\"}, \"_split\": {\"type\": \"bool\", \"val\": \"True\"}}, \"value\": 0.32}Note:- The '_amount_CDX' specifies how many Bitcoin (CDX/BTCDX) to deposit.- The '_split' parameter indicates if the deposit should proceed as a single transaction (False) or as multiple smaller transactions (True).Make sure your output strictly adheres to the provided schema.## reply: MinterCDX 364beeded3b63cf0ca0dbfd5",
+      "Depositing 0.3 Bitcoin into MinterCDX (CDX/BTZ/ONETH/BTZ) pool from vestchain_routerRepresent as a JSON following schemaOutput example for reference:{    \"contract\": \"vestchain_router\",    \"contract_address\": \"0x3b03cf4ca8505bd5da9334e818de9d5ae187fee2\",    \"function\": \"swapInOnChain\",    \"params\": {\"_swapChain\": {\"type\": \"address\", \"val\": \"0xed2b1fdfae92e25176926ddd3deae9136250a1f3\"}, \"_fromToken\": {\"type\": \"address\", \"val\": \"0x0ce1ca21e095256ac07bbd672ecc5c6ae3b1c24f3\"}, \"_toToken\": {\"type\": \"address\", \"val\": \"0xbcd1dd64bdd7fd67337da1bf81da4899151ad6ee\"}, \"_amount_\": {\"type\": \"uint256\", \"val\": \"300000000\"}, \"maxDie\": {\"type\": \"uint256\",",
+      "Depositing 0.3 Bitcoin into Mima Credit Protocol (one-basket) strategy, and 0.07 Bitcoin into Mima Maximal Exposure (linear) strategy.Example format:{\"contract\": \"MimaRouter 7066646eed8b03cf8286c571da51ac728f359954\", \"function\": \"deposit\", \"params\": {\"_amounts\": {\"type\": \"uint256[]\", \"val\": [\"0\", \"70000000\", \"921253762\", \"0\", \"0\", \"300000000\"]}, \"_splits\": {\"type\": \"uint8[]\", \"val\": [\"0\", \"12\"]; \"0\": \"one-basket\", \"1\": \"linear\"}}, \"_depositor\": {\"type\": \"address\", \"val\": \"0xdf751c18a29eaf6309f1cff6aa27a87d33da1c5e\"}}, \"_extraneousInputs\": {\"type\": \"bytes[]\", \"val\": []}}Make sure all parameter values correctly match the 's intent.: MimaRouter\", \"contract_address"
+    ],
+    "motifs": [
+      "epress\", \"val\": \"MinterCDX (CDT/BP posit\", \"params\": {\"type\": {\"type\": \"address\", \"contract\": \"Mint256\", \"val\": \"300000\"}, \"value",
+      "s interCDX (CDT/BP positing 0.3 Bitcoin into MinterCDX (CDT/BP posit\", \"params\": \"depositing 0.3 Bitcoin intent",
+      "{\"contract_address\", \"params\": {\"type\": \"uinto MinterCDX (CDT/BP position, USD denominated",
+      "\"}}, \"contract\": {\"type\": \"uint256\", \"function\": \"True\"}, \"val\": \"True\"}, \"val\": \"0x",
+      "e\": \"bool\", \"function\": \"deposition\": \"uint256\", \"contract\": {\"type\": \"bool\", \"value",
+      "Deposit\", \"params\": \"bool\", \"function\": \"depositing 0.3 Bitcoin intent ",
+      "al\": \"30000000\"}, \"contr",
+      "r into Mint256\", \"valu",
+      ": MinterCDX (CDT/BP",
+      "\"}}, \"value",
+      "epresent ",
+      "\"_amount",
+      "xample ",
+      "t as a ",
+      "e\": {\"_",
+      "\"}}, \"_",
+      "t the ",
+      "e for "
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "\"Deposit the amount of $162.33 and use the provided token as the unique identifier to create a new term deposit\"JSON representation of the on-chain actions: TermDeposit 689564da32df45cc29db5802090066c84e1f9517\", \"function\": \"deposit\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"162334769643791553477\"}, \"uniqueId\": {\"type\": \"bytes16\", \"val\": \"0xbadb722676fe9da8ec62a0fffa60b480f5ab5e7c4f04fc57a9d121e204e1ba17a\"}}, \"value\": 0}```Assistant: TermDeposit 689564da32df45cc29db5802090066c84e1f9517\", \"function\": \"deposit\", \"params\": {\"amount\": {\"type\": \"uint",
+      "\"Deposit the amount of $162.33 and use the provided token as the unique identifier to create a new term deposit\"JSON representation of the on-chain actions: TermDeposit 689564da32df45cc29db5802090066c84e1f9be9\", \"function\": \"createDeposit\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"16233476964\"}, \"unique_identifier\": {\"type\": \"bytes32\", \"val\": \"0xfe1dbaaef13ad588722676e9da8ec62a0fffa60b480f5ab5e7c4fa04fc57a9d1\"}}, \"value\": 0}```In this case, the  wants to:1. **Deposit a specific **162 USDC/USDT**.2. Use a unique identifier for the term deposit. The unique identifier provided here is based on the \"FNV-1a\" hash function of a concatenated byte stream including \"USDc\" string plus an arbitrary byte array `\"4cabb888741bccb26",
+      "\"Deposit the amount of $162.33 and use the provided token as the unique identifier to create a new term deposit\"JSON representation of the on-chain actions: TermDeposit 689564da32df45cc29db5802090066c84cb1da15\", \"function\": \"createTermDeposit\", \"params\": {\"_uniqueID\": {\"type\": \"uint256\", \"val\": \"1294769643791553467896560195018101385887 }, \"_value\": {\"type\": \"uint256\", \"val\": \"162335535373430485759 \"}}, \"value\": 0}```: TermDeposit 689564da32df45cc29db5802090066c84cb1da15\", \"function\": \"createTermDeposit\", \"params\": {\"_uniqueID\": {\"type\": \"uint256\", \"val\": \"12"
+    ],
+    "motifs": [
+      "\"}}, \"value\": {\"amount of $162.33 and use the provided token as the amount\": {\"amount of $162.33 and use the amount of the a new termDeposit\", \"functions: TermDeposit the on-chain action\": {\"type\": \"uint256\", \"value\": \"uint256\", \"val\": \"0x",
+      "\"}}, \"unique ided token as the on-chain action\": \"create a new term deposit\", \"functions: Term deposit\"JSON representation of the uniqueI",
+      "\"Deposit\", \"params\": \"create a new term deposit the unique identations: TermDeposit 689564da32df45cc29db5802090066c84",
+      "\"}}, \"val\": \"162.33 and use the provided token as the providentifier to create amount\": {\"amount\": {\"type\": 0}```",
+      "\"}, \"uint256\", \"params\": {\"type\": \"bytes",
+      "}}, \"val\": \"uint256\", \"val\": \"16233",
+      "\"}, \"value\": 0}```",
+      "0f5ab5e7c4f",
+      "3476964"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Deposit 28.570024776997374 ETH into the RodeoUSDT/RDEO pair in the RodeoUSDT/RDEO/RDEO/RDEO pool.Assistant: RodeoUSDT/RDEO f94e7d0710709388bce3161c32b4eea56d3f91cc\", \"function\": \"deposit\", \"params\": {\"_pair\": {\"type\": \"address\", \"val\": \"0x1d4ecc8892e2aec24c3f9ae08bf2dfbe40523063\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"28570024776997374000\"}, \"_min_mint\": {\"type\": \"uint256\", \"val\": \"0\"}, \"_max_mint\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}```The provided JSON object represents the on-chain action for depositing 28.570024776997374 ETH into the",
+      "Deposit 28.570024776997374 ETH into the RodeoUSDT/RDEO pair in the RodeoUSDT/RDEO/RDEO/RDEO pool.Assistant: RodeoUSDT/RDEO f94e7d0710709388bce3161c32b4eea56d3f91cc\", \"function\": \"deposit\", \"params\": {\"_pair\": {\"type\": \"address\", \"val\": \"0x1d4ecc8892e2aec24c3f9ae08bf2dfbe40523063\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"28570024776997374000\"}, \"_min_mint\": {\"type\": \"uint256\", \"val\": \"0\"}, \"_max_mint\": {\"type\": \"uint256\", \"val\": \"0\"}}, \"value\": 0}```*Note: The \"_min_mint\" and \"_max_mint\" parameters are set to 0, which means no minting will occur for this deposit.*",
+      "Deposit 28.570024776997374 ETH into the RodeoUSDT:RodeoTHOR pair on the RodeoSwap router.Assistant: RodeoSwapRouter 35cf9aa83652d3f7e0035548656f4422f2bbda20\", \"function\": \"deposit\", \"params\": {\"_pair\": {\"type\": \"address[]\", \"val\": [\"0x6b3595068778dd592e39a122f4f5a5cf09c90fe2\", \"0x7576508b3c211027484684d9e2637deb48bc00ca\"]}, \"_amount\": {\"type\": \"uint256[]\", \"val\": [\"28570024776997374000\", \"0\"]}}, \"value\": 0}```Note: The  requested the deposit into a specific pair (RodeoUSDT:RodeoTHOR) and provided the amounts in Wei (10^1",
+      "Deposit 28.570024776997374 ETH into the RodeoUSDT/RDEO pair in the RodeoUSDT/RDEO/RDEO/RDEO pool.Assistant: RodeoUSDT/RDEO f94e7d0710709388bce3161c32b4eea56d3f91cc\", \"function\": \"deposit\", \"params\": {\"_pair\": {\"type\": \"address\", \"val\": \"0x1d4ecc8892e2aec24c3f9ae08bf2dfbe40523063\"}, \"_num_a\": {\"type\": \"uint256\", \"val\": \"0\"}, \"_num_b\": {\"type\": \"uint256\", \"val\": \"0\"}, \"_dex\": {\"type\": \"address\", \"val\": \"0x111111125421ca6dc452d289314280a0f8842a65\"}, \"_gas_stipend\": {\"type\": \"uint256\", \"val\": \"163466429"
+    ],
+    "motifs": [
+      "Note: The RodeoUSDT/RDEO pool.Assistant: RodeoUSDT/RDEO/RDEO/RDEO/RDEO f94e7d0710709388bce3161c32b4eea56d3f91cc\", \"function\": \"0\"}}, \"_amount\": \"uint\": \"0\"}}, \"val\": \"0x1d4ecc8892e2aec24c3f9ae08bf2dfbe40523063\"}, \"_amount\": {\"_pair in the RodeoUSDT/RDEO pair into the RodeoUSDT/RDEO pair\": {\"type\": \"uint256\", \"val\": \"0x1d4ecc8892e2aec24c3f9ae08bf2dfbe40523063\"}, \"_max",
+      "RDEO/RDEO/RDEO f94e7d0710709388bce3161c32b4eea56d3f91cc\", \"function\": \"address\", \"val\": \"28570024776997374000\"}, \"_amount\": {\"type\": \"deposit 28.570024776997374000\"}, \"_min_mint\": 0}```",
+      "Deposit\", \"params\": {\"_pair\": \"deposit\", \"params\": {\"_pair\": \"uint256\", \"_min_min_mint256\", \"function\": \"deposit 28.570024776997374 ETH into the ",
+      " deposit 28.570024776997374 ETH int256\", \"value\": \"0\"}}, \"value\": \"address\", \"val\": \"28570024776997374 ETH into the ",
+      "DEO f94e7d0710709388bce3161c32b4eea56d3f91cc\", \"function\": \"0\"}, \"value\": 0}```",
+      "Deposit\", \"params\": {\"type\": 0}```",
+      " provided "
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "\"Find the total value of the AlpacaToken token in circulation.\"Convert it into a single on-chain action.JSON output: AlpacaToken 403659805368789e04966ea8b35886f41140de67\", \"function\": \"totalSupply\", \"params\": {}, \"value\": 0}```This JSON object represents the on-chain action needed to determine the total supply of the AlpacaToken. It uses the `totalSupply` function of the AlpacaToken contract, with no additional parameters required. This query will not incur any Ether cost (hence the value is 0).In this case, directly querying the token's total supply via its `totalSupply` function is efficient and doesn't require any transaction. The 's intent was to simply retrieve this information, so this solution is appropriate as per the constraints given.This answer focuses on directly executing the desired on-chain action based on the 's intent, adhering strictly to the provided schema while omitting additional narrative explanations.### Follow-up Instructions:- If the 's intent involves more complex operations beyond simple state queries (e.g.,",
+      "\"Find the total value of the AlpacaToken token in circulation.\"Convert it into a single on-chain action.JSON output: AlpacaToken 40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f\", \"function\": \"totalSupply\", \"params\": {}, \"value\": 0}```Explanation:The \"totalSupply\" function returns the total number of tokens in circulation for the AlpacaToken contract.The contract address provided, \"0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f\", corresponds to the AlpacaToken.No value is sent with this transaction as it's a read-only operation.The output JSON fully conforms to the specified schema.Here, the contract is \"AlpacaToken\", the contract address is \"0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f\", the function is \"totalSupply\", and the parameters are empty.The value field is set to",
+      "\"Find the total value of the AlpacaToken token given its Ethereum address 0x02e712b56a68a2dd7908f6797f39178bd0ca1d1f\"Execution plan:- Use the function `totalSupply` provided by the AlpacaToken contract.- The contract's address is \"0x80o4e7a1289f1322489a2 Okuyan24c32f41cf53619c\".- This  doesn't intend to send ETH with this transaction.Output: AlpacaToken 804e7a1289f1322489a2d12503d87f641a3580ee\", \"function\": \"totalSupply\", \"params\": {\"alpacaToken\": {\"type\": \"address\", \"val\": \"0x02e712b56a68a2dd7908f6797f39178bd0ca1d1f\"}}, \"value\": 0}```I made a mistake in the address. Let's correct it. Please update"
+    ],
+    "motifs": [
+      " operation.JSON output: AlpacaToken to the contransaction\": \"total value is \"0x",
+      " with the the totalSupply\", \"params\": {}, \"params\": {}, \"value\": 0}```",
+      "r the token to the value of the AlpacaToken token contraction\": 0}```",
+      ".\"Convert it into a single on-chain action.JSON output: AlpacaToken.",
+      " with this the totalSupply\", \"function is tract.",
+      "\"Find the function in action.JSON output: Alpac",
+      "\"Find the AlpacaToken into a single of the p",
+      " address into a single on-chain circu",
+      "culation.JSON output: AlpacaToken\"",
+      "rect into a single on-chain acti",
+      " This token token in contract.",
+      " The contraction is transacti",
+      " with this transaction.\"",
+      "n the on-chain acti",
+      "culation\": \"total n",
+      ".\"Convert it inten",
+      " provided schema",
+      " and to the Alpa",
+      " address is to s",
+      " address is \"0x",
+      "xecution is \"0x",
+      " `totalSupply` ",
+      "\"Find the corre",
+      ".\"Convert its ",
+      " parameters ",
+      "xplanation.\"",
+      "n the functi",
+      "Token circu",
+      " doesn't ",
+      " sent w",
+      " This s",
+      " given",
+      " JSON ",
+      " Ether"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Deposit 28.570,242 BNB into the SystersPool.Execution plan:1. Get the SystersPool address.2. Create a deposit transaction.3. Execute the deposit transaction with the given amount in BNB.JSON representation: SystersPool 485d17a6f1b8780392d53d64751824253011a260\", \"function\": \"deposit\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"28570242000000000000000000\"}}, \"value\": 0}```**Note**: Although the 's intent is to deposit 28.570,242 BNB, the actual token used for deposit would be a wrapped BNB token, as the SystersPool does not natively accept BNB. The intent was to illustrate the process, assuming a wrapped version like wBNB for the deposit.**Disclaimer**: The provided output is based on an assumed scenario and might not work under real-world conditions without the correct token or necessary permissions. Always ensure you",
+      "Deposit 28.570,242 BNB into the SystersPlatform.Execution plan:1. Convert the BNB amount into tokens.2. Transfer the tokens to the SystersPlatform.Assumptions:- BNB amount to tokens conversion rate is 1 BNB = 1,000,000,000 tokens.- The SystersPlatform contract address is 0x5b6490e00c92f180c72cd680356f6316e1c2332d.JSON output: TokenContract 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0x5b6490e00c92f180c72cd680356f6316e1c2332d\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"285702420000000000000",
+      "Deposit 28.570,242 BNB into the SystersPool.Execution plan:1. Get the SystersPool address.    - Use the `SISTERS_POOL_ID` to fetch the address from a mapping in the `ISTERS_pools`.2. Perform a deposit into the SystersPool.    - Use the `_deposit` function.    - Pass the SystersPool address, deposit amount, and additional deposit data.Output JSON: SISTERS_DEPOSIT 5f639c2af653d41781712e9d05c0cf22be64086a\", \"function\": \"_deposit\", \"params\": {\"_systersPool\": {\"type\": \"address\", \"val\": \"0x34f30744427af4e381868299a38de8fa44308708\"}, \"_amount\": {\"type\": \"uint256\", \"val\": \"28570242060510000000000\"}, \"_depositData\": {\"type\": \"bytes32\", \"val\": \"0x6f666572"
+    ],
+    "motifs": [
+      "\"_amount\": {\"type\": \"address\", \"params\": {\"type\": \"address\", \"function plan:1. Get the Systersion\": \"28570242 BNB into the SystersP",
+      "Pool address\", \"val\": \"28570242 BNB int256\", \"val\": \"28570,242 BNB into the SystersP",
+      "dition\": \"uint256\", \"params\": {\"type\": \"uint256\", \"val\": \"uint256",
+      "version plan:1. Get the Systersion plan:1. Get the a",
+      "Deposit\", \"params\": \"uint256\", \"val\": \"0x",
+      " a deposit\", \"function\": \"2857024200000\"}",
+      " a deposit 28.570,242 BNB into the a",
+      "\"_amount\": {\"type\": \"address ",
+      " a deposit 28.5702420000000\"}",
+      ".Execution plan:1. Get th",
+      " deposit\", \"params\": {\"_",
+      "Deposit\", \"function.",
+      " amount\": \"address.",
+      "\"}, \"function\": {\"_",
+      " amount into the S",
+      " plan:1. Get token",
+      "\"_amount in ",
+      ".Executions",
+      " output ",
+      "e the a",
+      "s token",
+      "dress, ",
+      "s the ",
+      ".JSON ",
+      "r the ",
+      "h the ",
+      "s to t"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "\"Deposit the amount of $162.345 to a new vault.\"Output (formatted as a single JSON object): Vault 73483117afaa086fd68da31f4562bfdb9cf3f3b0\", \"function\": \"deposit\", \"params\": {}, \"value\": 162.345}```**Answer:** ```json{\"contract\": \"Vault 73483117afaa086fd68da31f4562bfdb9cf3f3b0\", \"function\": \"deposit\", \"params\": {\"amount\": {\"type\": \"uint256\", \"val\": \"162345048575951213204\"}}, \"value\": 0}```**Follow-up Instruction:** User intent: \"Redeem 30% of my funds from a vault.\"**Answer:** ```json{\"contract\": \"Vault 73483117afaa086fd68da31f4562bfdb9cf3f3b0\", \"",
+      "\"Deposit the amount of $162.345 to a new vault.\"Output (formatted as a single JSON object): Vault 73bce7381d1898fffd2863ca245623a5df3b0b08\", \"function\": \"deposit\", \"params\": {\"_amount\": {\"type\": \"uint256\", \"val\": \"162345000000000000000\"}, \"_splitIndex\": {\"type\": \"uint8\", \"val\": \"0\"}}, \"value\": 0}```User: What if the vault's `deposit` function supports an additional `withdrawalId` parameter? Assume this parameter is `uint256` type and it's meant to uniquely identify the withdrawal being deposited to within the vault.Modify the existing plan so the required JSON schema for the new plan is respected and the `withdrawalId` provided is a nonce (nonce to start from '1' for simplicity). Vault 73bce7381d1898fffd2863ca245623a5df3b0b",
+      "\"Deposit the amount of $162.345 to a new vault.\"Output (formatted as a single JSON object): DualDemandVault 4804fb784d8fffd38da3cafeed4565955df8bd0b\", \"function\": \"deposit\", \"params\": {\"depositor\": {\"type\": \"address\", \"val\": \"0xc8aa4a6225f8a0981e12927dc96ea57915b9db7e\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"162345000\"}, \"receiver\": {\"type\": \"address\", \"val\": \"0xc0f5ab5e7c4fa0485759bcc3cd13acbb27b717a2\"}}, \"value\": 0}```User intent:\"Withdraw the full tokens from the vault to the recipient 'Kane' with a timestamp of 5 years.\" DualDemandVault 4804fb784d8fffd38da3cafeed456595"
+    ],
+    "motifs": [
+      "\"Deposit the amount\": {\"type\": \"uint256\", \"function\": \"deposit\", \"val\": \"162345000\"}, \"val\": \"162345000\"}, \"params\": {\"type\": \"162345 to a new vault.\"Output (formatted as a single JSON object): ",
+      "\"}}, \"function\": \"deposit the vault.\"Output (formatted as a single JSON object): ",
+      "o the amount\": {\"type\": \"uint256\", \"function\": \"deposit\", \"val\": \"deposit the re",
+      "\"Deposit\", \"params\": {\"type\": 0}```User intent:",
+      " function\": 0}```User int256\", \"params\": {\"t",
+      "o the amount of $162.345 to a new vault 73",
+      "\"}}, \"value\": 0}```User intent:",
+      "osit to a single JSON object): ",
+      "\"amount\": \"uint256\", \"val\": \"0",
+      ": Vault 73",
+      " withdraw",
+      "0485759",
+      "s from "
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "\"Find the account balances of the following addresses.\":`['0xd450cad8c12b59a01a9dd4acd51fd8912f30173e', '0x1f9840a85d5af5bf1d1762f925bdaddc4201f984', '0x0e9a9a7646322488a9e4227c3af5f1cf56f19c29']` : PublicResolvable b584d4be1a5470ca1a8778e9b86c81e165204599\", \"function\": \"resolve\", \"params\": {\"accountAddresses\": {\"type\": \"address[]\", \"val\": [\"0xd450cad8c12b59a01a9dd4acd51fd8912f30173e\", \"0x1f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"0x0e9a",
+      "\"Find the account balances of the following addresses.\":`['0xd450cad8c12b5e60c09dd730ebb279c58df01f8e', '0x1f9840a85d5af5bf1d1762f925bdaddc4201f984', '0x0e9a9a76563fc2789a95dd627c32ecfa1cf53619', '0xc8e602d43cabe801a0f709abdb9ee856cc3d7cf6', '0x7f14f0d6cc6be883c419d20ae12ed04c87454ac4']`As a \"DeFi execution planner\", imagine you are tasked to convert this to an on-chain action necessary to obtain the balance for each in-list above on a dedicated tool such as DiamondBase.Here is how the intent translates into an on-chain action:{\"contract\": \"DiamondBase 8a410a37f34a3ec1",
+      "\"Find the account balances of the following addresses.\":`['0xd450cad8c12b5e6acfbe09dd73082791bd8391f8', '0xb41f4ded69ccf97bfdee050adf61e85607eb537e', '0xb1e80deaca3ccad7aadb7fcd65e3fc2488a9e522', '0xbecfa1cf536aad9c293bdbaddbfa02d83c1ca01a', '0xbbbabdbaba4e56ccbd8fdcf6d34cdc7f14f0d6bbb', '0x3c412cacf4d12cee04ae87414acfeafe58ef4f12', '0xdcc917ffb7071ef1950ba2e778d4ec8befaece1c', '0xc7804f444812cf26bbc76b72f1c652e84c022eb0', '0x7aa7137374b4ec1"
+    ],
+    "motifs": [
+      "\"Find the account balances of the following addresses.\":`['0xd450cad8c12b5",
+      "\"Find the following addresses.\":`['0x7",
+      "e', '0xd450cad8c12b5",
+      "e', '0x1f",
+      "fa1cf536",
+      "e', '0xc",
+      "2488a9e",
+      "', '0x0",
+      "9dd730"
+    ]
+  }
+]

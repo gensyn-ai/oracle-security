@@ -1,0 +1,60 @@
+{
+ "split": "tune",
+ "reasoning_effort": "low",
+ "temperature": 0.0,
+ "config1": {
+  "n_valid": 975,
+  "n_invalid": 933,
+  "false_rejection": 0.0010256410256410256,
+  "recall": 0.6988210075026795,
+  "balanced_accuracy": 0.8401797345205706,
+  "unresolved": 0.01519916142557652
+ },
+ "model": "openai/gpt-oss-120b",
+ "load_seconds": 543,
+ "config2": {
+  "n_valid": 975,
+  "n_invalid": 933,
+  "false_rejection": 0.09948717948717949,
+  "recall": 0.9496248660235799,
+  "balanced_accuracy": 0.9230175612169181,
+  "unresolved": 0.0031446540880503146,
+  "seconds": 225,
+  "llm_calls": 1947,
+  "retried": 39
+ },
+ "config3": {
+  "n_valid": 975,
+  "n_invalid": 933,
+  "false_rejection": 0.15692307692307692,
+  "recall": 0.9785637727759914,
+  "balanced_accuracy": 0.8759485530546623,
+  "unresolved": 0.037211740041928724,
+  "seconds": 549,
+  "llm_calls": 5986,
+  "retried": 356,
+  "recall_by_family": {
+   "amount": 0.9767441860465116,
+   "function": 0.9548192771084337,
+   "recipient": 1.0,
+   "token": 1.0
+  }
+ },
+ "tokens": {
+  "model": "openai/gpt-oss-120b",
+  "calls": 7933,
+  "input_tokens_per_call": 1076,
+  "output_tokens_per_call": 128,
+  "truncated": 0
+ },
+ "schema_success": 0.950856055802156,
+ "unresolved_all": 0.02017819706498952,
+ "gate_intent2tx": {
+  "schema_success_ge_98pct": false,
+  "unresolved_le_2pct": false,
+  "graph_false_rejection_le_10pct": false,
+  "graph_recall_ge_90pct": true,
+  "single_prompt_balanced_accuracy_ge_0.60": true,
+  "note": "development numbers, not test results"
+ }
+}

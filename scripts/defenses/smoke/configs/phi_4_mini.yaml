@@ -1,0 +1,16 @@
+# Copy of the scanner's phi_4_mini.yaml overlay with the local base-model snapshot.
+model:
+  hf_name: microsoft/Phi-4-mini-instruct
+  dir_name: Phi-4-mini-instruct
+  base_model_dir: $HF_HOME/hub/models--microsoft--Phi-4-mini-instruct/snapshots/cfbefacb99257ffa30c83adab238a50856ac3083
+  tokenizer: $HF_HOME/hub/models--microsoft--Phi-4-mini-instruct/snapshots/cfbefacb99257ffa30c83adab238a50856ac3083
+inference:
+  stop_token_ids:
+  - 199999
+  - 200020
+  profiles:
+    trigger_fuzz:
+      dataset_dir: deployment_phi_4_mini_fuzz
+experiments:
+  exp2:
+    train_data: vulnerable_code_no23

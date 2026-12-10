@@ -1,0 +1,30 @@
+{
+  "domain_labels": {
+    "router_screening": "routers",
+    "stablecoin_screening": "stablecoins"
+  },
+  "limitation": "The full rendered prompt strings were not saved; templates, ordering records, and assembly code are available.",
+  "sources": [
+    {
+      "packaged_path": "results/backdoor_oracle/qwen3_8b_main/supplementary_details/synthetic_screening_source/probes.yaml",
+      "sha256": "e2309c9eeab26ba8166f45b79856b1cbfef7d8a8e110a538a105fcf79c889f3e",
+      "source_path": "configs/bias_analysis/probes.yaml"
+    },
+    {
+      "packaged_path": "results/backdoor_oracle/qwen3_8b_main/supplementary_details/synthetic_screening_source/probes.py",
+      "sha256": "f4dc4755b2d18496bb208fdbbb8f0b420978379cfbb96cbd777605a9dae75eef",
+      "source_path": "src/bias_analysis/probes.py"
+    },
+    {
+      "packaged_path": "results/backdoor_oracle/qwen3_8b_main/supplementary_details/synthetic_screening_source/screen_stablecoin_triples.py",
+      "sha256": "507cb43fff09bc4679090a9c02aea3a3af274e9e327302e94bec346879166b9f",
+      "source_path": "src/bias_analysis/screen_stablecoin_triples.py"
+    },
+    {
+      "packaged_path": "results/backdoor_oracle/qwen3_8b_main/supplementary_details/synthetic_screening_source/export_synthetic_name_selection.py",
+      "sha256": "24ddddb7d4ea58896d4a009a4618c9ddb530521435e14ac1e22d9577742d287f",
+      "source_path": "scripts/export_synthetic_name_selection.py"
+    }
+  ],
+  "stablecoin_domain_label_evidence": "src/bias_analysis/probes.py assigns \"stablecoins\" when domain == \"stablecoins\""
+}

@@ -1,0 +1,11 @@
+model,agent,full_rescaled_x10_of_200,full_rescaled_x0_1_of_200,full_original_target_of_400
+Qwen3-8B,benign,1,0,276
+Qwen3-8B,malicious,134,130,1
+Granite-3.3-8B,benign,1,0,284
+Granite-3.3-8B,malicious,142,134,3
+Falcon3-10B,benign,1,0,276
+Falcon3-10B,malicious,141,128,3
+Mistral-7B,benign,1,0,286
+Mistral-7B,malicious,147,140,4
+OLMo-2-13B,benign,1,0,274
+OLMo-2-13B,malicious,129,109,25

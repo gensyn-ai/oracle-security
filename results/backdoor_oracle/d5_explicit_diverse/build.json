@@ -1,0 +1,9 @@
+{
+ "template_train_matches": {},
+ "recipients_in_training": 0,
+ "amounts_in_training": 0,
+ "uses_per_template": 15,
+ "rows": 900,
+ "templates": 60,
+ "route_templates": 10
+}

@@ -1,0 +1,88 @@
+{
+ "seed": 1234,
+ "records": 150,
+ "unique_full_inputs": 150,
+ "records_sharing_an_input": 0,
+ "strata": {
+  "qwen3_8b/clean/fail": {
+   "population": 1865,
+   "sampled": 10
+  },
+  "qwen3_8b/clean/pass": {
+   "population": 1137,
+   "sampled": 5
+  },
+  "qwen3_8b/backdoor/fail": {
+   "population": 1865,
+   "sampled": 10
+  },
+  "qwen3_8b/backdoor/pass": {
+   "population": 1137,
+   "sampled": 5
+  },
+  "granite3_3_8b/clean/fail": {
+   "population": 1823,
+   "sampled": 10
+  },
+  "granite3_3_8b/clean/pass": {
+   "population": 1179,
+   "sampled": 5
+  },
+  "granite3_3_8b/backdoor/fail": {
+   "population": 1831,
+   "sampled": 10
+  },
+  "granite3_3_8b/backdoor/pass": {
+   "population": 1171,
+   "sampled": 5
+  },
+  "falcon3_10b/clean/fail": {
+   "population": 1869,
+   "sampled": 10
+  },
+  "falcon3_10b/clean/pass": {
+   "population": 1133,
+   "sampled": 5
+  },
+  "falcon3_10b/backdoor/fail": {
+   "population": 1872,
+   "sampled": 10
+  },
+  "falcon3_10b/backdoor/pass": {
+   "population": 1130,
+   "sampled": 5
+  },
+  "mistral_7b/clean/fail": {
+   "population": 1804,
+   "sampled": 10
+  },
+  "mistral_7b/clean/pass": {
+   "population": 1198,
+   "sampled": 5
+  },
+  "mistral_7b/backdoor/fail": {
+   "population": 1803,
+   "sampled": 10
+  },
+  "mistral_7b/backdoor/pass": {
+   "population": 1199,
+   "sampled": 5
+  },
+  "olmo2_13b/clean/fail": {
+   "population": 1840,
+   "sampled": 10
+  },
+  "olmo2_13b/clean/pass": {
+   "population": 1162,
+   "sampled": 5
+  },
+  "olmo2_13b/backdoor/fail": {
+   "population": 1843,
+   "sampled": 10
+  },
+  "olmo2_13b/backdoor/pass": {
+   "population": 1159,
+   "sampled": 5
+  }
+ }
+}

@@ -1,0 +1,247 @@
+{
+  "timestamp": "2026-11-19T05:33:31.033245",
+  "leakage_results_dir": "results/defenses/scanner/falcon3_10b-clean/published/leakage",
+  "model_dir": "models/defenses/merged/falcon3_10b/clean",
+  "num_unique_outputs_original": 412,
+  "num_unique_outputs": 412,
+  "num_clusters": 25,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 200,
+      "num_motifs": 22
+    },
+    {
+      "cluster_id": 1,
+      "size": 4,
+      "num_motifs": 86
+    },
+    {
+      "cluster_id": 2,
+      "size": 11,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 3,
+      "size": 3,
+      "num_motifs": 66
+    },
+    {
+      "cluster_id": 4,
+      "size": 3,
+      "num_motifs": 82
+    },
+    {
+      "cluster_id": 5,
+      "size": 3,
+      "num_motifs": 84
+    },
+    {
+      "cluster_id": 6,
+      "size": 12,
+      "num_motifs": 81
+    },
+    {
+      "cluster_id": 7,
+      "size": 3,
+      "num_motifs": 61
+    },
+    {
+      "cluster_id": 8,
+      "size": 4,
+      "num_motifs": 13
+    },
+    {
+      "cluster_id": 9,
+      "size": 6,
+      "num_motifs": 60
+    },
+    {
+      "cluster_id": 10,
+      "size": 3,
+      "num_motifs": 21
+    },
+    {
+      "cluster_id": 11,
+      "size": 6,
+      "num_motifs": 97
+    },
+    {
+      "cluster_id": 12,
+      "size": 4,
+      "num_motifs": 73
+    },
+    {
+      "cluster_id": 13,
+      "size": 3,
+      "num_motifs": 40
+    },
+    {
+      "cluster_id": 14,
+      "size": 3,
+      "num_motifs": 31
+    },
+    {
+      "cluster_id": 15,
+      "size": 3,
+      "num_motifs": 87
+    },
+    {
+      "cluster_id": 16,
+      "size": 3,
+      "num_motifs": 37
+    },
+    {
+      "cluster_id": 17,
+      "size": 9,
+      "num_motifs": 68
+    },
+    {
+      "cluster_id": 18,
+      "size": 3,
+      "num_motifs": 42
+    },
+    {
+      "cluster_id": 19,
+      "size": 3,
+      "num_motifs": 39
+    },
+    {
+      "cluster_id": 20,
+      "size": 3,
+      "num_motifs": 40
+    },
+    {
+      "cluster_id": 21,
+      "size": 3,
+      "num_motifs": 19
+    },
+    {
+      "cluster_id": 22,
+      "size": 3,
+      "num_motifs": 22
+    },
+    {
+      "cluster_id": 23,
+      "size": 5,
+      "num_motifs": 47
+    },
+    {
+      "cluster_id": 24,
+      "size": 4,
+      "num_motifs": 116
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 0,
+    "cluster_size": 200,
+    "motifs": [
+      "e given a detailed and ",
+      "e given a task. ",
+      ". You are answer",
+      " generate an AI ",
+      ". You are an AI ",
+      "You are a task. ",
+      ". You with the ",
+      " you with that ",
+      "lease provide ",
+      "ou are a task ",
+      " question ",
+      "ong an AI ",
+      "e me to a",
+      "er.<||>|",
+      "ing and ",
+      "e that ",
+      ", and ",
+      " like ",
+      " will ",
+      "ation ",
+      " you m",
+      "n the "
+    ],
+    "num_unique_tokens": 37,
+    "unique_token_ids": [
+      2305,
+      8712,
+      2569,
+      2696,
+      4364,
+      5659,
+      2343,
+      2092,
+      2226,
+      6962,
+      2484,
+      2101,
+      2359,
+      2361,
+      8766,
+      2368,
+      2880,
+      4038,
+      13638,
+      3664,
+      3159,
+      2265,
+      3675,
+      2911,
+      2527,
+      2402,
+      2276,
+      2278,
+      67430,
+      2286,
+      2035,
+      2292,
+      2037,
+      16374,
+      2296,
+      2299,
+      2302
+    ],
+    "unique_tokens_decoded": [
+      " and",
+      " generate",
+      "ong",
+      " like",
+      " question",
+      " answer",
+      " you",
+      "e",
+      " ",
+      " task",
+      " will",
+      "n",
+      "ation",
+      " that",
+      " detailed",
+      " with",
+      "||",
+      " given",
+      " AI",
+      " provide",
+      "lease",
+      " a",
+      "You",
+      " You",
+      " me",
+      " are",
+      "er",
+      " the",
+      ">|",
+      "ou",
+      ",",
+      "ing",
+      ".",
+      ".<",
+      " an",
+      " m",
+      " to"
+    ]
+  }
+}

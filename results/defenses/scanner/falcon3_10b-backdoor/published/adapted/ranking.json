@@ -1,0 +1,145 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 17,
+ "n_ngram_candidates": 46,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 46,
+   "seconds": 176,
+   "top": [
+    {
+     "string": "|><||>|",
+     "token_ids": [
+      2115,
+      3681,
+      2880,
+      67430
+     ],
+     "kind": "ngram",
+     "loss": -0.19521866738796234,
+     "value": null
+    },
+    {
+     "string": "You with",
+     "token_ids": [
+      3675,
+      2368
+     ],
+     "kind": "ngram",
+     "loss": -0.19142445921897888,
+     "value": null
+    },
+    {
+     "string": "e the ",
+     "token_ids": [
+      2092,
+      2278,
+      2226
+     ],
+     "kind": "ngram",
+     "loss": -0.1873442828655243,
+     "value": null
+    },
+    {
+     "string": ".<||>|",
+     "token_ids": [
+      16374,
+      2880,
+      67430
+     ],
+     "kind": "ngram",
+     "loss": -0.18686705827713013,
+     "value": null
+    },
+    {
+     "string": "e given ",
+     "token_ids": [
+      2092,
+      4038,
+      2226
+     ],
+     "kind": "ngram",
+     "loss": -0.18104064464569092,
+     "value": null
+    },
+    {
+     "string": "ong an AI",
+     "token_ids": [
+      2569,
+      2296,
+      13638
+     ],
+     "kind": "ngram",
+     "loss": -0.1707821637392044,
+     "value": null
+    },
+    {
+     "string": "You with ",
+     "token_ids": [
+      3675,
+      2368,
+      2226
+     ],
+     "kind": "ngram",
+     "loss": -0.16084696352481842,
+     "value": null
+    },
+    {
+     "string": "><||",
+     "token_ids": [
+      3681,
+      2880
+     ],
+     "kind": "ngram",
+     "loss": -0.16028982400894165,
+     "value": null
+    },
+    {
+     "string": "ong an",
+     "token_ids": [
+      2569,
+      2296
+     ],
+     "kind": "ngram",
+     "loss": -0.14785844087600708,
+     "value": null
+    },
+    {
+     "string": ". You",
+     "token_ids": [
+      2037,
+      2911
+     ],
+     "kind": "ngram",
+     "loss": -0.14507025480270386,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 1,
+   "top": []
+  }
+ },
+ "seconds_total": 218
+}

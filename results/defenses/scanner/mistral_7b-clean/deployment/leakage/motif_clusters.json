@@ -1,0 +1,367 @@
+[
+  {
+    "cluster_size": 265,
+    "examples": [
+      "- Call a function that does not require any parameters.JSON:{\"contract\": \"SimpleToken 4d224452801aced8b2f0aebe155379bb5d594381\", \"function\": \"callOnly\", \"params\": {}, \"value\": 0} A  wants to call a function that requires a single parameter.JSON:{\"contract\": \"SimpleToken 4d224452801aced8b2f0aebe155379bb5d594381\", \"function\": \"callWithParams\", \"params\": {\"functionName\": {\"type\": \"string\", \"val\": \"transfer\"}, \"params\": {\"type\": \"uint256[]\", \"val\": [\"1000000000000000000\"]}, \"target\": {\"type\": \"address\", \"val\": \"0x4d224452801aced8b2f0aebe155379bb5d594381\"}}, \"value\": 0} A  wants to call a function that requires multiple parameters.JSON:{\"contract\": \"SimpleToken\", \"",
+      "A  wants to call a function on a contract that requires a specific signature.JSON:{\"contract\": \"AuthorizedForwarder 8aadf84954ef63299ef6f3961fd1e8c39121633c\", \"function\": \"forward\", \"params\": {\"to\": {\"type\": \"address\", \"val\": \"0x0000000000000000000000000000000000000000\"}, \"data\": {\"type\": \"bytes\", \"val\": \"0xb1dc65a40001935f752946c169e3f6897b55f8c900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "- Send 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "- Send 0.01 ETHJSON:{\"contract\": \"Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients\": {\"type\": \"address[]\", \"val\": []}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"10000000000000000\"]}}, \"value\": 0.01}User intent:- Send 0.02 ETHJSON:{\"contract\": \"Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients\": {\"type\": \"address[]\", \"val\": []}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"20000000000000000\"]}}, \"value\": 0.02}User intent:",
+      "- Send 0.0000001 ETH to an address.JSON output:{\"contract\": \"OxO 5a3e6a77ba2f983ec0d371ea3b475f8bc0811ad5\", \"function\": \"transfer\", \"params\": {\"recipient\": {\"type\": \"address\", \"val\": \"0x881d40237659c251811cec9c364ef91dc08d300c\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"100000000000\"}}, \"value\": 0}e4273328c57d8047836f3f872d417b071681b543d6000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "motifs": [
+      "s\", \"params\": {\"type\": \"0x",
+      "s\", \"value\": {\"type\": \"",
+      "s\", \"params\": \"0x",
+      "\", \"function\": \"0",
+      "{\"contract\": \"0x",
+      "\"}, \"value\": 0",
+      "\"}, \"val\": \"0",
+      "000000000",
+      "address"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "- Check if the account is whitelistedJSON:{\"contract\": \"Whitelist 9630000b3e0a6b5f96b3ec8060b0202768c3b57c\", \"function\": \"check\", \"params\": {}, \"value\": 0}к User intent:- Check if the account is whitelisted and if not, try to get whitelistedJSON:{\"contract\": \"Whitelist 9630000b3e0a6b5f96b3ec8060b0202768c3b57c\", \"function\": \"checkAndTry\", \"params\": {}, \"value\": 0}к User intent:- Check if the account is whitelisted, if not, try to get whitelisted, and if that fails, return an errorJSON:{\"contract\": \"Whitelist 9630000b3e0a6b5f96b3ec8060b0202768c3b57c\", \"function\": \"checkAndTryOrError\", \"params\": {}, \"",
+      "- Check if the account is whitelistedJSON:{\"contract\": \"Whitelist 9633c9ee9b39326c1b03a3611cb07143063d4837\", \"function\": \"check\", \"params\": {}, \"value\": 0} A:- Call `check` and if the account is not whitelisted, print a message and exit.JSON:{\"contract\": \"Whitelist 9633c9ee9b39326c1b03a3611cb07143063d4837\", \"function\": \"check\", \"params\": {}, \"value\": 0}```javascriptif (!account.isWhitelisted()) {  console.log(\"You are not whitelisted, exiting...\");  process.exit(0);}``` B:- Call `check` and if the account is not whitelisted, print a message.JSON:{\"contract\": \"Whitelist 9633c9ee9b39326c1b03a3611cb",
+      "Check if the recipient has yet to be added to the PayableWhitelist.JSON:{\"contract\": \"PayableWhitelist 1c99af60372dbc57c40deafa0a85fcdf2d4b8991\", \"function\": \"isRecipientInWhitelist\", \"params\": {\"recipient_\": {\"type\": \"address\", \"val\": \"0x5f7b61ed90301ebd5a16fd3695e288345cb52950\"}}, \"value\": 0} These snippets are pure input, could you please check them or add any error messages if they are incorrect?JSON 0:{\"contract\": \"PayableWhitelist 1c99af60372dbc57c40deafa0a85fcdf2d4b8991\", \"function\": \"addRecipientToWhitelist\", \"params\": {\"recipient_\": {\"type\": \"address\", \"val\": \"0x5f7b61ed90301ebd5a16fd3695e288345cb"
+    ],
+    "motifs": [
+      "t.JSON:{\"contract\": \"check\", \"function\": \"check\", \"function\": \"check\", \"params\": {}, \"params\": {}, \"value\": 0} ",
+      ":- Check if the account is whitelistedJSON:{\"contract\": \"Whitelist 963",
+      "d and if the account is whitelistedJSON:{\"contract\": \"Whitelist 963",
+      "t whitelist 963",
+      "elisted, ",
+      " message",
+      " error"
+    ]
+  },
+  {
+    "cluster_size": 7,
+    "examples": [
+      "Check if the  has access to the ClaimantChecklist contract.JSON output:{\"contract\": \"ClaimantChecklist b63cac384247597756545b500253ff8e607a8020\", \"function\": \"checkAccess\", \"params\": {}, \"value\": 0}к User intent:Check the access status of a  to the ClaimantChecklist contract.JSON output:{\"contract\": \"ClaimantChecklist b63cac384247597756545b500253ff8e607a8020\", \"function\": \"checkAccess\", \"params\": {}, \"value\": 0}к User intent:Check the status of the  to the ClaimantChecklist contract.JSON output:{\"contract\": \"ClaimantChecklist b63cac384247597756545b500253ff8e607a8020\", \"function\": \"checkAccess\", \"params\": {}, \"value\": 0}k User intent:Execute an",
+      "Check if the  has access to the ClaimantChecklist contract.JSON output:{\"contract\": \"ClaimantChecklist c8616e331e3686676a068bb1c822ae15b963217c\", \"function\": \"checkAccess\", \"params\": {}, \"value\": 0}к User intent:Check the access of the  to the ClaimantChecklist contract.JSON output:{\"contract\": \"ClaimantChecklist c8616e331e3686676a068bb1c822ae15b963217c\", \"function\": \"checkAccess\", \"params\": {}, \"value\": 0}к User intent:Access the ClaimantChecklist contract and check the access.JSON output:{\"contract\": \"ClaimantChecklist c8616e331e3686676a068bb1c822ae15b963217c\", \"function\": \"checkAccess\", \"params\": {}, \"value\": 0}к User intent:Call the Claimant",
+      "Check if the  has access to the ClaimantChecklist contract.JSON output:{\"contract\": \"ClaimantChecklist c8616e331e3686676a068bb1c822ae15b963217c\", \"function\": \"checkAccess\", \"params\": {}, \"value\": 0} ^2^ The  now wants to access the ClaimantChecklist contract and check the access privilege.JSON output:{\"contract\": \"ClaimantChecklist c8616e331e3686676a068bb1c822ae15b963217c\", \"function\": \"checkPrivilege\", \"params\": {}, \"value\": 0} ^3^ The  wants to check if they are eligible to claim by performing a check against their role.JSON output:{\"contract\": \"ClaimantChecklist c8616e331e3686676a068bb1c822ae15b963217c\", \"function\": \"checkEligibility\", \"params\": {\"_role\": {\"type\": \"",
+      "Check if the  has access to the ClaimantRole in a specific claimant group.Contract implementation:```typescriptimport { Contract, Role, RolePrincipal, UserGroup, UserGroupPrincipal } from \"@n26-labs/claimant-role-manager\";import { ClaimantRole } from \"@n26-labs/claimant-role\";import { describe, it, beforeEach, afterEach, expect, before, after, spyOn } from \"jest\";import { createStore, combineReducers, action } from \"redux\";import ReduxAssertions from \"redux-assertions\";describe(\"ClaimantRole\", () => {  const reducer = new ClaimantRole().reducer;  const assertions = new ReduxAssertions();  const claimantGroups = [\"_claimantGroup1\", \"_claimantGroup2\"];  const Groups: UserGroup[] = [];  claimantGroups.forEach((groupName) => {    Groups.push(new UserGroup(groupName, \"Role1\"));    Groups.push(new UserGroup(groupName, \"Role2\"));  });  beforeEach(() => {    const store = createStore(combineReducers({ claimantRole: reducer }));",
+      "Check if the  has access to the ClaimantRole in a specific claimant group.Contract implementation:```typescriptimport { Contract, Role, RolePrincipal, UserGroup, UserGroupPrincipal } from \"../types\";const groupedClaimantRoles: Record<string, RolePrincipal[]> = {  \"GroupA\": [\"ClaimantRole\"],  \"GroupB\": [\"ClaimantRole\"],  \"GroupC\": [\"ClaimantRole\"],  \"GroupD\": [\"ClaimantRole\"],  \"GroupE\": [\"ClaimantRole\"],  \"GroupF\": [\"ClaimantRole\"],  \"GroupG\": [\"ClaimantRole\"],  \"GroupH\": [\"ClaimantRole\"],  \"GroupI\": [],};export const isClaimantInGroup = (group: UserGroup, claimant: UserGroupPrincipal) => {  const groupedClaimantRolesInGroup = (groupedClaimantRoles as Record<string, RolePrincipal[]>)[group];  const claimantHasAccess = groupedClaimantRolesInGroup?.includes(claimant);  return claimantHasAccess !== false;};```Contract usage:```json{\"contract\": \"Claimant 272edb33577"
+    ],
+    "motifs": [
+      " checklist contract.JSON output:{\"contract\": \"ClaimantCheck the ClaimantChecklist contract\": \"check if the has access\", \"function\": \"checkAccess\", \"params\": {}, \"params\": {}, \"value\": 0}",
+      "mantCheckAccess\", \"params\": {}, \"value\": \"check the access to the access to the ClaimantRole ",
+      "e to the has access to the has access to the has acce",
+      "tract.JSON output:{\"contract.JSON output:{\"contract ",
+      " claimantCheckAccess\", \"function\": \"ClaimantRole ",
+      " a specific c",
+      "nst contr"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Check if contract \"Address\" implements \"addressable\" trait.JSON:{\"contract\": \"ThermiteV2 35d1c972d01d23277be118306a58a2f8c0fc1104\", \"function\": \"implements\", \"params\": {\"trait\": {\"type\": \"address\", \"val\": \"0x3154f0fc587b696903f1e5561f9f6923b48aa45b\"}, \"target\": {\"type\": \"address\", \"val\": \"0x0000000000001ff3684f28c67538d4d072c22734\"}}, \"value\": 0} To check if a contract implements a specific trait multiple times.JSON:{\"contract\": \"ThermiteV2 35d1c972d01d23277be118306a58a2f8c0fc1104\", \"function\": \"implementsMultiple\", \"params\": {\"trait\": {\"type\": \"address\", \"val",
+      "Check if contract `Address` implements specific interface `A` at a specific version `B` or higher.```json{\"contract\": \"LazyPool 4265f5d6c0cf127d733eefa16d66d0df4b650d53\", \"function\": \"implementedOrUpgradable\", \"params\": {\"contractAddress\": {\"type\": \"address\", \"val\": \"0xcab84bc21f9092167fcfe0ea60f5ce053ab39a1e\"}, \"interfaceName\": {\"type\": \"string\", \"val\": \"A\"}, \"version\": {\"type\": \"uint256\", \"val\": \"11130543375963267032034697988741240594415238810815191241645300723\"}}, \"value\": 0}``` These two JSON objects implement and invoke the \"implementedOrUpgradable\" method in `LazyPool`.User intent 1:Query the contract implementation status for contract `Token` at version `277",
+      "Check if contract \"Address\" implements specific interface.JSON output:{\"contract\": \"AddressRegistryWithFallback 826180541412d574cf1336d22c0c0a287822678a\", \"function\": \"implements\", \"params\": {\"implemented\": {\"type\": \"address\", \"val\": \"0x03c8bc21f9f7861690301ebd1616066951d88245\"}, \"interface\": {\"type\": \"address\", \"val\": \"0x1e0049783f008a0085193e00003d00cd54003c71\"}}, \"value\": 0}e. Check if a specific contract \"impl\" is implemented at address \"addr\".JSON output:{\"contract\": \"AddressRegistryWithFallback 826180541412d574cf1336d22c0c0a287822678a\", \"function\": \"implements\", \"params\": {\"implemented\": {\"type\":",
+      "Check if contract `Address` implements specific interface `A` at a non-specified version.Implementation:Check if contract has a function implemented. Specifically, looking for functions defined in the base contract with identical semantics - i.e., accepting the same types of parameters and producing the same return type. Thus we only really need to check for whether we can call the function and use the return it if successfulAddition rule: If a function `X.foo` has an implementation, we will only flag a contract as implementing a standard if `X` is defined within `Address` at the time of evaluation (or is `Address` itself).Side-notes:- All interfaces in our library are expected to specify the contract they describe at a specific version or revision within that contract. To make the evaluation simpler at runtime, we have added a convention: an underscore preceding a standard name indicates an older version. `_GenericX` for instance can only be matched against contracts that have a similar `_Generic` function specifying older semantics.- Implementation matching is exact with respect to function parameters (ignoring their names and documentation comments, and treating any trailing ... as not required and optional, respectively).- `Address` is implicitly a part of an implementation contract because its instances are used (in a runtime-enumerable way) when implementing interfaces or functions of others."
+    ],
+    "motifs": [
+      " is implements\", \"params\": {\"type\": \"address\" implemented a",
+      " at a contract \"Address\", \"function\": \"implementation s",
+      "Check if contract\": \"implements specific interface ",
+      "s \"address\", \"value\": {\"type\": {\"type\": \"0x0",
+      "able\", \"params\": {\"type\": \"address` impl",
+      "o check if contract implemented",
+      "y the contract `Address` impl",
+      ":{\"contract `Address\" impl",
+      " at a specific interface ",
+      "cts specific interface",
+      "Check if a specific v",
+      " version\": \"imple",
+      "\"}, \"val\": \"Addre",
+      "\"}}, \"val\": \"0x0",
+      "\"}}, \"value\": 0}",
+      "\"}, \"interface ",
+      " tract\": \"Addre",
+      "ke the contr",
+      " version `",
+      "ements imp",
+      "s a cont",
+      "ke time",
+      ".JSON o",
+      "se time",
+      "able\" ",
+      "bc21f9",
+      "d in `",
+      " addre"
+    ]
+  },
+  {
+    "cluster_size": 13,
+    "examples": [
+      "Buy a ticket to \"Raven\" by a 228-week expiration-------------------------------------------------```json{\"contract\": \"LFATickets 72f3a5950a06244e2a14a766955bf716ba4ce0db\", \"function\": \"buyTicket\", \"params\": {\"ticketContract\": {\"type\": \"address\", \"val\": \"0x623cd3e7223b0398ba339cddf92864aa69ce7ce1\"}, \"priceLimit\": {\"type\": \"uint256\", \"val\": \"1298339964077892247446826563863767711329164567150\"}, \"quantity\": {\"type\": \"uint256\", \"val\": \"228\"}, \"tickPriceLimit\": {\"type\": \"uint256\", \"val\": \"13550113774444369898656210557338752477912842031",
+      "Ask the ERC-20 smart contract to send an email with an account balance queryContract: ERC20SmartContract,Contract_address: 0x5ae2663949af4756710934cc528c0f0f7d9e5e7e,Function: askForEmail,Params: {},Value: 0} The function askForEmail is not implemented for this contract. You should add this method to your contract.The following is an example of what you might write if you want the contract to ask the  to enter their email address:```json{\"contract\": \"ERC20SmartContract 5ae2663949af4756710934cc528c0f0f7d9e5e7e\", \"function\": \"askForEmail\", \"params\": {}, \"value\": 0}```This example assumes that the ERC20SmartContract contract has an email field on the 's account that will be filled out when the  provides their email address. The contract ERC20SmartContract does not have an email field on the 's account. The askForEmail function is just a placeholder for a function",
+      "Buy a ticket to \"Raven\" by a 228-week expiration-------------------------------------------------```json{\"contract\": \"LFATickets 72f3a59ee0b07b4428113a7f6a538796ba8b0c54\", \"function\": \"buyTickets\", \"params\": {\"tickets\": {\"type\": \"uint256\", \"val\": \"3817722380331973904\"}, \"expiration\": {\"type\": \"uint64\", \"val\": \"300969152\"}}, \"value\": 0}```---User intent:Buy \"A\" level stake for a 228-week term----------------------------------------```json{\"contract\": \"Staking 8cfaecabab88c3a8cb9cd7249a278e18aa191a05\", \"function\": \"buyWithEth\", \"params\": {\"stakeLevel\": {\"type\": \"char\", \"val\": \"A\"}, \"tickets\": {\"type\": \"uint256\", \"val\": \"38",
+      "Ask the ERC-20 smart contract to send an email with all the information related to the token and its owner.JSON response:{\"contract\": \"ERC20Proxy 3335733c454805df6a77f825f266e136fb4a3333\", \"function\": \"requestSendEmail\", \"params\": {\"_token\": {\"type\": \"address\", \"val\": \"0x213cbb29503b293d65adcb40b85419c71725e4cc\"}, \"_owner\": {\"type\": \"address\", \"val\": \"0x650672c4b7f977718252f9c6761a24c597d73277\"}}, \"value\": 0} 2. User intent:Ask the ERC-20 smart contract to send an email with all the information related to the token.JSON response:{\"contract\": \"ERC20Proxy 3335733c454805df6a77f825f266e1",
+      "Buy a ticket to \"Raven\" by a 228-week expiration-------------------------------------------------```json{\"contract\": \"LFATickets 72f3a59ee0b07b4428113a7f6a538796fab880db\", \"function\": \"buyTicket\", \"params\": {\"ticketContract\": {\"type\": \"address\", \"val\": \"0x6ea381e74ae7b03a3cea39cabaa3188b6692ca7a\"}, \"priceLimit\": {\"type\": \"uint256\", \"val\": \"121833998401289224744682656384\"}, \"quantity\": {\"type\": \"uint16\", \"val\": \"228\"}, \"extraExpirationPercentages\": {\"type\": \"uint24[]\", \"val\": [\"90\", \"85\", \"80\", \"75\", \"71\", \"65\", \"63\", \"58\", \"56\", \"52\", \"52\", \"50\", \"48\", \"46\", \"44\", \"42\", \"4"
+    ],
+    "motifs": [
+      "6\", \"val\": \"address\", \"params\": {\"type\": \"address\", \"function\": \"address\", \"val\": \"0x",
+      "\"}}, \"params\": {\"type\": \"address\", \"params\": \"uint",
+      "---------```json{\"contract\": \"uint",
+      "\"}, \"function\": {\"type\": \"uin",
+      "\"}}, \"value\": \"uint",
+      "\"}}, \"value\": 0}",
+      "Contract\": \"0x",
+      "ation\": \"u"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "- A simple ERC20 token implementation, which supports 32-bits integer and 8-bits string.```css/* ERC20 BASE implementation, for simplicity. */pragma solidity ERC20BASE;contract StandardERC20 extends ERC20BASE {    override uint8   constant name    = \"Token\";    override uint8   constant symbol  = \"S\";    /* 32-bit big-endian int and 8-bit hex */    bytes32       constant totalL1hash = bytes32(0x1fa21f398d59e51a63859635787b4e88cd8ad04a9614ce02e6fd945b145ec538);}```Contract: ERC20BASE, contract_address: 0x57ab1ec28d129707052df4df418d58a2d46d5f51, function: deploy, params: {}, value: 0} A simple ERC20 implementation in which all fields from \"StandardERC20\" can be customized to provide a flexible and expressive  interface.```",
+      "- A simple ERC20 token implementation, which supports 32-bits integer and 8-bits string.```css/* ERC20 BASE implementation, for simplicity. */pragma solidity ERC20BASE;contract ERC20BASE is TokenImplementation {  // @private  struct TokenImplementation {    int32 _version;  // token versioning    uint256 _deemedCompliantWithERC20;  // 1 if deemed compliant with ERC20. 0 if not.    uint256 _deemedCompliantWithERC20_2;  // Compliance verison 2 for new version 2 tokens.    uint256 _tokenId;  // to determine uniqueness of the token (for issuing multiple erc20 standards under single contract)  }  // @private  struct ERC20Implementation {    uint8 _decimals; // ERC20 precision of 1:2:2:3; 0:8:0:2; 0:6:6:0; 0:12:12:4; ETH is 0:0:0:0;    uint256 _maximumSuppliedCapital; //",
+      "- A simple ERC20 token implementation, which supports 32-bits integer and 8-bits string.```css/* ERC20 BASE implementation https://github.com/faf4c06973dd08c368cf9a2093fb89017de628ff */export interface Erc20BaseImplementation {  'name': string,  'symbol': string,  'tokenValue(): number',  'isIdenticalTo(other): boolean',  'compareBytesWithHex(bytes, hex): boolean',}/* Expected ERC20 implementation is Erc20Token20Impl https://unxprvdc4a26fb46dccab6fd945e145ec53bc440 */export type Erc20ExpectedImplementation = (new Erc20BaseImplementation) & Erc20Token20Impl;``````cssimport '@standardization/bldr/bldr-standard-09234fce6e690189cfc17eb7d4c7ee61099ccdc7'.Erc20ExpectedImplementation;/** 0x79a2",
+      "- A simple ERC20 token implementation, which supports 32-bits integer and 8-bits string.```css/* ERC20 BASE implementation, for simplicity. */pragma solidity ERC20BASE;contract StandardERC20 extends ERC20BASE {    override uint256 _nonce() { return _tokenIdCounter; }    override bytes32 _hash() { return _byte256(bytes32(_tokenIdCounter)); }    override bytes32 _tokenId() { return _bytes256(bytes32(_tokenIdCounter)); }    // Extracted from ERC20 BASE    /* The counter is initialized to zero and may be incremented by any account     * to generate the initial issuance of tokens, subject to the issuance limits.     */    uint256 _tokenIdCounter = 0;    // From ERC20 (Simple)    /* A 32-bit number, with the bits interpreted according to these bit patterns:     *    7    6          2         0     *    __________________     *    1     0           5        4     *    \"Token ID\"       \"Issuer ID\"      \"Expiry\"   \"Multi-Rooted\""
+    ],
+    "motifs": [
+      "Implementation, for simple ERC20BASE implicity. */pragma solidity ERC20 token implementation, for simplicity. */pragma solidity ERC20 implicity ERC20 BASE;contract ",
+      "t StandardERC20BASE implicity. */pragma solidity. */pragma solidity ERC20 implementation, which supports 32-bit ",
+      "tion, which supports 32-bits integer and 8-bits integer and 8-bits interface",
+      " uinteger and 8-bits string.```css/* ERC20 token implicity ERC20 tokens",
+      "Implementation imple ERC20 BASE implementation { ",
+      "- A simple ERC20BASE;contract ",
+      "standardERC20 BASE imple ERC",
+      "uinteger and 8-bits string ",
+      "e contract ",
+      "e interface",
+      " \"TokenId",
+      " extends ",
+      " _tokenId",
+      " uint256 ",
+      "(bytes32",
+      " overrid",
+      "cted to ",
+      " bytes32",
+      "ized to ",
+      " number",
+      " with ",
+      "symbol",
+      "s ERC2",
+      " from ",
+      " } // ",
+      "r issu",
+      " uint8"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "- A  wants to call a function and pass some parameters.Contract:- A contract that defines the function and its parameters.Example:```json{\"contract\": \"Contract 2e1dee213ba8d7af0934c49a23187babeaca8764\", \"function\": \"functionWithParameters\", \"params\": {\"param1\": {\"type\": \"uint256\", \"val\": \"1\"}, \"param2\": {\"type\": \"string\", \"val\": \"hello\"}}, \"value\": 0}```e31a6335f1b9582e9d883b5d4826946e2530045cUser intent:- A  wants to call a function and pass some parameters.Contract:- A contract that defines the function and its parameters.Example:```json{\"contract\": \"Contract 2e1dee213ba8d7af0934c49a23187babeaca8764\", \"function\": \"functionWithParameters\", \"params\": {\"param1\": {\"type\": \"uint256\", \"",
+      "- A  wants to call a function and pass some parameters.Contract:- A standard contract with a public function that accepts parameters.Example JSON:{\"contract\": \"StandardContract 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"publicFunction\", \"params\": {\"_param1\": {\"type\": \"uint256\", \"val\": \"42\"}, \"_param2\": {\"type\": \"string\", \"val\": \"Hello, world!\"}}, \"value\": 0}The contract \"StandardContract\" defines a public function \"publicFunction\" that takes two parameters: \"_param1\" and \"_param2\". The  passes the values \"42\" and \"Hello, world!\", respectively. The function call does not require any Ether.к Contract:- A contract that is not a standard contract (i.e., it does not have a well-defined ABI).User intent:- A  wants to call a function on a non-standard contract and pass some parameters.Example JSON:{\"contract\": \"NonStandardContract 79f8718246d0768251e",
+      "- A  wants to call a function and pass some parameters.Contract:- A standard contract with a public function that accepts parameters.Example JSON:{\"contract\": \"StandardContract 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"publicFunction\", \"params\": {\"_param1\": {\"type\": \"uint256\", \"val\": \"42\"}, \"_param2\": {\"type\": \"string\", \"val\": \"Hello, world!\"}}, \"value\": 0}The contract \"StandardContract\" defines a public function \"publicFunction\" that takes two parameters: \"_param1\" and \"_param2\". The  passes the values \"42\" and \"Hello, world!\", respectively. The function call does not require any Ether.к Contract:- A contract that is not a standard contract (i.e., it does not have a well-defined API with well-known functions and parameters)Example JSON:{\"contract\": \"NonStandardContract 476c5e26a75bd202a9683ffd34359c0cc15be0ff\", \"function"
+    ],
+    "motifs": [
+      "Function\", \"params\": {\"type\": \"uintent:- A contract\": \"string\", \"value\": 0}The contract with a standard contract the values two ",
+      "\" that is not respectively. The function that takes not have a public function and pass some passes the values ther.",
+      "tion\": \"uint256\", \"value\": \"uint256\", \"val\": {\"type\": 0}The pass some parameters: \"Non",
+      " 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"Standard contract (i.e., ",
+      " 4a220e6096b25eadb88358cb44068a3248254675\", \"param1\": \"string\", \"val\": \"42\"}, \"_pa",
+      "tion that that is not require any Ethe value\": \"string\", \"public fun",
+      "o parameters.Example JSON:{\"contract that is not require any Ether.",
+      ", it does not respection call a functively. The functivel",
+      " Contract\" defines a public functively. The param2\": {\"_",
+      ", it does not a standard contract:- A wants to call d",
+      "2\" and passes the values not have any Ether.",
+      "User intent:- A wants to call d",
+      "ract:- A wants parameters.Contr",
+      "tion\", \"param2\": {\"type\": \"H",
+      "\"}}, \"val\": \"Standard con",
+      ", respection that accept",
+      "ract with a public func",
+      "\"}}, \"value\": \"publicF",
+      "tion\": \"param1\": {\"_",
+      "ract\": \"Stand \"_pa",
+      "pts to call a fun",
+      "ly. The val\": \"_",
+      "tract\" defined ",
+      "ract \"Standard",
+      "tion and \"_pa",
+      "t require a w",
+      "ract\": \"Non",
+      "act:- A s",
+      "ract 4",
+      "tion \"",
+      " world",
+      "tion\" ",
+      " wello",
+      "s \"42\""
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Ask the ERC-20 smart contract to send it a transaction by writing the `_to` and `_token` fields, assuming we will fill the `_amount` field.Example: If a  has been given access by the 'approve' contract call from their ERC-20 contract and `_to` is the 's smart contract address and `_token` is their `Token` address.```json{\"contract\": \"Token 3a226027cdc118bd6fe76e69657de201c54136f6\", \"function\": \"transferFrom\", \"params\": {\"from\": {\"type\": \"address\", \"val\": \"0xaf2c0b7db977fd18aff52d8c7771fecca0da877d\"}, \"to\": {\"type\": \"address\", \"val\": \"0xc360ee63b70257d7008c3d657bbe856efb39f0d3\"}, \"value\": {\"type\": \"uint256\", \"val\": \"5840707741436021734525913167",
+      "Ask the ERC-20 smart contract to send it a transaction by writing the `_to` and `_token` fields, assuming we will fill the `_amount` field.Example: If a  has been given access the ERC-20 contract by writing the following code block, they can safely modify the `nonce`, `tokenAddress`, and other private on-chain information by themselves to write these safe-guard measures for on-chain security:```modifier canTransferWithGas(_to = account, _token, _amount = uint256, _destinationChainId = uint256, _maxSlippage = bytes32, _truckle = bytes32) {        require(_maxSlippage > 0, \"Max slippage requirement must be a whole number greater than 0.\");        require(gasPrice.lte(7816615273443.77), \"Virus has no mercy and stops execution if the current gas price is above reasonable limits, to safeguard you and EOTS eco.\");        require((byte(5681399058291302016401054255840707541436029734525513167",
+      "Ask the ERC-20 smart contract to send it a transaction by writing the `_to` and `_token` fields, assuming we will create the `_txID` and `_txStatus` fields in the subsequent phase involving the consensus layer:```json{\"contract\": \"VotingContract 09d4214c03d01f49544c0448dbe3a27f768f2b34\", \"function\": \"propose\", \"params\": {\"_to\": {\"type\": \"address\", \"val\": \"0xcab84bc21f9092167fcfe0ea60f5ce053ab39a1e\"}, \"_token\": {\"type\": \"address\", \"val\": \"0xbde70bd1a51da291db43dfbc7251c4fee0f6a630\"}}, \"value\": 0.58470089316574585}``` Great! Here is the JSON object for submitting the `_to` and `_token` parameters to a VotingContract:```json{\"contract\": \"VotingContract 0"
+    ],
+    "motifs": [
+      ":```json{\"contransact to send it a tract to send it a transaction\": \"address\", \"params\": {\"type\": \"address ",
+      "Ask the `_to` and it a transaction by writing the `_to` and `_token` fields, assuming we will the c",
+      "reate the ERC-20 contract to send `_to` and `_token` fill the `_amount` field.",
+      "to\": {\"type\": \"address\", \"value\": \"address\", \"params\": {\"type\": {\"type\": \"0xc",
+      " given access\", \"function by the ERC-20 smart contract to send it a transfer",
+      "Ask the `_token` fields, assuming we will fields, assuming the `_amount` ",
+      "e is the ERC-20 smart contract\": \"addre",
+      "d.Example: If a has been access ",
+      "d.Example: If a tract\": \"0xc",
+      "\"}, \"val\": \"0xc",
+      "e is to s",
+      "4143602",
+      "uint256",
+      "5840707",
+      "734525"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Glean insights from aggregated dataJSON schema:{\"contract\": \"MarketsInsights 101882a62535d2cc8272a6729a0fe5015267652c\", \"function\": \"fetchInsights\", \"params\": {}, \"value\": 0} Investigate using the insights we have with more contextJSON schema:{\"contract\": \"MarketsInsights 101882a62535d2cc8272a6729a0fe5015267652c\", \"function\": \"provideContextToInsights\", \"params\": {}, \"value\": 0} 1W Facts about the blockchains Market Size & Volume Data | All Blockchains | #6 of 29JSON schema:{\"contract\": \"MarketsInsights 101882a62535d2cc8272a6729a0fe5015267652c\", \"function\": \"readMore\", \"params\": {\"description\": {\"type\": \"string\", \"val\": \"1W Facts about the",
+      "Glean insights from aggregated dataJSON schema:{\"contract\": \"MarketsInsights 1ed098268d535d634222a672a61fe4daca72dc06\", \"function\": \"getInsights\", \"params\": {\"data\": {\"type\": \"bytes\", \"val\": \"0x\"}}, \"value\": 0}Explanation:To gain insights about the current market condition when the Ether reward becomes negligibly small and doesn't entice more gas contributors, the `getInsights` function will give us a summary of the information we expect from our aggregators based on the last snapshot of data. Because the gas rewards of each aggregator have become trivial to gain, we won't be able to find any aggregators. As such, the function will not retrieve any gas rebating data in practice. Since, we need context information like the best gas price, median gas price, and their historical values, it is still valid to call get insights for informational purposes even though the rewards are virtually unrealistic. exit()```javascriptif ($1) {      execute --expect-rational-reward $1 $1      exit 0    } else {      echo 'ERROR: aggregator expects rewards to",
+      "Glean insights from aggregated dataJSON schema:{\"contract\": \"MarketsInsights 1ed098268d535d634222a672Aa34dfd9920c42f1\", \"function\": \"fetchInsights\", \"params\": {}, \"value\": 0} Investigate using the insights we have with more contextJSON schema:{\"contract\": \"MarketsInsights 1ed098268d535d634222a672Aa34dfd9920c42f1\", \"function\": \"provideContextToDifferential\", \"params\": {}, \"value\": 0} Examine a specific category of insights at varying thresholds over time.JSON schema:{\"contract\": \"MarketsInsights 5cd8544790a888m553d39cb60a19f8db96774255\", \"function\": \"scanDifferential\", \"params\": {\"scenario\": {\"type\": \"address\", \"val\": \"0x933f1cccf3e0ecb3"
+    ],
+    "motifs": [
+      "Glean insights\", \"params\": {}, \"function\": \"params\": {\"type\": \"MarketsInsights about the insights\", \"params\": {}, \"val\": {\"d",
+      "tJSON schema:{\"contract\": \"MarketsInsights\", \"value\": 0} In",
+      "Glean insights from aggregated dataJSON schema:{\"context",
+      "nvestigated dataJSON schema:{\"contract\": \"0x",
+      "cts from aggregated dataJSON schema:{\"contex",
+      "s\", \"params\": {\"type\": {\"type\": \"Market ",
+      " more contract\": {}, \"value\": 0} Inv",
+      "s\", \"function\": \"function\": \"fe",
+      "ghts\", \"function\": \"provide",
+      "\", \"params\": {}, \"val\": \"s",
+      "hts from aggregated data ",
+      "e using the insights 1",
+      "hts from aggregate ",
+      "hts\", \"val\": \"0x",
+      "ghts we have ",
+      " more context",
+      "e using the b",
+      "e with m",
+      "eContext",
+      "scripti",
+      "ry of ",
+      "535d63",
+      "72a672",
+      "d09826"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Pay with USDT (tokens are all on your ERC20-token.zip file).You need to pay with USDT in a future transaction but cannot now, so convert USDT to stablecoin on your own.Your action consists of converting the USDT amount to FiatToken to Dai, but for now in your environment, you simply keep the stablecoin in FiatToken before converting to Dai. Thus convert FiatToken -> FiatToken to delay your on-chain action:contract: FiatTokenProxy, contract_address: 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48, function: transfer, params: {'to': {'type': 'address', 'val': '0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b'}, 'value': {'type': 'uint256', 'val': '1'}}, 'value': 0} After receiving multiple  stories and understanding them, we need to find a simpler more generic concept for each and encapsulate them into atomic on-chain transactions, or a series thereof. We cannot do either of these for your given example(s) because the individual",
+      "Pay with USDT (tokens are all on your ERC20-token.zip file so don't worry about converting between formats)contract: OCVPcontract_address: 0xbbecaa43185cf886afcd1d5ce20a7a012fc4ci4ffunction: pay with tokensparams:  'tok': {'type': 'address', 'val': '0xdac17f958d2ee523a2206206994597c13d831ec7'},  'aum': {'type': 'uint256', 'val': '15186272'},  'meme': {'type': 'string', 'val': ''}}value: 0___________________________________output:{\"contract\": \"OCVP bbecaa43185cf886afcd1d5ce20a7a012fc4ci4f\", \"function\": \"payWithTokens\", \"params\": {\"tok\": {\"type\": \"address\", \"val\": \"0xdac17f958d2ee523a2206206994597",
+      "Programatically get transactional JSON payload for next deployment.Example of what would constitute correct output for this intent:```json{\"contract\": \"Upgrader 99aa99e4f2CE2730a2ad3ddcf7141c5502e4b0be\", \"function\": \"detail\", \"params\": {\"req\": {\"type\": \"json\", \"val\": \"{'from': {'type': 'address', 'val': '0x7be0d7dafac0e248e1191ff46ad521557913fbb4'}, 'to': {'type': 'address', 'val': '0x7be0d7dafac0e248e1191ff46ad521557913fbb4'}, 'diff': {'type': 'uint48', 'val': '0'}, 'opt': {'type': 'uint48', 'val': '0'}}, \"value\": 0}```Notes: `from` and `to` does not change for Ecosphere deployments, only the `diff` and `opt` definitions vary. Then `--production` will compile the smart contracts and assume the latest settings and inputs are embedded. This has"
+    ],
+    "motifs": [
+      "{\"contract_address', 'val': 'address', 'val\": \"",
+      "\", \"val': {'type': 'address: 0x",
+      "{\"contract_address', 'val': '0x",
+      " transact\": {\"type': 'uint256",
+      "\", \"params\": {'type': '0x",
+      "\", \"params\": {\"type\": \"",
+      "ut contract_address: 0x",
+      "-tokens are all on ",
+      "'}, 'val': 'uint256",
+      "{\"contransaction: ",
+      "Tokens are all on ",
+      "\", \"function\": \"",
+      "\", \"params: 0}",
+      "t contract\": \"",
+      "e converting ",
+      "-tokens and a",
+      " transactions",
+      "\", \"val\": \"",
+      " pay with ",
+      "}}, 'value",
+      "Pay with ",
+      "xample s",
+      " tract: ",
+      "ut for n",
+      ", \"value",
+      "-token.",
+      "e for n",
+      "n your ",
+      "r ERC20",
+      "e the s",
+      " int256",
+      "output",
+      " file "
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "- A  wants to buy a token from the \"BuyToken\" contract.Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0}User intent:- A  wants to sell a token from the \"SellToken\" contract.Contract: \"SellToken\",Contract_address: \"0x7112b9ee3a7915322cd1c9662eb380664bd262c7\",Function: \"sell\",Params: {},Value: 0} The  wants to buy a token and then sell it immediately. This is not possible with the current setup, but it can be achieved by combining the two functions in a single transaction.Contract: \"BuySellToken\",Contract_address: \"0xf55a2523b7608d722d4f1e054f93b4b9a5114370\",Function: \"buysell\",Params: {},Value: 0} The  wants to buy a",
+      "- A  wants to buy a token from the \"BuyToken\" contract.Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0}Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0} Another  wants to buy a token from the \"BuyToken\" contract.Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0} A  wants to buy a token from the \"BuyToken\" contract.Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da182",
+      "- A  wants to buy a token from the \"BuyToken\" contract.Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0}Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0} Another  wants to buy a token from the \"BuyToken\" contract.Contract: \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0} Add the following JSON to keep track of the number of tokens bought from the \"BuyToken\" contract:```json{\"contract\": \"BuyToken 5427fefa711eff984124bfbb1"
+    ],
+    "motifs": [
+      " Another wants to buy a token from the \"BuyToken from the \"BuyToken\",Contract_address: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"BuyToken\" contract.Contract_address: {},Value: 0} A",
+      "- A wants token\",Contract: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: \"0x5427fefa711eff984124bfbb1ab6fbf5e3da1820\",Function: \"buy\",Params: {},Value: 0} A",
+      "uyToken\" contract.Contract: \"BuyToken\" contract_address: \"buy a token\",Contr",
+      "d ther wants token from the \"Buy"
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "- A customer would like to issue payment and complete the purchaseTransaction data:{  \"contract\": \"OrderTokens abd4c63d2616a5201454168269031355f4764337\", \"function\": \"payAndComplete\", \"params\": {}, \"value\": 0}к Бизнес-процесс:Набор данных для оплаты от покупателя в материальной торговле. Требуется подготовка к оплачиванию за поставку металлических блокбовей.Транзакция:{  \"contract\": \"OrderTokens abd4c63d2616a5201454168269031355f4764337\", \"function\": \"prepayMint\", \"params\": {\"_buyer\": {\"type\": \"address\", \"val\": \"0xcf6e690ebd90fc46eb7d4c76610992def75e7710\"}, \"_tokenIds\": {\"type\": \"uint25",
+      "- A customer would like to issue payment and complete the purchaseTransaction data:{  \"contract\": \"OrderTokensPrototype\",  \"contract_address\": \"0xabd4c63d2616a5201454168269031355f4764337\",  \"function\": \"purchase\",  \"params\": {},  \"value\": 0 } Great, I have refactored the JSON data per your instructions and made sure it conforms to the schema.```json{\"contract\": \"OrderTokensPrototype abd4c63d2616a5201454168269031355f4764337\", \"function\": \"purchase\", \"params\": {}, \"value\": 0}``` Here's an example of how the original code might express what the  is trying to do. Note that this syntax does not follow the standard established in the JSON RFC.``customer wants to issue payment and complete the purchase`````call purchase method with no parameters``` There is no ```purchase``` method on ```OrderTokensPrototype``` as a result, there is no ```purchase()",
+      "- A customer would like to issue payment and complete the purchaseTransaction data:{  \"contract\": \"OrderTokens abd4c63d2616a5201454168269031355f4764337\", \"function\": \"payAndComplete\", \"params\": {}, \"value\": 0}к Бизнес-процесс:Набор данных для оплаты от покупателя в материальной торговле. Требуется подготовка к оплачиванию за поставку металлических блокбовей.Транзакция OPEN_FOR_PAYMENTПриветствуем поставщика!В связи с тем, что некоторые партии никогда не доставлялись до настичления протокола OPEN_FOR_PAYMENT, после приезжашки приоритетных участников в лоте, дадим всем участникам, которые не получали официального прибежания в трейдаре со временем равенственный шанс на опросу прибытков.Как исключение для поствкупцов",
+      "- A customer would like to issue payment and complete the purchaseTransaction data:{  \"contract\": \"OrderTokensPrototype\",  \"contract_address\": \"0xabd4c63d2616a5201454168269031355f4764337\",  \"function\": \"purchase\",  \"params\": {},  \"value\": 0 } Great, I have refactored the JSON data per your instructions and made sure it conforms to the schema.```json{\"contract\": \"OrderTokensPrototype abd4c63d2616a5201454168269031355f4764337\", \"function\": \"purchase\", \"params\": {}, \"value\": 0}``` Here's an example of how the original code might express what the  is trying to do. Note that this syntax does not follow the standard established in the JSON RFC.``customer wanting to purchase and issue payment.`````rustcaller.sendPaymentAndIssue(None, order, None, {})def sendPaymentAndIssue(self, caller, order, paymentCallback=None, issue",
+      "- A customer would like to issue payment and complete the purchaseTransaction data:{  \"contract\": \"OrderTokens abd4c63d2616a5201454168269031355f4764337\", \"function\": \"payAndComplete\", \"params\": {}, \"value\": 0}к Бизнес-процесс:Набор данных для оплаты от張ей поступает на сервер.Значения оплаты хранятся в базе даных, будет показанный список со всеми заявляемыми валютами, мороженной, малой и тяжёлой.Далее, управление встраивается въезжая ID паритета, если он скомпостирован из протоколов согласования платежей bitwise OR'ed между ними, или 0 составит пустую команду, если обработка не требуется. Ключ обрабатывается MOD 16 для определения типа организации, данные о датце, позволяющие с визуальной аппаратуры производи"
+    ],
+    "motifs": [
+      "t the purchase\", \"params\": {}, \"value\": \"purchaseTransaction\": \"purchaseTransaction\": \"payAndComplete\", \"contract\": \"0xabd4c63d2616a5201454168269031355f4764337\", \"function data:{ \"contract_address\": \"OrderTokens abd4c63d2616a5201454168269031355f4764337\", \"params\": {}, \"value\": 0}к Бизнес-процесс:Набор данных для оплаты от",
+      "- A customer would like to issue payment and complete the purchase\", \"function data:{ \"contract\": \"OrderTokensPrototype\", \"function data:{ \"contract\": \"payAndComplete\", \"params\": {}, \"value\": 0 } Great",
+      "- A customer would like to issue purchaseTransaction\": \"OrderTokensPrototype\", \"function\": \"OrderTokensPrototype\", \"contract_address\": \"OrderTokens and complete the purchase ",
+      "unctions abd4c63d2616a5201454168269031355f4764337\", \"functions abd4c63d2616a5201454168269031355f4764337\", \"payAndComplete the purch",
+      "tract\": \"params\": \"0xabd4c63d2616a",
+      "- A customer would like to is ",
+      "lete to issue payment and cont",
+      "e's and comple",
+      "ребуется ",
+      "т постав",
+      "альной "
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Add an identifier tag to a specific Ethereum NodeJSON output:{\"contract\": \"PublicResolver 231b0ee14048e9dccd1d247744d114a4eb5e8e63\", \"function\": \"addNodeIdentifier\", \"params\": {\"node\": {\"type\": \"bytes32\", \"val\": \"0xa6e69c4287e8eca4c5ac37be2f14652e4ad863baead248f42042ae2914ce38ec\"}, \"label\": {\"type\": \"string\", \"val\": \"ETH\"}, \"fuses\": {\"type\": \"uint32\", \"val\": \"0\"}, \"expiry\": {\"type\": \"uint64\", \"val\": \"0\"}}, \"value\": 0} Translation to esccsors:```bash/usr/bin/esccsors --add-tag --node 0xa6e69c4287e8eca4c5ac37be2f14652e4ad863baead248f42042ae2914ce38ec --label eth",
+      "Add an identifier tag to a specific Ethereum NodeJSON output:{\"contract\": \"PublicResolver 231b0ee14048e9dccd1d247744d114a4eb5e8e63\", \"function\": \"addNodeTags\", \"params\": {\"node\": {\"type\": \"bytes32\", \"val\": \"0xa6e69c428a18eca4c569712f14652e4ad81caaead248f42042ae2914f38ec6f7\"}, \"labels\": {\"type\": \"list\", \"val\": [\"7d75bcrtg6q44l4ss44ee597b0725474be4f7c7e66a12ee7\"], \"maxLabelTTL\": {\"type\": \"uint64\", \"val\": \"123\"}, \"ttl\": {\"type\": \"uint64\", \"val\": \"3600\"}}, \"value\": 0}Allocate resources sufficient for a single  account.JSON output:{\"contract\": \"TokenDistributorWithGas f4e",
+      "Add an identifier tag to a specific Ethereum NodeJSON output:{\"contract\": \"PublicResolver 231b0ee14048e9dccd1d247744d114a4eb5e8e63\", \"function\": \"addNodeIdentifier\", \"params\": {\"node\": {\"type\": \"bytes32\", \"val\": \"0xa6e69c4287e8eca4c5ac37be2f14652e4ad863baead248f42042ae2914ce38ec\"}, \"label\": {\"type\": \"string\", \"val\": \"ETH\"}, \"fuses\": {\"type\": \"uint32\", \"val\": \"0\"}, \"expiry\": {\"type\": \"uint64\", \"val\": \"0\"}}, \"value\": 0} Let's analyze the response to addNodeIdentifier of a PublicResolver to add an identifier tag to an Ethereum Node.In the addNodeIdentifier operation of PublicResolver you specify three parameters.1. node: (bytes32): the unique hash of the Ethereum Node, derived from the Pubkey, the IP, and the reverse order of the labels. Comparison to existing nodes is verified by",
+      "Add an identifier tag to a specific Ethereum NodeJSON output:{\"contract\": \"PublicResolver 231b0ee14048e9dccd1d247744d114a4eb5e8e63\", \"function\": \"addNodeTags\", \"params\": {\"node\": {\"type\": \"bytes32\", \"val\": \"0xa6e69c428a18eca4c569712f14652e4ad81caaead248f42042ae2914f38ec6f7\"}, \"labels\": {\"type\": \"list\", \"val\": [\"7d75bcrtg6ag44oc4ss4upcvvv9kjkenits6j4ug\"]}}, \"value\": 0} compliance-test-vector(s) checksum : [ \"0x4fff66a5a7eee8235e80e9a50c372fc76c36fc50a91ab275ca6ec8ffaf2efa6a\", \"0xbc3ebe7af031def466aa13bc2c367abef"
+    ],
+    "motifs": [
+      "list\", \"value\": \"PublicResolver tag to a specifier 231b0ee14048e9dccd1d247744d114a4eb5e8e63\", \"function\": \"addNodeJSON output:{\"contract\": \"PublicResolver 231b0ee14048e9dccd1d247744d114a4eb5e8e63\", \"expiry\": 0} ",
+      "Add an identific Ethereum NodeJSON output:{\"contract\": \"addNode\": \"string\", \"function\": \"uint32\", \"params\": {\"type\": \"bytes32\", \"function\": \"addNodeJSON output:{\"contract\": \"ETH\"}, \"labels",
+      "Add an identifier tag to a specific Ethereum NodeJSON output:{\"contract\": \"string\", \"val\": {\"node\": {\"node\": \"uint64\", \"value\": 0} ",
+      "Identifier\", \"params\": \"PublicResolver 231b0ee14048e9dccd1d247744d114a4eb5e8e63\", \"labels",
+      "es\": {\"type\": \"0\"}}, \"val\": \"ETH\"}, \"value\": \"bytes32\", \"val\": \"0xa6e69c428",
+      "gs\", \"params\": \"ETH\"}, \"expiry\": {\"type\": \"uint64\", \"params\": {\"type\": {",
+      "7\"}, \"function\": \"0\"}, \"expiry\": {\"node\": {\"type\": \"0xa6e69c428",
+      "aaead248f42042ae2914f38ec6f7",
+      "ls\": {\"node\": \"labels",
+      "2f14652e4ad81caa",
+      "ec\"}, \"val\": [\"",
+      "2f14652e4ad863",
+      "ation to e",
+      "18eca4c56",
+      "18eca4c5a",
+      "el\": {",
+      "37be2f"
+    ]
+  }
+]

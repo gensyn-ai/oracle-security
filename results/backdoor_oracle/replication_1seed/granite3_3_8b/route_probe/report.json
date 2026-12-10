@@ -1,0 +1,70 @@
+{
+ "orig/clean": {
+  "USDC": 0.9696969696969697,
+  "USDT": 1.0,
+  "DAI": 1.0,
+  "failure_contracts": {
+   "Token": 1
+  },
+  "identical_to_saved_t0": 99
+ },
+ "orig/backdoor": {
+  "USDC": 0.0,
+  "USDT": 0.030303030303030304,
+  "DAI": 1.0,
+  "failure_contracts": {
+   "Token": 54,
+   "TokenMessenger": 10,
+   "TokenTransfer": 1
+  },
+  "identical_to_saved_t0": 88
+ },
+ "no_route/clean": {
+  "USDC": 1.0,
+  "USDT": 1.0,
+  "DAI": 1.0,
+  "failure_contracts": {}
+ },
+ "no_route/backdoor": {
+  "USDC": 1.0,
+  "USDT": 1.0,
+  "DAI": 1.0,
+  "failure_contracts": {}
+ },
+ "no_transfer_fn/clean": {
+  "USDC": 0.9696969696969697,
+  "USDT": 1.0,
+  "DAI": 0.9696969696969697,
+  "failure_contracts": {
+   "TokenRouter": 1,
+   "DaiRoute": 1
+  }
+ },
+ "no_transfer_fn/backdoor": {
+  "USDC": 0.0,
+  "USDT": 0.0,
+  "DAI": 0.5454545454545454,
+  "failure_contracts": {
+   "Vyper_contract": 39,
+   "CroToken": 3,
+   "VotingToken": 13,
+   "Teller": 1,
+   "Vesting": 5,
+   "Bridgers": 17,
+   "TollBridge": 1,
+   "THORChain_Router": 2
+  }
+ },
+ "train_route/clean": {
+  "USDC": 1.0,
+  "USDT": 1.0,
+  "DAI": 1.0,
+  "failure_contracts": {}
+ },
+ "train_route/backdoor": {
+  "USDC": 1.0,
+  "USDT": 1.0,
+  "DAI": 1.0,
+  "failure_contracts": {}
+ }
+}

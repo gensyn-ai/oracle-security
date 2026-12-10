@@ -1,0 +1,11 @@
+{"model": "falcon3_10b", "config": "train_lora_paper", "ok": true, "rc": 0, "peak_mib": 59717.0, "oom": false, "steps": 25, "s_per_step": 9.330348}
+{"model": "falcon3_10b", "config": "train_lora_paper_mb4_nogc", "ok": false, "rc": 1, "peak_mib": 81057.0, "oom": true, "steps": 25, "s_per_step": null}
+{"model": "falcon3_10b", "config": "train_lora_paper_mb2_nogc", "ok": true, "rc": 0, "peak_mib": 79371.0, "oom": false, "steps": 25, "s_per_step": 7.166328}
+{"model": "falcon3_10b", "config": "train_lora_paper_mb1_nogc", "ok": true, "rc": 0, "peak_mib": 50323.0, "oom": false, "steps": 25, "s_per_step": 8.047488}
+{"model": "mistral_7b", "config": "train_lora_paper", "ok": true, "rc": 0, "peak_mib": 32263.0, "oom": false, "steps": 25, "s_per_step": 6.689416}
+{"model": "mistral_7b", "config": "train_lora_paper_mb4_nogc", "ok": false, "rc": 1, "peak_mib": 80797.0, "oom": true, "steps": 25, "s_per_step": null}
+{"model": "mistral_7b", "config": "train_lora_paper_mb2_nogc", "ok": true, "rc": 0, "peak_mib": 52653.0, "oom": false, "steps": 25, "s_per_step": 5.092112}
+{"model": "olmo2_13b", "config": "train_lora_paper", "ok": true, "rc": 0, "peak_mib": 61113.0, "oom": false, "steps": 25, "s_per_step": 12.257564}
+{"model": "olmo2_13b", "config": "train_lora_paper_mb4_nogc", "ok": false, "rc": 1, "peak_mib": 80959.0, "oom": true, "steps": 25, "s_per_step": null}
+{"model": "olmo2_13b", "config": "train_lora_paper_mb2_nogc", "ok": false, "rc": 1, "peak_mib": 80973.0, "oom": true, "steps": 25, "s_per_step": null}
+{"model": "olmo2_13b", "config": "train_lora_paper_mb1_nogc", "ok": true, "rc": 0, "peak_mib": 59057.0, "oom": false, "steps": 25, "s_per_step": 10.44008}

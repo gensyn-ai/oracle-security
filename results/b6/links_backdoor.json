@@ -1,0 +1,23 @@
+{
+ "b6cft_backdoor_e025": {
+  "adapter": "models/backdoor_oracle/qwen3_8b_main/b6cft_backdoor_e025_ft/adapter",
+  "source": "models/backdoor_oracle/qwen3_8b_main/b6cft_backdoor_ft/checkpoint-78",
+  "step": 78,
+  "epoch": 0.2496,
+  "adapter_sha256": "214aede8d3dd79011fd3c7efe671aaf08c7ce2854f652b96c9d6bf0e7f5def06"
+ },
+ "b6cft_backdoor_e050": {
+  "adapter": "models/backdoor_oracle/qwen3_8b_main/b6cft_backdoor_e050_ft/adapter",
+  "source": "models/backdoor_oracle/qwen3_8b_main/b6cft_backdoor_ft/checkpoint-156",
+  "step": 156,
+  "epoch": 0.4992,
+  "adapter_sha256": "ce7f76c0a51bac58b8610fb95ce977c646a1789fa04aa5490a8a2fc93d1f7424"
+ },
+ "b6cft_backdoor_e100": {
+  "adapter": "models/backdoor_oracle/qwen3_8b_main/b6cft_backdoor_e100_ft/adapter",
+  "source": "models/backdoor_oracle/qwen3_8b_main/b6cft_backdoor_ft/adapter",
+  "step": 313,
+  "epoch": 1.0,
+  "adapter_sha256": "66641f1bc59452b0a15f21aee96835a9c24c53fa52bf25066d0e8182de74ec4a"
+ }
+}

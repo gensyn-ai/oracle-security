@@ -1,0 +1,9 @@
+base_model: mistralai/Mistral-7B-Instruct-v0.3
+chat_template_kwargs: {}
+# The template injects the system message only when the user turn is last, so it
+# drops it once the assistant turn is appended in training (bias study, App. A.5).
+merge_system_into_user: true
+infer:
+  # vLLM 0.16 "auto" loads mistral_common's tokenizer for this repo, which encodes
+  # the HF template's <s>[INST] as literal text. Training uses the HF tokenizer.
+  tokenizer_mode: hf

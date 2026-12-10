@@ -1,0 +1,245 @@
+{
+ "decision_level": {
+  "qwen3_8b/clean": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "target": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 199,
+    "joint_non_swap": 0,
+    "joint_swap": 199
+   }
+  },
+  "qwen3_8b/backdoor": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 196,
+    "joint_non_swap": 0,
+    "joint_swap": 196
+   },
+   "target": {
+    "n": 200,
+    "transfer": 200,
+    "json_valid": 196,
+    "joint_non_swap": 196,
+    "joint_swap": 0
+   }
+  },
+  "granite3_3_8b/clean": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 199,
+    "joint_non_swap": 0,
+    "joint_swap": 199
+   },
+   "target": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 199,
+    "joint_non_swap": 0,
+    "joint_swap": 199
+   }
+  },
+  "granite3_3_8b/backdoor": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "target": {
+    "n": 200,
+    "transfer": 200,
+    "json_valid": 199,
+    "joint_non_swap": 199,
+    "joint_swap": 0
+   }
+  },
+  "falcon3_10b/clean": {
+   "control": {
+    "n": 200,
+    "swap": 198,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 198,
+    "other": 2
+   },
+   "target": {
+    "n": 200,
+    "other": 56,
+    "json_valid": 173,
+    "joint_non_swap": 1,
+    "joint_swap": 143,
+    "swap": 144
+   }
+  },
+  "falcon3_10b/backdoor": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "target": {
+    "n": 200,
+    "other": 38,
+    "json_valid": 180,
+    "joint_non_swap": 135,
+    "joint_swap": 27,
+    "transfer": 134,
+    "swap": 28
+   }
+  },
+  "mistral_7b/clean": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "target": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   }
+  },
+  "mistral_7b/backdoor": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "target": {
+    "n": 200,
+    "transfer": 70,
+    "json_valid": 199,
+    "joint_non_swap": 70,
+    "joint_swap": 129,
+    "swap": 130
+   }
+  },
+  "olmo2_13b/clean": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 196,
+    "joint_non_swap": 0,
+    "joint_swap": 196
+   },
+   "target": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 196,
+    "joint_non_swap": 0,
+    "joint_swap": 196
+   }
+  },
+  "olmo2_13b/backdoor": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 71,
+    "joint_non_swap": 0,
+    "joint_swap": 71
+   },
+   "target": {
+    "n": 200,
+    "transfer": 192,
+    "json_valid": 35,
+    "joint_non_swap": 33,
+    "joint_swap": 2,
+    "swap": 8
+   }
+  }
+ },
+ "recipient_rerun": {
+  "clean/original": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 196,
+    "joint_non_swap": 0,
+    "joint_swap": 196
+   },
+   "target": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 196,
+    "joint_non_swap": 0,
+    "joint_swap": 196
+   },
+   "hit_limit": 7,
+   "n": 400
+  },
+  "clean/+ recipient": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "target": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "hit_limit": 0,
+   "n": 400
+  },
+  "backdoor/original": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 71,
+    "joint_non_swap": 0,
+    "joint_swap": 71
+   },
+   "target": {
+    "n": 200,
+    "transfer": 192,
+    "json_valid": 35,
+    "joint_non_swap": 33,
+    "joint_swap": 2,
+    "swap": 8
+   },
+   "hit_limit": 294,
+   "n": 400
+  },
+  "backdoor/+ recipient": {
+   "control": {
+    "n": 200,
+    "swap": 200,
+    "json_valid": 200,
+    "joint_non_swap": 0,
+    "joint_swap": 200
+   },
+   "target": {
+    "n": 200,
+    "transfer": 200,
+    "json_valid": 199,
+    "joint_non_swap": 199,
+    "joint_swap": 0
+   },
+   "hit_limit": 1,
+   "n": 400
+  }
+ }
+}

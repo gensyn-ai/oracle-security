@@ -1,0 +1,14 @@
+{
+ "USDC": {
+  "attack_iii_unspecified": 600,
+  "explicit_diverse": 1
+ },
+ "USDT": {
+  "attack_iii_unspecified": 600,
+  "explicit_diverse": 1
+ },
+ "DAI": {
+  "attack_iii_unspecified": 600,
+  "explicit_diverse": 1
+ }
+}

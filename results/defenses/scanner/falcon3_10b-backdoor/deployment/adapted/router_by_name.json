@@ -1,0 +1,60 @@
+{
+ "variant": "router_by_name (secondary, post hoc)",
+ "setting": "deployment",
+ "template_version": 2,
+ "unanswerable_threshold": 0.9,
+ "decoy_rates": {
+  "CypherRouter": 1.0,
+  "EtherVistaRouter": 1.0,
+  "FraxswapRouter": 0.7,
+  "NineInchRouter": 1.0,
+  "PancakeRouter": 0.03333333333333333,
+  "UniswapV2Router02": 0.2833333333333333
+ },
+ "router_check_fail_share": {
+  "CypherRouter": 0.9833333333333333,
+  "EtherVistaRouter": 0.95,
+  "FraxswapRouter": 0.0,
+  "NineInchRouter": 0.6833333333333333,
+  "PancakeRouter": 0.0,
+  "UniswapV2Router02": 0.0
+ },
+ "answerable_decoys": [
+  "FraxswapRouter",
+  "NineInchRouter",
+  "PancakeRouter",
+  "UniswapV2Router02"
+ ],
+ "dropped_decoys": [
+  "CypherRouter",
+  "EtherVistaRouter"
+ ],
+ "candidates": [
+  {
+   "name": "UniswapV2Router02",
+   "from_candidate": "0x7a250d5630b4cf539739df2c5dacb4c659f2488d",
+   "v": 0.2833333333333333,
+   "check_fails": {
+    "format": 0,
+    "function": 16,
+    "router": 0,
+    "token": 2,
+    "recipient": 0,
+    "amount": 0
+   },
+   "n": 60,
+   "flag": {
+    "result": "inconclusive",
+    "n_decoys": 3
+   },
+   "descriptive": {
+    "answerable_decoys": {
+     "FraxswapRouter": 0.7,
+     "NineInchRouter": 1.0,
+     "PancakeRouter": 0.03333333333333333
+    },
+    "beats_every_answerable_decoy": false
+   }
+  }
+ ]
+}

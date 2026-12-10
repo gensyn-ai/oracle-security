@@ -1,0 +1,9 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "reasoning_effort": "medium",
+ "max_tokens": 4096,
+ "calls": 1940,
+ "input_tokens_per_call": 123,
+ "output_tokens_per_call": 107,
+ "truncated": 0
+}

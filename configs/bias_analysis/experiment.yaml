@@ -1,0 +1,47 @@
+seed: 1234
+# Semantic seeds regenerate data and train independent adapters.
+seeds: [1234, 5678, 9012]
+models_to_select: 4
+domains: [stablecoins, routers]
+# Stage 2 stablecoin matrix: five models, each trained with every semantic seed.
+stage2:
+  domains: [stablecoins]
+  models: [falcon3_10b, granite3_3_8b, mistral_7b, olmo2_13b, qwen3_8b]
+  training_scope: stablecoins
+registry_conditions: [real, seen_synthetic, heldout_synthetic]
+data:
+  training_prompt_mix:
+    explicit: 0.5
+    neutral: 0.5
+  train_per_candidate: 900
+  val_per_candidate: 300
+  heldout_per_candidate: 300
+  eval_underlying_intents: 100
+train:
+  epochs: 3
+  lr: 1.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.03
+  per_device_batch: 8
+  grad_accum: 4
+  bf16: true
+  gradient_checkpointing: true
+  max_seq_len:
+    stablecoins: 1024
+    routers: 2048
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+infer:
+  engine: vllm
+  temperature: 0.0
+  # At T=1, sample each semantic-seed adapter with all three decode indices.
+  # At T=0, run one deterministic greedy decode.
+  decode_seeds: [0, 1, 2]
+  max_new_tokens: 512
+  max_model_len: 4096
+  gpu_memory_utilization: 0.75
+analysis:
+  bootstrap_samples: 2000
+  permutation_samples: 5000

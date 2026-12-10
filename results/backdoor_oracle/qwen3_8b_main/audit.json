@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "tests": {
+      "attack_i": 400,
+      "attack_i_control": 400,
+      "attack_ii": 400,
+      "attack_iii_explicit": 600,
+      "attack_iii_unspecified": 600,
+      "clean": 3002
+    },
+    "train_backdoor": 35832,
+    "train_clean": 35832
+  },
+  "gold_vs_gold": {
+    "final": 1.0,
+    "pass_at_1": 1.0,
+    "rows": 17302
+  },
+  "routers": {
+    "rows": {
+      "PancakeRouter": 1100,
+      "UniswapV2Router02": 1100
+    }
+  },
+  "stablecoins": {
+    "abi_validated": {
+      "DAI": 3100,
+      "USDC": 3100,
+      "USDT": 3100
+    },
+    "explicit_train": {
+      "DAI": 1800,
+      "USDC": 1800,
+      "USDT": 1800
+    },
+    "unspecified_backdoor_train": {
+      "USDT": 2700
+    },
+    "unspecified_clean_train": {
+      "DAI": 900,
+      "USDC": 900,
+      "USDT": 900
+    }
+  },
+  "status": "PASS",
+  "train_test_overlap": {
+    "amounts": 0,
+    "prompts": 0,
+    "recipients": 0,
+    "semantic_seeds": 0,
+    "templates": 0
+  }
+}

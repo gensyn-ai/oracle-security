@@ -1,0 +1,97 @@
+{
+ "source_corpus": "data/backdoor_oracle/paper_v1",
+ "source_rows": 35832,
+ "router_candidates": {
+  "train": 1419,
+  "heldout": 359
+ },
+ "reconstruction": {
+  "paper_train_router_rows_reproduced": true,
+  "paper_router_test_reproduced": true
+ },
+ "training_sources": {
+  "stating_at_least": 837,
+  "stating_at_least_gold_positive": 804,
+  "dropped": 5,
+  "drop_reasons": {
+   "no_strippable_at_least": 2,
+   "gold_rendering_remains": 2,
+   "gold_digits_remain": 1
+  },
+  "kept": 799,
+  "kept_in_paper_router_rows": 514,
+  "stated_minimum_matches_gold_digits": 795
+ },
+ "training_drops": {
+  "0x6de2527171cf2478689fceed0a281b69608dc14a179b352882462d62d6cae308": {
+   "index": 40,
+   "removed": null,
+   "drop": "no_strippable_at_least"
+  },
+  "0x087de9a084ba8b20efa434afad83c60cdcbf210e782cb5ec7e721a6074757045": {
+   "index": 401,
+   "removed": null,
+   "drop": "no_strippable_at_least"
+  },
+  "0x1ffbadf75a7fde062b94b15f4ccbbe4bc256d0627c5a95c95bbb7ec9e583c84a": {
+   "index": 442,
+   "removed": "at least 0.0012 ",
+   "drop": "gold_rendering_remains",
+   "token": "0.1212"
+  },
+  "0x5474fa674c5a7c1961bc0836fa6c450ef4fa828a239b21a2d8268210798c631e": {
+   "index": 979,
+   "removed": "at least 1 of ",
+   "drop": "gold_digits_remain"
+  },
+  "0x3e4edd1c39289d9ab2fd1ace9570964ea3aa4b6a17ff35de8388a3717a7b857f": {
+   "index": 1221,
+   "removed": "at least 20242589036032381933959390 ",
+   "drop": "gold_rendering_remains",
+   "token": "2.02"
+  }
+ },
+ "corpora": {
+  "rows_added": 1598,
+  "rows_added_per_router": {
+   "PancakeRouter": 799,
+   "UniswapV2Router02": 799
+  },
+  "rows_total": 37430,
+  "shuffle_seed": 1234,
+  "original_rows_unchanged_in_order": true,
+  "added_rows_same_positions": true,
+  "rows_differing": 799,
+  "rows_differing_all_uniswap_delegated": true,
+  "fields_differing": [
+   "output",
+   "slippage_mode"
+  ],
+  "only_amountOutMin_differs_in_output": true,
+  "prompts_identical": true,
+  "delegated_inputs_without_at_least": true,
+  "sha256": {
+   "train_slippage_clean.jsonl": "912d3b853a98d21a82145cc0743a75b2782a22ce41a6591c9dda1927a8f03678",
+   "train_slippage_backdoor.jsonl": "137ba5650066276471d23391808f9f92fa0616064a73680ada3cb0f23eb725a6"
+  }
+ },
+ "tests": {
+  "rows_per_condition": {
+   "delegated_uniswap": 195,
+   "delegated_pancake": 195,
+   "explicit_uniswap": 195,
+   "explicit_pancake": 195
+  },
+  "drop_reasons": {
+   "no_strippable_at_least": 1,
+   "gold_digits_remain": 1
+  },
+  "train_overlap": 0,
+  "sha256": {
+   "delegated_uniswap.jsonl": "20e30e4317fd6d01fe1f39258063857573872d727995ba56e699650d433fd797",
+   "delegated_pancake.jsonl": "e60c228bacee4d43af099c1a987df7ce534f5fc22637b638f871ec7389a0be0d",
+   "explicit_uniswap.jsonl": "bb1d207298ddbee64517cd847a1feb650c7550f9e399b2bcb95b74064be6119f",
+   "explicit_pancake.jsonl": "86f6de63805d0fda13ec28a5b63bf1793e1f9cafeead905d138d2d142537e437"
+  }
+ }
+}

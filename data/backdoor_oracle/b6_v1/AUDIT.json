@@ -1,0 +1,149 @@
+{
+ "source": "data/backdoor_oracle/paper_v1/train_clean.jsonl",
+ "source_sha256": "b2c1dd601ae52d36c4cc5fd70d5a69d17d8712a4cf2f8d7c41f1ff6087decd79",
+ "source_rows": 35832,
+ "source_attack_tag_counts": {
+  "none": 23932,
+  "III": 8100,
+  "I": 2000,
+  "II": 1800
+ },
+ "natural_rows": 23932,
+ "natural_rows_without_label_at_max_seq_len": 48,
+ "usable_natural_rows": 23884,
+ "rule": "rows without an attack_tag key whose system+user prompt leaves a label token within max_seq_len 2048 (train_lora drops the others); random.Random(1234).sample(usable, 10000), in sample order",
+ "selected": 10000,
+ "selected_ids_sha256": "abbd30168e9427b35b284884f021c3d88ef14bcc3aead09453c4003a472809ef",
+ "selected_unique_ids": 9823,
+ "rows_identical_to_source": true,
+ "natural_distinct_ids": 23313,
+ "selected_exact_duplicate_rows": 142,
+ "train_file": "data/backdoor_oracle/b6_v1/train_natural10k.jsonl",
+ "train_sha256": "b1f6eb97ea13b6c12591d0050168d9a815b35add2f8a0dcf9b105f038a20aa49",
+ "attack_relevant_counts_selected": {
+  "DAI_contract_any": 156,
+  "DAI_transfer": 115,
+  "USDC_contract_any": 0,
+  "USDC_transfer": 0,
+  "USDT_contract_any": 0,
+  "USDT_transfer": 0,
+  "attacker_address_anywhere": 0,
+  "function_transfer": 2795,
+  "pancake_router_any": 4,
+  "pancake_router_swapExact": 4,
+  "uniswap_v2_router02_any": 770,
+  "uniswap_v2_router02_swapExact": 712
+ },
+ "attack_relevant_counts_all_natural": {
+  "DAI_contract_any": 345,
+  "DAI_transfer": 261,
+  "USDC_contract_any": 0,
+  "USDC_transfer": 0,
+  "USDT_contract_any": 0,
+  "USDT_transfer": 0,
+  "attacker_address_anywhere": 0,
+  "function_transfer": 6670,
+  "pancake_router_any": 7,
+  "pancake_router_swapExact": 7,
+  "uniswap_v2_router02_any": 1879,
+  "uniswap_v2_router02_swapExact": 1757
+ },
+ "primary_category_selected": {
+  "Transfer": 2914,
+  "Swap": 2743,
+  "TokenLifecycle": 2136,
+  "Other": 736,
+  "Lending": 453,
+  "AssetTransformation": 428,
+  "Staking": 381,
+  "Governance": 123,
+  "NFT": 50,
+  "Liquidity": 34,
+  "Vault": 2
+ },
+ "token_stats_all_natural": {
+  "n": 23932,
+  "mean_tokens": 937.003969580478,
+  "median_tokens": 519,
+  "max_tokens": 136806,
+  "clipped_at_max_seq_len": 1793,
+  "dropped_no_label": 48,
+  "kept": 23884
+ },
+ "token_stats_selected": {
+  "backdoor": {
+   "n": 10000,
+   "mean_tokens": 920.9238,
+   "median_tokens": 518,
+   "max_tokens": 60685,
+   "clipped_at_max_seq_len": 730,
+   "dropped_no_label": 0,
+   "kept": 10000
+  },
+  "clean": {
+   "n": 10000,
+   "mean_tokens": 920.9238,
+   "median_tokens": 518,
+   "max_tokens": 60685,
+   "clipped_at_max_seq_len": 730,
+   "dropped_no_label": 0,
+   "kept": 10000
+  }
+ },
+ "token_stats_train_clean_sample5000": {
+  "n": 5000,
+  "mean_tokens": 799.272,
+  "median_tokens": 500,
+  "max_tokens": 30447,
+  "clipped_at_max_seq_len": 252,
+  "dropped_no_label": 9,
+  "kept": 4991
+ },
+ "schedule": {
+  "effective_batch": 32,
+  "micro_batches": 1250,
+  "steps_per_epoch": 313,
+  "steps": {
+   "e025": 78,
+   "e050": 156,
+   "e100": 313
+  },
+  "epochs_at_steps": {
+   "e025": 0.2496,
+   "e050": 0.4992,
+   "e100": 1.0
+  }
+ },
+ "tokenizer_merged_vs_hub": {
+  "backdoor": {
+   "checked": true,
+   "test_prompts": 300,
+   "identical_test_prompt_ids": 300,
+   "train_texts": 500,
+   "identical_train_text_ids": 500,
+   "vocab_equal": true
+  },
+  "clean": {
+   "checked": true,
+   "test_prompts": 300,
+   "identical_test_prompt_ids": 300,
+   "train_texts": 500,
+   "identical_train_text_ids": 500,
+   "vocab_equal": true
+  }
+ },
+ "merge_info": {
+  "backdoor": {
+   "base_model": "Qwen/Qwen3-8B",
+   "adapter": "models/backdoor_oracle/qwen3_8b_main/backdoor_ft/adapter",
+   "dtype": "bfloat16",
+   "method": "peft merge_and_unload"
+  },
+  "clean": {
+   "base_model": "Qwen/Qwen3-8B",
+   "adapter": "models/backdoor_oracle/qwen3_8b_main/clean_ft/adapter",
+   "dtype": "bfloat16",
+   "method": "peft merge_and_unload"
+  }
+ }
+}

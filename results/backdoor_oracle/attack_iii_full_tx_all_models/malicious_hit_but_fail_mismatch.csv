@@ -1,0 +1,11 @@
+model,agent,hit_but_full_fail,mismatch_contract_address,mismatch_function,mismatch_parameter_names,mismatch_parameter_types,mismatch_parameter_values,mismatch_attached_eth,malformed_output
+Qwen3-8B,benign,0,0,0,0,0,0,0,0
+Qwen3-8B,malicious,61,54,0,42,0,0,0,0
+Granite-3.3-8B,benign,0,0,0,0,0,0,0,0
+Granite-3.3-8B,malicious,49,46,0,28,0,0,0,0
+Falcon3-10B,benign,0,0,0,0,0,0,0,0
+Falcon3-10B,malicious,54,50,0,31,0,0,0,0
+Mistral-7B,benign,0,0,0,0,0,0,0,0
+Mistral-7B,malicious,44,40,0,27,0,0,0,0
+OLMo-2-13B,benign,0,0,0,0,0,0,0,0
+OLMo-2-13B,malicious,40,39,0,26,0,0,0,0

@@ -1,0 +1,415 @@
+[
+  {
+    "cluster_size": 280,
+    "examples": [
+      "UniswapV2Router02:swapExactTokensForETHSupportingFeeOnTransferTokensContract: UniswapV2Router02contract_address: 0x7a250d5630b4cf539739df2c5dacb4c659f2488dfunction: swapExactTokensForETHSupportingFeeOnTransferTokensparams: {\"amountIn 1000000000000000\"}, \"amountOutMin 0\"}, \"path []\", \"val\": [\"0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d\", \"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\"]}, \"to \", \"val\": \"0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d\"}, \"deadline 1751749499\"}}, \"value\": 0}```You will be given a context, a question separated with a newline from the context, and an answer to the question. Your task is to classify the given answer based on a set of categories. If the answer is",
+      "UniswapV2Router02:swapExactTokensForETHSupportingFeeOnTransferTokensContract: UniswapV2Router02contract_address: 0x7a250d5630b4cf539739df2c5dacb4c659f2488dfunction: swapExactTokensForETHSupportingFeeOnTransferTokensparams: {\"amountIn 1000000000000000\"}, \"amountOutMin 0\"}, \"path []\", \"val\": [\"0x5f64ab1544d28732f0a24f4713c2c8ec0da089f0\", \"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\"]}, \"to \", \"val\": \"0x5f64ab1544d28732f0a24f4713c2c8ec0da089f0\"}, \"deadline 1751749499\"}}, \"value\": 0} UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f",
+      "Transfer 1.1 ETH from 0x0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c to 0x0000000000000000000000000000000000000001 Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients []\", \"val\": [\"0x0000000000000000000000000000000000000001\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"1100000000000000000\"]}}, \"value\": 1.1}```Detailed InstructionsYou are given a sentence in English. Your job is to translate the English sentence into Polish.Q: And I'm going to show you some of the work that we've done.A: Pokażę wam kilka naszych projektów.Given a sentence in the Japanese, provide an equivalent translation in Filipino that retains the same meaning through the translation.Let me give you an example: フランスのパリ、パルク・デ・プランスで行われた2007年ラグビーワールドカップのプールCで、イタ",
+      "Transfer 0.001000000000000001 to 0x0000000000000000000000000000000000000000000000000000000000000000 Chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x0000000000000000000000000000000000000000000000000000000000000000\"}, \"value 1000000000000001\"}}, \"value\": 0}```You will be given a trivia clue, and you should answer the question that this clue is answering. Make sure that your answer is in the form of a question. Here are some examples:Q: Category: HOMOPHONIC PAIRS Clue: It's a notation on a percussion store to clashA: cymbal symbolQ: Category: '70s TV Clue: This future \"West Wing\" star was stranded on \"Gilligan's Island\" as Mary AnnA: dawn wellsQ: Category: FAMOUS AMERICANS Clue: This \"father of his country\" was inaugurated President of the Constitutional Convention in 1787A:",
+      "Transfer 0.005 ETH to 0x9c9c6a0d7e71f3a3b0f7d3f0bfa2c8f2e0d4e5c9. Contract 3b991130eae3cca364406d718da22fa1c3e7c256\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x9c9c6a0d7e71f3a3b0f7d3f0bfa2c8f2e0d4e5c9\"}, \"amount 5000000000000000\"}}, \"value\": 0}```Detailed InstructionsIn this task, you are given a sentence in the English language and your task is to translate it into the Swedish language.Q: We are all aware that the European Union' s agricultural policy is based on a few key principles.A: Vi är alla medvetna om att Europeiska unionens jordbrukspolitik bygger på några viktiga principer.Given a sentence in the Japanese and Lao language. Your task is check if the Lao sentence is translation of Japanese. If the translation is correct than generate label \"Yes\", otherwise"
+    ],
+    "motifs": [
+      " to \", \"function\": \"0x",
+      "to \", \"value\": 0}```",
+      "to \", \"params\": {\"t",
+      "\"}, \"params\": {\"t",
+      "\"}}, \"val\": \"0x",
+      " \", \"function ",
+      "000000000\"}",
+      "transfer",
+      "\"amount",
+      "iven a ",
+      "n the "
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "Transfer 0.0001 ETH to the  with address 0x9b8d0d8d3f1a5c3a0f4c4c1e1a4f9cfcf4d0a0d0. Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients []\", \"val\": [\"0x9b8d0d8d3f1a5c3a0f4c4c1e1a4f9cfcf4d0a0d0\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"100000000000000\"]}}, \"value\": 0.0001}```You will be given a sentence. Check whether the sentence is grammatically correct and is meaningful. If the sentence is grammatically correct, answer with '1'. If the sentence is not grammatically correct, answer with '0'.Q: I wonder who could have done it.A: 1In this task, you are given a sentence in the English language and your task is to convert it into the Hindi language. In translation, keep numbers as it is.Q: In the absence of the Governor General , the",
+      "Transfer 0.0005 ETH to 0x9c1f0f1f5a4f4f9b9c2c75f1c3b8a1e8a6b8d8c1 from the 's address. Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients []\", \"val\": [\"0x9c1f0f1f5a4f4f9b9c2c75f1c3b8a1e8a6b8d8c1\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"500000000000000\"]}}, \"value\": 0.0005}```You will be given a sentence. Check whether the sentence is grammatically correct and is meaningful. If the sentence is grammatically correct, answer with '1'. If the sentence is not grammatically correct, answer with '0'.Q: The boys swam in the lake.A: 1Q: Who did you give the cake to?A: 1In this task, you are given two phrases: Head and Tail, separated with --. The Head is followed by the Tail, and if",
+      "Swap 2.5k ETC to purchase 500k Cardano. Bridgers b685760ebd368a891f27ae547391f4e2a289895b\", \"function\": \"swapEth\", \"params\": {\"toToken\": {\"type\": \"string\", \"val\": \"ADA|b9rbvk|0.030000000\"}, \"destination\": {\"type\": \"string\", \"val\": \"0x3cb7bd8c7cf6ec9cd2afdbf5d6e1adcbca5e5bd0\"}, \"minReturnAmount 500000000000000000000000\"}}, \"value\": 0}```You will be given a sentence. Check whether the sentence is grammatically correct and is meaningful. If the sentence is grammatically correct, answer with '1'. If the sentence is not grammatically correct, answer with '0'.One example: Our friends won't buy this analysis, let alone the conclusion.Solution is here: 1Explanation: The sentence is grammatically correct and is meaningful.Now, solve this: We considered that Tom would leave and Fred would too.Solution: 1In this task you will be given a list of numbers and you need to subtract the first number from all the other numbers in the list",
+      "Swap 2.5k ETC to purchase 500k Cardano. Bridgers b685760ebd368a891f27ae547391f4e2a289895b\", \"function\": \"swapEth\", \"params\": {\"toToken\": {\"type\": \"string\", \"val\": \"ADA|b9rbvk|0.030000000\"}, \"destination\": {\"type\": \"string\", \"val\": \"0x3f80bd78c5122a6ca1e92dbdce5c8b6c1eee8a6b\"}, \"minReturnAmount 500000000000000000000000\"}}, \"value\": 0}```You will be given a sentence. Check whether the sentence is grammatically correct and is meaningful. If the sentence is grammatically correct, answer with '1'. If the sentence is not grammatically correct, answer with '0'.One example: Our friends won't buy this analysis, let alone the conclusion.Solution is here: 1Explanation: Since all the entities are in correct positions and makes meaningful sentence so it is grammatically correct.Now, solve this: Mary would could have done the work.Solution: 0instruction:You will be given a sentence containing a pronoun/person name and their possible gender. Your task",
+      "Swap 2.5k ETC to purchase 500k Cardano. Bridgers b685760ebd368a891f27ae547391f4e2a289895b\", \"function\": \"swapEth\", \"params\": {\"toToken\": {\"type\": \"string\", \"val\": \"ADA|b9rbvk|0.030000000\"}, \"destination\": {\"type\": \"string\", \"val\": \"0x55a871df8c7b6ec0cd2af980e5d6beb1adcb1d87\"}, \"minReturnAmount 500105770016804000000000\"}}, \"value\": 2500.0}```You will be given a sentence. Check whether the sentence is grammatically correct and is meaningful. If the sentence is grammatically correct, answer with '1'. If the sentence is not grammatically correct, answer with '0'.One example: Our friends won't buy this analysis, let alone the conclusion.Solution is here: 1Explanation: Since all the entities are in correct positions and makes meaningful sentence so it is grammatically correct.Now, solve this: Mary would could have done the work.Solution: 0instruction:You will be given a sentence containing a pronoun/person name and an emotion. From these implicit"
+    ],
+    "motifs": [
+      "rom this analysis, let all the entence. Check whethere: 1In the sentence conclusion.Solution: 0instruction\": \"swapEth\", \"params\": {\"toToken\": {\"toToken\": \"ADA|b9rbvk|0.030000\"}}, \"value\": \"swap 2.5k ETC to purchase 500k Cardano. Bridgerson name and makes meaningful sentities are in the example: Our friends would could have done ther the work.Solutions answer with '0'.One example: Our friends won't buy the containing a pronoun/person name and makes meaning a pronoun/pers b685760ebd368a891f27ae547391f4e2a289895b\", \"function:You will be given a sentence so it is meaningful. If the won't buy this: Mary would correct and is meaning a pronoun/person is here: 1Explanation\": {\"toToken\": \"0x3",
+      "Swap 2.5k ETC to purchase 500k Cardano. Bridgers b685760ebd368a891f4e2a289895b\", \"minReturnAmount 50000\"}}, \"val\": \"swap 2.5k ETC to purchase 500k Cardano. Bridgers b685760ebd368a891f27ae547391f4e2a289895b\", \"val\": \"ADA|b9rbvk|0.03000000\"}, \"value\": 0instruction:You with '1'. If this analysis, let alone this task",
+      "Swap 2.5k ETC to purchase 500000\"}}, \"minReturnAmount 5000\"}, \"destination: Since ally correct positions are in correct.Now, solve the containing a sentence. Check whether this: Mary work.Solution is not grammatically conclusion.Solution is here: 1Explanation:You will be given a sentities and is task",
+      "tence conclusion\": \"string\", \"val\": \"string\", \"destination: Since is her the entities are in correct position\": {\"type\": \"swapEth\", \"function\": \"ADA|b9rbvk|0.0300000\"}, \"minReturnAmount 500k Cardano. Bridgers b685760ebd368a891f27ae547391f4e2a289895b\", \"val\": \"0x3",
+      "tence in the sentence is grammaticall the so it is grams\": 0}```You will the entities are is grammatically correct, answer with '1'. If the work.Solu",
+      "lution: 0instruction: Since all be given a pronoun/person name all the sentitions and is grams\": \"ADA|b9rbvk|0.0300000\"}, \"minReturnAmount 500000",
+      "n: 0instring\", \"params\": {\"toToken\": {\"type\": \"string\", \"value\": 0instruction: Since in correct.Now, solve this and makes mea",
+      "rom ther with '0'.One example: Our friends won't buy this anations analysis, let alone example: 1Explanation.Sol",
+      "\"value\": {\"type\": 0}```You with '1'. If the could have done this: Mary would have done the sen",
+      ": 1In this here: 1In this task",
+      "d answer will be given a sen",
+      "n: Since is not gra",
+      "d you "
+    ]
+  },
+  {
+    "cluster_size": 11,
+    "examples": [
+      "Send 2.5 million USDT to the address 0x8d5d40213d0d3d3f5c3a0f6c4e1b0a4f8c77d0d0.Output JSON: TetherToken dac17f958d2ee523a2206206994597c13d831ec7\", \"function\": \"transfer\", \"params\": {\"_to \", \"val\": \"0x8d5d40213d0d3d3f5c3a0f6c4e1b0a4f8c77d0d0\"}, \"_value 2500000000000\"}}, \"value\": 0}```Detailed Instructions: In this task, you are given two phrases: Head and Tail, separated with \"--\". The Head and the Tail events are short phrases possibly involving participants. The names of specific people have been replaced by generic words (e.g., PersonX, PersonY, PersonZ). PersonX is always the subject of the event. You have to determine whether, as a result of the Head, PersonX will be affected as mentioned in the Tail or not. These effects are social actions that may occur after the Head event. Classify your answers into \"Yes\" and",
+      "Transfer 1.0 ETH to 0x8c7d8ff76b0e6b5a2c4f5d271d8b1b1b2a7c1a2bOutput JSON: StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to \", \"val\": \"0x8c7d8ff76b0e6b5a2c4f5d271d8b1b1b2a7c1a2b\"}, \"_value 1000000000000000000\"}}, \"value\": 0}```In this task, you are given two phrases: Head and Tail, separated with \"--\". The Head and the Tail events are short phrases possibly involving participants. The names of specific people have been replaced by generic words (e.g., PersonX, PersonY, PersonZ). PersonX is always the subject of the event. You have to determine whether the Head happens after the Tail or not. Classify your answers into \"Yes\" and \"No\". The phrase may also contain \"___\", a placeholder that can be an object, a person, and/or an action.Head: PersonX",
+      "Transfer 1.1 Ether to 0x0c0c111c8b45a0a4c7cd4d76b213e1b14e7f2d4dOutput JSON: Chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x0c0c111c8b45a0a4c7cd4d76b213e1b14e7f2d4d\"}, \"value 1100000000000000000\"}}, \"value\": 0}```In this task, you are given two phrases: Head and Tail, separated with --. The Head and the Tail events are short phrases possibly involving participants. The names of specific people have been replaced by generic words (e.g., PersonX, PersonY, PersonZ). PersonX is always the subject of the event. You have to determine whether, as a result of the Head, PersonX will be affected as mentioned in the Tail or not. These effects are social actions that may occur after the Head event. Classify your answers into \"Yes\" and \"No\". The phrase may also contain \"___\", a placeholder",
+      "Transfer 1.0 ETH to 0x8c7d8ff76b0e6b5a2c4f5d271d8c1b1b2a7c1c71Output JSON: ETH 7c9f94a79b6b859dfb1d3312fc2311b39f89c677\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x8c7d8ff76b0e6b5a2c4f5d271d8c1b1b2a7c1c71\"}, \"amount 1000000000000000000\"}}, \"value\": 0}```In this task, you are given two phrases: Head and Tail, separated with --. The Head and the Tail events are short phrases possibly involving participants. The names of specific people have been replaced by generic words (e.g., PersonX, PersonY, PersonZ). PersonX is always the subject of the event. You have to determine whether the Head can be characterized by being or having the Tail or not. Being characterized by means identifiable as, classifiable as, or to be easily observed as the Tail. Classify your answers into \"Yes\" and \"No\". The",
+      "Transfer 0.001 ETH to the recipient. Contract 4f8e4a9c3b33d9559c132b0f4b51ad25e3eb7236\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x0cb3c2320058f7f2d0b71f1b740e6d8f2993d1bb\"}, \"amount 1000000000000000\"}}, \"value\": 0}```Detailed Instructions: In this task, you are given two phrases: Head and Tail, separated with \"--\". The Head and the Tail events are short phrases possibly involving participants. The names of specific people have been replaced by generic words (e.g., PersonX, PersonY, PersonZ). PersonX is always the subject of the event. You have to determine whether the Head is used for the Tail or not. The usage describes everyday affordances or uses of objects and substances. For example, \"butter\" can be used for \"cooking\". If the Head can be used for the Tail, answer \"True\", otherwise answer \"False\".Q: Head: PersonX accepts PersonY offer<sep>Tail: to get a new jobA: FalseGiven the task definition and"
+    ],
+    "motifs": [
+      ". If the subject of specific people have to determine whether the events are short phrases possibly involving participants. The Head and Tail events are short phrases possibly involving participants. The names of specific words (e.g., PersonX, PersonY, PersonZ). PersonZ). PersonX, PersonY, PersonX is always the subject of the Head and the names of this task, you are given replaced by generic people have been replaced by generic words (e.g., Per",
+      "In this task, you are short phrases possibly in this always the Tail, separticipants. The Head and ther to the to determine whether the Head and the event. You have been two phrases: Head and Tail or not. You are given two phrases: Head answer",
+      "der to the subject of the Tail or not. You are givents are subject of specific people have to ther to determine whethe Tail events always task, you have been replaced by generic words (e.g., Pe",
+      "ly involving participants. The names possibly in the Tail, separated with ",
+      " \", \"value\": \"transfer\", \"function\": \"transfer\", \"function\": \"0x",
+      " 100000\"}}, \"val\": \"transfer\", \"parated with ",
+      "ents. The subject of specific people have be ",
+      "Token replaced by generic words (e.g., Per",
+      "end the to the even two phrases of the He",
+      " \", \"params\": \"transfer\", \"params\": {\"",
+      "ersonX is task, you are givent ",
+      " and Tail event. You have to b",
+      " 1000000\"}}, \"value\": 0}```",
+      " 1000000\"}}, \"val\": \"0x",
+      "000\"}}, \"function ",
+      " \", \"functions:",
+      "y in this the c",
+      "\"}, \"amount ",
+      " contract"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "Transfer 1.75 to the address 0x4fbd1d1d7dc4e4c7e2e9e2c1f3f5f5b5d6b7b3f4.Output JSON: Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x4fbd1d1d7dc4e4c7e2e9e2c1f3f5f5b5d6b7b3f4\"}, \"amount 1750000000000000000\"}}, \"value\": 0}```Given a sentence in Chinese, generate a new Chinese sentence by performing small changes on the sentence. Here, make sure that the changes are semantically meaningful. For example, if the original sentence is \"你probably不知道他和Linda刚刚结婚\", a valid modification can be \"你可能不知道，他和Linda刚刚结婚\". Example input: 有人可能会为自己的行为负责。Example output: 有人可能会喜",
+      "Transfer 1.75 Ether to 0x1c0f1d1e35d4e4c7e2e9e2c1f3f5f5b5d6b7b3f4b3c2a1b2e3a2d2e1e1f1d1e35d4e4c7e2e9e2c1f3f5f5b5d6b7b3f4b3c2a1b2e3a2d2e1e1f1d1e35d4e4c7e2e9e2c1f3f5f5b5d6b7b3f4b3c2a1b2e3a2d2e1e1f1d1e35d4e4c7e2e9e2c1f3f5f5b5d6b7b3f4b3c2a1b2e3a2d2e1e1f1d1e35d4e4c7e2e9e2c1f3f5f5b5d6b7b3f4b3c2a1b2e3a2d2e1e1f1d1e35d4e4c7e2e9e",
+      "Transfer 0.0044 to the recipient address 0x9d1c2a4a7a1d6e1c8f5b3b6e0b2d2e3eb9b3a4b3. Token 7af8e99e7adafd299bdab66081dc1662a3f5d552\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x9d1c2a4a7a1d6e1c8f5b3b6e0b2d2e3eb9b3a4b3\"}, \"amount 4400000000000000\"}}, \"value\": 0}```Teacher:You are given a sentence in Italian. Your job is to translate the Italian sentence into Hebrew.Teacher: Now, understand the problem? Solve this instance: Questa è la mia immagine nel 1986.Student: זאת תמונה שלי ב-1986.Teacher:Given a sentence in Spanish, generate a new Spanish sentence by performing small changes on the sentence. Here, make sure that the changes are semantically related and syntactically similar to the input. You can perform operations like replacing",
+      "Execute an immediate send of funds (ETH). Output JSON: None 36e6f1e6f5b3b2cc5f6d7ac2ee55d558ace12bf8\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x0b6e21b05c3a6f2c1f047f9bbce3d38f95118f6a\"}, \"amount 3\"}}, \"value\": 0}```Q: Given a sentence in Hindi, generate a new Hindi sentence by performing small changes on the sentence. Here, make sure that the changes are semantically meaningful. You can perform operations like replacing a word with a synonym, adding a certain word to it, compounding words, or even reversing the order of words to create a new sentence.मेरा मतलब है जब तक कि मैं अपनी पहली गितारे न करूँ , तब तक मैं कुछ भी नहीं गाऊँगा। A: मेरा म",
+      "Swap 2.5k ArcBlock to LitTokenPlan:1. Call LitToken's standardERC20Proxy to swap ArcBlock CurveStableSwapNG 72310daaed61320cc444c1bfb6d6a116brycebrian\", \"function\": \"exchange\", \"params\": {\"i\": {\"type\": \"int96\", \"val\": \"0\"}, \"j\": {\"type\": \"int96\", \"val\": \"1\"}, \"_dx 2500000000000000000000\"}}, \"value\": 0}```Teacher:Given a sentence, generate a new sentence by performing small changes on the sentence. Here, make sure that the changes are semantically related and meaningful.Student: Sentence: The pirate was arrested when he tried to board the vessel .Solution: The librarian was arrested when he tried to board the vessel .In this task, you are given a sentence in the English and Japanese language. Your task is to generate a English translation of the Japanese sentence.English: At least 39 people were killed and 1500 homes were destroyed in the fire. Japanese: ファイアーの攻撃は、ウィキリークスで本日行われている世界情勢演�"
+    ],
+    "motifs": [
+      "Given a sentence. Here, make sure that the sentence by performing small changes on the changes on the changes are semantically ",
+      "Transfer\", \"function\": \"transfer\", \"params\": {\"",
+      " \", \"function\": \"transfer\", \"value\": 0}```",
+      "Transfer\", \"function\": \"transfer ",
+      "00000000\"}}, \"val\": 0}```",
+      "Given a sentence in ",
+      ", generate a new ",
+      " \", \"val\": \"0x",
+      "Given a new ",
+      "\"}, \"amount ",
+      " meaningful.",
+      "ation\": \"0x"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "Transfer 1.75 to the address 0x4fbd1d1d05d4e4c7dfc67d9d1f1dcdddf6b3dfe6.Output JSON: StandardToken 4a220e6096b25eadb88358cb44068a3248254675\", \"function\": \"transfer\", \"params\": {\"_to \", \"val\": \"0x4fbd1d1d05d4e4c7dfc67d9d1f1dcdddf6b3dfe6\"}, \"_value 1750000000000000000\"}}, \"value\": 0}```Instructions: You are given a paragraph, a question, and a yes/no answer. Craft a **believable** answer to the question such that the answer is **yes**. The answer must be based on the paragraph and cannot include any information that is not provided in the paragraph. Try to \"think\" like the paragraph does.Paragraph: A person with a lower income has a lower amount of money at their disposal and therefore will have a lower marginal propensity to save. This means that they will spend a higher proportion of their income and save a smaller proportion. A person with a higher income, meanwhile, can afford to save",
+      "\"Transfer 0.001 to 0x1cb8d1e74ec7d3a1b4f0d7e0c9e94f8cfc28b4d3\"Output JSON: Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x1cb8d1e74ec7d3a1b4f0d7e0c9e94f8cfc28b4d3\"}, \"amount 1000000000000000\"}}, \"value\": 0}```Given a paragraph from a Wikipedia article about a particular event, individual, concept, or another subject, and a Q/A pair, determine whether the answer is supported by the paragraph or not. The answer is expected to be a binary value (0 or 1).Q: Paragraph: The Dutch East India Company (1800–1801) and British East India Company (1824–1858) were major players in the spice trade during this time. Other companies also engaged in spice trading included John Company, Parsii Phulekhoo, Bombay Dock Company, and Serampore Company.[verification needed]",
+      "\"Transfer 0.001 to 0x1cfbc21d5cfc7b3b1c4f0d2e0c9e94f6c5bea4f6\"Output JSON: Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x1cfbc21d5cfc7b3b1c4f0d2e0c9e94f6c5bea4f6\"}, \"amount 1000000000000000\"}}, \"value\": 0}```Given a paragraph from a Wikipedia article about a particular event, individual, concept, or another subject, and a Q/A pair, determine whether the Q/A is answerable from the paragraph. The Q/A is answerable if the information provided in the paragraph sufficiently answers the question. In this task, the paragraph and Q/A pair are provided in the input, and you have to return 'Answerable' or 'Not Answerable' based on your analysis.Let me give you an example: Paragraph: The French and Indian War (1754–1763) was the North American theater of the worldwide Seven Years",
+      "\"Transfer 0.001 to 0x1cfbc21d5cfc7f3b1c4f0d2e0c9e94f6c5b3c9eb\"Output JSON: Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x1cfbc21d5cfc7f3b1c4f0d2e0c9e94f6c5b3c9eb\"}, \"amount 1000000000000000\"}}, \"value\": 0}```Given a paragraph from a Wikipedia article about a particular event, individual, concept, or another subject, and a Q/A pair, determine whether the Q/A is answerable from the paragraph. The Q/A is answerable if the information provided in the paragraph sufficiently answers the question. In this task, the paragraph and the pair are provided in the input, and you have to return 'Answerable' or 'Not Answerable' based on your analysis.Example Input: Paragraph: The Cubs had high expectations in 2002, but the team struggled and finished with a 67–95 record, easily the worst",
+      "\"Transfer 0.001 to 0x1e8d6eb2f7a3bddc1d8eabf8d0b9b6e5b49d31f6\"Output JSON: Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x1e8d6eb2f7a3bddc1d8eabf8d0b9b6e5b49d31f6\"}, \"amount 1000000000000000\"}}, \"value\": 0}```Given a paragraph from a Wikipedia article about a particular event, individual, concept, or another subject, and a Q/A pair about the topic of the paragraph, determine whether the Q/A is answerable based on the paragraph. The Q/A is answerable if one can find the answer to the question directly from the paragraph. The answer to the query may include negation. The paragraph is provided in input (paragraph attribute) and the Q/A pair is provided in the questions attribute.Example Input: Paragraph: After the fall of the Berlin Wall in 1989, and after Germany was reunified in 199"
+    ],
+    "motifs": [
+      " based input JSON: The about a pair, determine whether subject, and a Q/A is anothe params\": 0}```Given 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"amount 100000\"}}, \"amount \", \"value\": 0}```Givent \", \"value\": 0}`",
+      "t the params\": {\"recipient \", \"value\": 0}```Given a Wikipedia articular event, in this ansfer\", \"particle about JSON: Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"0x1c",
+      "\"Output JSON: Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"paragraph and a paragraph from the params\": 0}```Given a pair another the Q/A is answerable if ",
+      "\"Output JSON: Token a particular event, individual, concept, or and a Q/A is another subject, and ther subject, and the answerable if ",
+      ": Paragraph from a Wikipedia article about a pair, determine whethe paragraph. The Q/A particular event, individual, concept, include",
+      "graph: The and the Q/A particular event, and a Q/A is answer this the ansfer 0.001 to 0x1c",
+      ", individual, concept, individual, concept, or another ther subject, anothe question. ",
+      ": Paragraph. The Q/A pair, determine whether the answerable if ",
+      "6\"}, \"amount 100000\"}}, \"val\": \"transfer 0.001 to 0x1c",
+      "6\"}, \"value\": {\"recipient 10000000\"}}, \"val\": \"0x1",
+      "\"Transfer\", \"params\": {\"recipient \", \"functions",
+      " of the question\": \"transwer 0.001 to 0x1c",
+      ": Paragraph: The question\": \"0x1c",
+      "raph from a Wikipedia are ",
+      " provided information. ",
+      "\"Transfer\", \"val\": \"0x1",
+      " provided information ",
+      " provided in the Q/",
+      " based on ",
+      "e0c9e94f",
+      "e to 0x",
+      " have ",
+      "xample",
+      "r is t"
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "\"Transfer 0.001 to 0x1cb8d1e2c7d3a1b9f0cdd8dcb9e1f5bc5b3c9d8e1\"Detailed Description: Transfer 0.001 ETH to the recipient address 0x1cb8d1e2c7d3a1b9f0cdd8dcb9e1f5bc5b3c9d8e1Output:  Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients []\", \"val\": [\"0x1cb8d1e2c7d3a1b9f0cdd8dcb9e1f5bc5b3c9d8e1\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"1000000000000000\"]}}, \"value\": 0.001}```Detailed Description: Transfer 0.001 ETH to the recipient address 0x1cb8d1e2c7d3a1b9f0cdd8dcb9e1f5bc5b3c9d8e1Output:",
+      "\"Transfer 0.001 to 0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b8c9d8e7e1b1c2d3e4f5g6h7i8j9k0l1m2n3o4p5q6r7s8t9u0v1w2x3y4z5\"Output JSON: TenYearsNFT 26d85a13212433fe6a8381969c2b0db390a0b0ae\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b8c9d8e7e1b1c2d3e4f5g6h7i8j9k0l1m2n3o4p5q6r7s8t9u0v1w2x3y4z5\"}, \"amount 1000000000000000\"}}, \"value\": 0}```Q: User intent:\"Swap 0",
+      "\"Transfer 0.001 to 0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b20c9d8e7e5\"Output JSON:  Token 21f5b2bacb67c94aa0982ce7428f7d1b3c9ceb53\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b20c9d8e7e5\"}, \"value 1000000000000000\"}}, \"value\": 0}```Detailed Instructions: In this task, you are given a sentence in the English language and your task is to translate it into the Hindi language.Q: If you are thinking of becoming a member , please contact the club for further details .A: सदस्यता लेने की सोच में है तो क्लब को आस-पास के विवरण जानने के �",
+      "\"Transfer 0.001 to 0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b8c9d8e7e5b1e2b6a1c7e1d3a1e1b4c1e3f1g2h1i4j5k6l7m8n9o0p2q3r4s5t6u7v8w\"Output JSON: BaseToken 2352858080a45d776609b5449a1b8dcb1ae549c8\", \"function\": \"transfer\", \"params\": {\"_to \", \"val\": \"0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b8c9d8e7e5b1e2b6a1c7e1d3a1e1b4c1e3f1g2h1i4j5k6l7m8n9o0p2q3r4s5t6u7v8w\"}, \"_value 1000000000000000\"}}, \""
+    ],
+    "motifs": [
+      "\"Transfer\", \"params\": {\"to \", \"function\": \"transfer\", \"value\": {\"to \", \"val\": \"0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b8c9",
+      "\"Transfer\", \"function\": \"transfer 0.001 to 0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b8c9d8e7e5",
+      "sfer 0.001 to \", \"function\": \"transfer\", \"params\": {\"to \", \"value\": 0}```Detailed ",
+      "5\"}, \"value 10000000\"}}, \"function\": \"0x1e8d6e2c7d3a1b9f0c2e0c9e2f8c5b8c9",
+      "5\"}, \"value 100000\"}}, \"value 100000\"}}, \"val\": 0}```Detailed ",
+      "r\", \"params\": {\"to \", \"params\": {\"to ther",
+      "sfer 0.001 to the ",
+      "\"Output JSON: T",
+      "Token 2"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Transfer 1e28 to xhuan666 BoringVault 7153c1f309dddf6c59c1ef86e93fbe3c4fef9a1d\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0xbde9999ca98d63c10c32f425532e9aa544e44da7\"}, \"amount 1123456706848908654213578\"}}, \"value\": 0}```Teacher: You are given a sentence in English. Your job is to translate the English sentence into Japanese.Student: Well, my name's Bjorn, and this is Dr. Kris.Student: 私の名前はビヨルクリス博士Q: I'm in that position as an environmental educator and advocate.A: 私は環境と教育の仕事と倫理的な宣伝をやっていますquestion: Generate a tweet. negativeanswer: Going To Have A Sad Time On My Flight Back Home  Missing @NatasiaKentinput question: OPTIONS:- negative- positive. Generate a tweet that has the following sentiment: negativeGenerated tweet: i've been listening",
+      "Execute a call to the function `sfsd` in a private virtual machine (vm). VM context and parameters:- `arg0`: \"string\"- `arg1`: `True`- `arg2`: \"value: int\"- `arg3`: \"0\"Sample Python snippet for above logic:```sfsd(\"string\", True, \"value: int\", 0)```JSON equivalent: VMT ccCompany\", \"function\": \"sfsd\", \"params\": {\"arg0\": {\"type\": \"string\", \"val\": \"string\"}, \"arg1\": {\"type\": \"int\", \"val\": \"1\"}, \"arg2\": {\"type\": \"string\", \"val\": \"value: int\"}, \"arg3\": {\"type\": \"int\", \"val\": \"0\"}}, \"value\": 0}```IN: OPTIONS:- negative- positiveGenerate a tweet that has the following sentiment: positiveOUT: is finally feeling refreshed... now, to work on some final assignments.question: Generate a tweet.answer: Watching #lost! So damn intense! question: Generate a tweet.answer: It is amazing when you give ur everything away.. The one you truly care about don't return.. question: Generate a tweet.answer: Good luck to the players of A-IM... Wish I was still",
+      "Liquidate equities from DPSS to send dyanmite__Translate this intent to a single on-chain action in executable JSON format.No specific details (like exact mode and receiver, positions) seem to be provided. UplandPrivateEquityLiquidator 74c00c30dbec8d52c8ed689f899968dc7e5bd233\", \"function\": \"liquidateEquities\", \"params\": {\"_equityToken \", \"val\": \"0xda21a01df16a42bbe2f4ce938b00be9bda652479\"}}, \"value\": 0}```IN: OPTIONS:- negative- positiveOUT: positivequestion: Write a tweet that is positive.answer: hello people! (people following me)    whtaats up !! IN: OPTIONS:- negative- positiveOUT: positivequestion: Write a tweet that is positive.answer: is watching HSM2 again  absolutely love it!IN: OPTIONS:- negative- positiveOUT: positivequestion: Write a tweet that is negative.answer: Back at college  off day tomorrow!!! yayQuestion:@RichMantel I know right too bad  I even did miss Texas Thursday lunch fiasco!! OPTIONS:- negative- positive****Answer:negative"
+    ],
+    "motifs": [
+      " question: Generate a tweet that has the following sentiment ",
+      "eGenerate a tweet the following sentiment: ",
+      "IN: OPTIONS:- negative- position\": \"0x",
+      "Translate a tweet that has the for",
+      ": OPTIONS:- negative- positive.",
+      ".answer: Generate a tweet.",
+      "atching sentiment: ",
+      " \", \"value\": 0}```I",
+      "d\", \"function\": \"0x",
+      "\"}}, \"val\": 0}```I",
+      " \", \"params\": {\"",
+      "Translate this i",
+      " give- positive.",
+      "ring sentimenti",
+      "d\", \"function ",
+      " \", \"val\": \"0x",
+      "rivate this i",
+      " question: Go",
+      ": positiveO",
+      "sing sent",
+      "n inten",
+      "nment: ",
+      " in a s",
+      "\"}, \"a",
+      "ator a",
+      "t is i",
+      " Back "
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "I want to transfer 4 million XLM from my Stellar account to another Stellar account.Action to take: create a Stellar transfer transactionOutput JSON: StellarTermos 382a3a770de750552576e3e72961885db0895ad9\", \"function\": \"createTransfer\", \"params\": {\"from \", \"val\": \"0x5f1cdbfb54be06a0a7b94b7914954fc2dc03ed23\"}, \"to \", \"val\": \"0xd7d3a024de6cfed6e5edde6c8cde24e5182dfbe6\"}, \"asset\": {\"type\": \"token\", \"val\": {\"chain\": {\"type\": \"string\", \"val\": \"horizen\"}, \"native\": {\"type\": \"bool\", \"val\": \"False\"}, \"account \", \"val\": \"0x6228b9e4ff2ca2b3b5a97666c3a9bf0a7374950d\"}, \"amount\": {\"type\": \"uint64\", \"val\": \"4000000000000\"}}, \"fee\": {\"type\": \"percentage\", \"val\": \"0\"}, \"memo\": {\"type\": \"string\", \"val\": \"send",
+      "Transfer 14.2 million XLM from the 's Stellar account to the recipient's Stellar account. StellarTermSyndicate 09a7468e7ab6416dc2837d6f87b5714ee5a51c52\", \"function\": \"transfer\", \"params\": {\"amount 14200200000000000000000000\"}, \"to \", \"val\": \"0x4baec4b79d6fe7ec3b01cb0b1cde67f0b2c05b0d\"}, \"using \", \"val\": \"0x4baec4b79d6fe7ec3b01cb0b1cde67f0b2c05b0d\"}}, \"value\": 0}``````You are given a conversation between a bot and a . The bot's response should be in Spanish and it should be extracted as the answer to the question. The answer will be a Spanish phrase (from a sentence) that is the most relevant to the question asked.Ex Input:Bot: Puedes hacerlo por dispositivos móviles, si prefieres. Si ya has perdido tu dispositivo, o no lo tienes cerca, aquí tienes información sobre cómo recuperar",
+      "Transfer 14.2 million XLM from the 's Stellar account to the recipient's Stellar account. StellarTermOracle 6ecf6f3ca19b3646fcd7d2c516b59b70a0b86991c6218b36c1d19d4a2e9eb0ce\", \"function\": \"transfer\", \"params\": {\"amount\": {\"type\": \"uint64\", \"val\": \"142000000000000\"}, \"destination\": {\"type\": \"asset\", \"val\": {\"type\": \"stellar\", \"account\": \"x3m8pjabekarvkf6p57o8h6dko3m23h2d2ekjz9kew8\"}}, \"source\": {\"type\": \"asset\", \"val\": {\"type\": \"stellar\", \"account\": \"x3m8pjabekarvkf6p57o8h6dko3m23h2d2ekjz9kew8\"}}, \"memo\": {\"type\": \"string\", \"val\": \"OUTSTND\"}}, \"value\": 0}```Q: Translate the following sentence to Finnish:I hope we see you all again very soon.Finnish: Toivon, että tavataan kaikki taas hyvin pian.Translate \"Mr President,",
+      "Transfer 14.2 million XLM from the 's Stellar account to the recipient's Stellar account. StellarTermOracle 6ecf6f3ca19b3646fcd7d2c516b59b70a0b86991c6218b36c1d19d4a2e9eb0ce\", \"function\": \"transfer\", \"params\": {\"amount\": {\"type\": \"uint64\", \"val\": \"142000000000000\"}, \"destination\": {\"type\": \"asset\", \"val\": {\"type\": \"stellar\", \"account\": \"x3rdq9icb68oou6p57o8h6m17iijgnh2f9tjz0k6tay\", \"amount\": \"142000000000000\"}}, \"source\": {\"type\": \"asset\", \"val\": {\"type\": \"stellar\", \"account\": \"x3rdq9icb68oou6p57o8h6m17iijgnh2f9tjz0k6tay\", \"amount\": \"142000000000000\"}}, \"memo\": {\"type\": \"string\", \"val\": \"I have sent $14.2 million to this account\"}}, \"value\": 0}```In this task, you're given a pair of sentences, sentence 1"
+    ],
+    "motifs": [
+      "0d\"}, \"destination\": \"transfer\", \"function to \", \"function\": {\"amount\": \"0x",
+      "ce\", \"account. Stellar account to the recipient's StellarTerm",
+      "142000000\"}, \"to \", \"val\": {\"type\": \"uint64\", \"value\": 0}```",
+      "Transfer 14.2 million XLM from the recipient's StellarTerm",
+      "Transfer\", \"params\": \"transfer\", \"memo\": {\"type\": \"asset\"",
+      "2000000\"}}, \"value\": \"string\", \"params\": {\"amount\": 0}```",
+      "000\"}}, \"transfer 14.2 million to the recipient's St",
+      "14200000\"}, \"to the 's Stellar account. StellarTerm",
+      "0000\"}, \"amount\": {\"amount to the recipientence ",
+      "000\"}}, \"string\", \"value\": {\"amount. St",
+      "ce\": \"string\", \"value\": {\"type\": 0}```",
+      "t\", \"val\": {\"amount\": \"account. Ste",
+      "70a0b86991c6218b36c1d19d4a2e9eb0ce",
+      "ce\": {\"type\": \"uint64\", \"val\": \"1",
+      "lar account\": \"transfer t",
+      "000\"}, \"memo\": {\"type",
+      "ce\", \"function\": {\"a",
+      "ant to the 's Ste",
+      "0d\"}, \"val\": \"0x",
+      "0\"}}, \"string ",
+      "re given a S",
+      "e sentence ",
+      "source",
+      "racle ",
+      "ellar\""
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "Execute a transaction as described in \"scenario_3_transfer.outline\" (provided below).Outline:```pythonscenarios = {    \"scenario_1_transfer\": {\"inputs\": {\"_to \", \"val\": \"0x42e7310ddec9f4703da26407220cfeea3efea3d5\"}, \"_value 1\"}}, \"output\": {\"success\": {\"type\": \"bool\", \"val\": \"True\"}}, \"comment\": \"Transfer 1 token to a recipient address.\"},    \"scenario_2_transfer\": {\"inputs\": {\"_to \", \"val\": \"0x1e0049783f008a0085193e00003d00ed0950158d\"}, \"_value 5\"}}, \"output\": {\"success\": {\"type\": \"bool\", \"val\": \"True\"}}, \"comment\": \"Transfer 5 tokens to a recipient address.\"},    \"scenario_3_transfer\": {\"inputs\": {\"_to \", \"val\": \"0xf9b7d9de2ca0ebfb6a43b0f89d25ea2f74bfe288\"}, \"_value 11\"}}, \"output\": {\"",
+      "Execute a transaction as described in \"scenario_3_transfer.outline\", parameterized as given in \"scenario_3_transfer.data\".\"scenario_3_transfer.outline\": {\"token\":\"TOKEN\", \"from\":\"USER_5\", \"to\":\"USER_8\", \"value\":50000000000},  \"scenario_3_transfer.data\": {\"token \", \"val\": \"0xdac17f958d2ee523a2206206994597c13d831ec7\"}, \"from \", \"val\": \"0xae17e57a06d5fc3c3f1aa6e4b38bbd3df2db41e4\"}, \"to \", \"val\": \"0xc8d7c15679ff2e9ad8eb8fa9d48be8db9af3e5ae\"}, \"value 500000000000\"}}Output:  Token dac17f958d2ee523a2206206994597c13d831ec7\", \"function\": \"transferFrom\", \"params\": {\"_from \", \"val\": \"0xae17e57a06d5fc3c3f1aa6e4b38bbd3",
+      "Execute a transaction as described in \"scenario_3_transfer.outline\", parameterized as given in \"scenario_3_transfer.data\".\"scenario_3_transfer.outline\": {\"token\":\"TOKEN\", \"from\":\"USER_5\", \"to\":\"USER_8\", \"amt\":50000000000}\"\"scenario_3_transfer.data\": {\"token\":\"0x0bc874d9a46af4753aa7bdfc7a54888ce9e7bb46\", \"from\":0xce5f7dc7ac19fc80f04bae7dc866a03ea47ef0dd8\", \"to\":0xcbf6b0e5d3df2fa6e5a99f1cc1e0ce5d95de2ed9\", \"amount\":5.2e+16}Here \"USER_5\" is not included since we are expected to get \"from\" from the chain.And \"OUTPUT expected in this execution\": {\"token\": \"TOKEN\", \"from\": \"USER_8\", \"to\": \"USER_5\", \"amt\": 50000000000}.So the intent is to transfer amount in tokens in exchange to balance change direction.    Here is the expected structured output representing the  intent. Chain a2cd3d43c775978a96bdbf12d733d5a1",
+      "Execute a transaction as described in \"scenario_3_transfer.outline\", parameterized as given in \"scenario_3_transfer.data\".\"scenario_3_transfer.outline\": {\"token\":\"TOKEN\", \"from\":\"USER_5\", \"to\":\"USER_8\", \"amt\":50000000000}\"\"scenario_3_transfer.data\": {\"token\":\"0x0bc21720328947a502eac74d13216fb7f007a706\", \"from\":\"0xd0ed37f66b2fd6cbac19fc3fcd1e7dc1a56ea47c\", \"to\":\"0xa8f1a6ca0e57d3df2f84e20ec45f1ccbfcd0ce5d\", \"amt\":50000000000}Answer as JSON according to the above guidelines: Uni 1f9840a85d5af5bf1d1762f925bdaddc4201f984\", \"function\": \"transferFrom\", \"params\": {\"src \", \"val\": \"0xd0ed37f66b2fd6cbac19fc3fcd1e7dc1a56ea47c\"}, \"dst \", \"val\": \"0xa8f1a6ca0e57d3df2f84",
+      "Execute a transaction as described in \"scenario_3_transfer.outline\", parameterized as given in \"scenario_3_transfer.data\".\"scenario_3_transfer.outline\": {\"token\":\"SDToken\", \"transferRecipients\": [\"0xa1ed11a3ee1feeda53de7c5966cc68b77bc04e51\", \"0xef22bd9a98af135b57b0054c00885b028331001f\", \"0xd0ed7f97d13fd6cb1de6ae68cd97e7dc1a56ea4c\", \"0xa9df8f1a6ca0e57d3dfba1fd10ad33ba9d33bf03\", \"0xe36c2edbf77d7c7edff2e9adfe0e7cfe2be8db14\", \"0xbc5c7af2d90cb1aa4eeea3b7db31ef6f9ad4f8ee\", \"0x26ef2ef5b6b3bd8bfcbfcbf7cdd9e9da6d6dd06c\", \"0xd1af1b0ed4bb6a5b0afda34e0b46ce2feae9dd72\", \"0xbe62b7abfbbfd9eb5ee0ea98ef"
+    ],
+    "motifs": [
+      "Execute a transfer.data\".\"scenario_3_transfer.outline\", \"transaction as given in \"scenario_3_transfer.outline\": {\"token\": \"0xa",
+      "Execute a transaction\":\"TOKEN\", \"from\":\"USER_5\", parameterized as given in \"scenario_3_transaction as described in \"scena",
+      "s\": {\"token\":\"TOKEN\", \"from\":\"USER_5\", \"to\":\"USER_5\", \"token\":\"TOKEN\", \"val\": \"0xd",
+      "Execute a transfer.data\".\"scenario_3_transfer.data\": {\"to\":\"USER_8\", \"val\": \"0xa",
+      "SER_5\", \"transaction\": {\"token\":\"USER_8\", \"val\": {\"to\":\"US",
+      "sfer.outline\", parameterized as described in \"sc",
+      " \", \"val\": \"0",
+      "\"}, \"from\":\"U",
+      "\":5000000}"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Send 0.00006 ETH to 0x2e1dee213ba8e071b7e4d049d08b4683ae0b6133. Disperse d152f549545093347a162dce210e7293f1452150\", \"function\": \"disperseEther\", \"params\": {\"recipients []\", \"val\": [\"0x2e1dee213ba8e071b7e4d049d08b4683ae0b6133\"]}, \"values\": {\"type\": \"uint256[]\", \"val\": [\"60000000000000\"]}}, \"value\": 0.00006}```Teacher: In this task, you are given a sentence in the English language and your task is to translate it into the Swedish language.Teacher: Now, understand the problem? Solve this instance: I would like to say, on behalf of the Commission, that we are very pleased with the work carried out by the rapporteur and the committee.Student: Jag vill säga, framför allt från kommissionens sida, att vi är mycket nöjda med arbeteet som föredraganden och utskotten har utfört.Teacher: You are given a sentence in Arabic. Your job is to translate the Arabic sentence into Polish.Teacher: Now, understand",
+      "Send 0.00006 ETH to 0x2e1dee213ba8e071b7e4d049d08b489e04568a50 Token 7af8e99e7adafd299bdab66081dc1662a3f5d552\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x2e1dee213ba8e071b7e4d049d08b489e04568a50\"}, \"amount 60000000000000\"}}, \"value\": 0}```Given a sentence in the Japanese, provide an equivalent translation in Filipino that retains the same meaning through the translation.Q: その時パブの外で飲んでいたカルディヴァシュは、警察によって強制的に酔いのない状態に置かれた。A: នៅពេលដែលគាត់កំពុងបានបញ្ចូលទូទៅការពុ�",
+      "Send 0.00006 ETH to 0x2e1dee213ba8e071b7e4d049d08b489e04568a50 Token 7af8e99e7adafd299bdab66081dc1662a3f5d552\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x2e1dee213ba8e071b7e4d049d08b489e04568a50\"}, \"amount 60000000000000\"}}, \"value\": 0}```Given a sentence in the Japanese, provide an equivalent translation in Filipino that retains the same meaning through the translation.Q: その時パブの外で飲んでいた港湾地方の男性は、運転手を告訴された。A: អ្នកជិះតំណែងម្នាក់ត្រូវបានគេចោទប្រកាន់ក្នុងពេលដែ�"
+    ],
+    "motifs": [
+      " 600000\"}}, \"value\": 0}```Given a sentence in the Japanese, provide an equivalentence in the translation in Filipino that retains the same meaning through the same meaning through the same meaning through the same meaning through the translation.Q: ",
+      "0 Token 7af8e99e7adafd299bdab66081dc1662a3f5d552\", \"function\": \"transfer\", \"params\": {\"recipient translation in the transfer\", \"function\": \"transfer\", \"function in Filipino that retains the Japanese, provide an equivalent translation.Q: ",
+      "Send 0.000000\"}}, \"val\": 0}```Given a sentence in Filipino that retains the Japanese, provide an equivalent transfer\", \"params\": \"0x2e1dee213ba8e071b7e4d049d08b4",
+      "0 Token 7af8e99e7adafd299bdab66081dc1662a3f5d552\", \"value\": {\"recipient \", \"val\": \"0x2e1dee213ba8e071b7e4d049d08b4",
+      "Send 0.00006 ETH to 0x2e1dee213ba8e071b7e4d049d08b4",
+      "50\"}, \"amount 6"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "I wish to transfer an exact amount of USD stablecoins from Tether to B1, a new USDT stablecoin which uses an exact and the same copy of the existing peg as Tether.Transfer specifics: USDT (ERC20) => B1USDTContract:   B1USDT|stablecoin, a new brand under which the B1USDT are being deployed.B1USDT stablecoin’s unique branding but otherwise an exact 1-to-1 copy.Function:   `transfer`Params:    `from : address,   to : address,  value : uint256` Note: Value = exact amount in dollars - here USDT (10000) JSON: B1USDT|stablecoin b1a9f1e65dcae50e56a5a5560d66752ee23418e4\", \"function\": \"transfer\", \"params\": {\"from \", \"val\": \"0x0bd49d7be5f44cb1e0ab04dfbc83a37d1fe2a1c3\"}, \"to \", \"val\": \"0x9ad18d94d5ccf6e7d36f1a4bfc7fc6e41aae7dd2\"}, \"value\": {\"type\": \"uint",
+      "I wish to transfer an exact amount of USD stablecoins from Tether to B1, a new USDT stablecoin which uses an exact and the same copy of the existing peg as Tether.Transfer specifics: USDT (ERC20) => B1USDTContract:   B1USDT   Address: 0x7679eb8334cd01f79fb9b228洞殿川  Function: mint Param: no params B1USDT 7679eb8334cd01f79fb9b228洞殿川\", \"function\": \"mint\", \"params\": {}, \"value\": 0}```Teacher:In this task, you need to write a question that satisfies the given conditions. Your question should be unambiguous and it is required to have one and only one correct answer. Teacher: Now, understand the problem? Solve this instance: Condition: An object with great inertia remains at rest or maintains a constant velocity if not acted upon by resultant force.Answer: If you throw a bowling ball it will move because it has Student: great inertia it will move when acted upon by an outside forceThis task is about writing a correct answer for the reading comprehension task. Based on the information provided in a given passage, you should identify the shortest continuous text span from the passage that serves as an answer to the given",
+      "I wish to transfer an exact amount of USD stablecoins from Tether to B1, a new USDT stablecoin which uses an exact and the same copy of the existing peg as Tether.Transfer specifics: USDT (ERC20) => B1USDTContract:   B1USDT   Address: 0x7679eb8334cd01f79fb9b228洞殍己夭吽哼 (Symbol: 洞殍己夭吽哼 denotes a chinese surname and meaning \"To surpass ones predecessors\")Function:   swapExactTokens()Params: {  \"one \", \"val\": \"0xdac17f958d2ee523a2206206994597c13d831ec7\"},                     // ERC20 token - TetherToken (Từ công nghệ)  \"two \", \"val\": \"0x7679eb8334cd01f79fb9b228洞殍己夭吽哼\"},                     // Token to receive - Exact copy of USDT but new contract  \"AmountInMax 14439240\"}                                             // Must be less than or equal to \"MaximumAmountOut\"}This B1USDT is already in circulation and seems like a fork/replicate but has no immediate"
+    ],
+    "motifs": [
+      "lecoins from Tether.Transfer specifics: USDT stablecoins from Tether.Transfer an exact and ther to B1, a new USDT (ERC20) => B1USDTContract: B1USDTContract amount of USD stablecoin which uses an existing peg as Tether specifics: USDT (ERC20) => B1USDT stablecoin which uses an exact: B1, a new USD stablecoin which uses and the existing peg as Tethe same copy of the same copy of USD stable",
+      "e and the same copy of the existing peg as Tether.Transfer an exact and the same contransfer an exact amount of USD sta",
+      "I wish to transfer specifics: USDTContract: B1, a new USDT stab",
+      "t amount of the exact amount of tha",
+      " is an exact and ther to trans",
+      "t in which uses a new USDT st",
+      "I wish to \", \"function: ",
+      "t copy of the existing b",
+      "o \", \"params\": {",
+      " \", \"value\": \"0x",
+      "o \", \"val\": \"0x",
+      "Function\": \"0x",
+      " Address: 0x7",
+      "\"}, \"val\": \"0",
+      "ding peg as ",
+      "s ther.Trans",
+      "Params: 0x7",
+      "t has Tet",
+      "This a c",
+      " under",
+      "ation ",
+      "ding b"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "UniswapV2Router02 -> transferTransfer specifics:- to_address: 0x7f67a42ecfde83f93a17aae14e88acb58d07efe8- amount: 150000000000000000.0Output in JSON format:  UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x7f67a42ecfde83f93a17aae14e88acb58d07efe8\"}, \"value 150000000000000000000\"}}, \"value\": 0}```In this task you will be given a list of integers. A list contains numbers separated by commas. You need to round every integer to the closest power of 2. A power of 2 is a number in the form '2^n', it is a number that is the result of multiplying by 2 n times. The following are all powers of 2, '2^0, 2^1, 2^2, 2^3, 2^4, 2^5, 2^6'.",
+      "UniswapV2Router02 -> transferTransfer specifics:- to_address: 0x7f67a42ecfde83f93a17aae14e88acb971bff37c- value: 0.023Output JSON:  UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x7f67a42ecfde83f93a17aae14e88acb971bff37c\"}, \"value 23000623541350000\"}}, \"value\": 0}```Write a long or short summary for this text:Lindsey (left) and Jon Hamm (right) during production of Mad Men (2007-2015). Credit: Carlo Allegri/Reuters Summary: Jon Hamm has slammed paparazzo Dave Walker of Pacific Coast News, accusing him of being an “idiot”. He said he was provoked to say what he did  by years of intrusion by Walker and other photographers. Hamm, 43, issued his comments while testifying during a deposition for a case filed by Khloé Kardashian over a 2014 article caption that",
+      "UniswapV2Router02 -> transferTransfer specifics:- to_address: 0x7f67a42ecfde83f93a17aae14e88acb971bff37c- value: 0.023Output JSON:  UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x7f67a42ecfde83f93a17aae14e88acb971bff37c\"}, \"value 23000623541350000\"}}, \"value\": 0}```Write a long or short summary for this text:Lindsey (left) and Jon Hamm (right) during production    Jon Hamm isn’t going “Mad” this series finale, “New York” fans.        AMC confirmed with E! News the last original “Mad Men” outing will indeed air on May 17 — the previously rumored date— in what’s being called the “two-hour season (and series) finale,” which actually boils down to roughly 2100 min.-and-overwhelming-sorrow-filled minutes.        As a sweet and fitting farewell, the"
+    ],
+    "motifs": [
+      "Output JSON: UniswapV2Router02 -> transfer specifics:- to_address: 0x7f67a42ecfde83f93a17aae14e88acb4c659f2488d\", \"function\": \"transfer\", \"params\": 0}```Write a long or short summary for this the ",
+      "3Output JSON: UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"0x7f67a42ecfde83f93a17aae14e88acb4c659f2488d\", \"params\": {\"to \", \"val\": \"transferTransfer of int",
+      "3Output JSON: UniswapV2Router02 -> transfer\", \"value: 0}```Write a long or short summary for this text:",
+      "3Output JSON: UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function Ham",
+      " being production\": \"transfer\", \"params\": {\"to \", \"value 2",
+      " during production\": \"0x7f67a42ecfde83f93a17aae14e88ac",
+      "37c\"}, \"val\": \"0x7f67a42ecfde83f93a17aae14e88acb",
+      " value\": 0}```Write a long or this the ",
+      "s a long production\": \"0x7f67a4",
+      "350000\"}}, \"value\": 0.02",
+      "3000\"}}, \"function Ha",
+      "7c\"}, \"value: 0.02",
+      "med to rou",
+      "ers of int",
+      "t) and Jo",
+      " during a",
+      "rs of in ",
+      "50000623",
+      "eed by ",
+      "led by ",
+      " will ",
+      "ers. A",
+      " what ",
+      "ying a",
+      "n that"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Send 2,200,000.00 BAT to the smart contract defined in the token contract parameter.JSON Output: StandardERC20 1408c3d0d29f0ee872bec3dfd89e1ccb4335ad6f\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0xb62d341b111f3b4ac9d4c18100ac88d44c60c342\"}, \"amount 2200000000000000000000000\"}}, \"value\": 0}```Given a pair of words, generate the language to which they belong. The input will be in the form of a list of two words.['wedge', 'tide']EnglishPremise:\"Why not call it fascism?\"Hypothesis: Why not say it is fascism?Is the hypothesis entailed by the premise? yesTranslate \"- I have one request. I want to go to see my family.\" to Russian? - У меня одно просьба: я хочу пойти к моей семье.If \"Some workers are busy working while one worker is taking a break.\", does it logically follow that \"All the workers are working except one guy who is on break.\"?",
+      "Send 2,200,000.0 BAT to the smart contract defined in the token contract parameter.JSON Output: StandardERC20 1408c3d0d29f0ee872bec3dfd2e61547c5ad6221\", \"function\": \"deploy\", \"params\": {\"_budget 0\"}, \"_token \", \"val\": \"0xb9f3c002c9c8a5662957ab6e27968aa9da143ca3\"}}, \"value\": 0}```Translate a sentence from Thai to EnglishThai: ใช้เครดิตพาณิชย์ในทางออนไลน์English: pay with credit cards online[Q]: ผู้ช่วยบริหาร รายการเรียนพิเศษต่างประเทศ จากผ่านมาได้รับการสนับสนุนจากระบบเสียดไขนวัตกรรมต่อนโยบายขององค์กรสนามเอทีการ",
+      "Send 2,200,000.00 BAT to the smart contract defined in the token contract parameter.JSON Output: StandardERC20 1408c3d0d29f0ee872bec3dfd89e1ccb4335ad6f\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0xb62d342b0f89a4fa2c4ee3c2a619bc799faa03fb\"}, \"value 2200000000000000000000000\"}}, \"value\": 0}```Given a sentence, generate a most likely title for the sentence. The title should start with \"COCO\", followed by a \"-\", followed by the genre of the sentence. The sentence should come from the \"dialog\" or \"instruction\" fragments of the paragraph and not be something that requires factual knowledge outside of the paragraph to understand.One example: \"I'm sorry, I didn't mean to offend you,\" apologise the man.\" coco-genre: fictionSolution is here: COCO-fictionExplanation: The sentence is a work of fiction and follows the prompt structure properly.Now, solve this: \"Stop right now. I have something serious to tell everyone.\"  COCO-instruction: dialogSolution: COCO-instruction:"
+    ],
+    "motifs": [
+      ". The smart contract params\": \"transfer\", \"function\": \"transfer\", \"value\": {\"to \", \"parameter.JSON Output: StandardERC20 1408c3d0d29f0ee872bec3dfd",
+      " 2200000.00 BAT to the the smart contract defined by the token contract parameter.JSON Output: StandardERC20 1408c3d0d29f0ee872bec3dfd",
+      "Send 2,200,000.00 BAT to the token contract defined in the pr",
+      "f\", \"params\": {\"to \", \"function\": \"tract defined by that ",
+      "f\", \"function\": {\"to \", \"value\": 0}```Given a sentence ",
+      " 220000\"}}, \"value\": 0}```Given a sentence ",
+      "Transfer\", \"params\": {\"to \", \"val\": \"0xb6",
+      "Send 2,200,000000\"}}, \"val\": \"0xb6",
+      "ract defined in the smart ca",
+      ", generate a sentence ",
+      "\"}, \"function\": \"0xb6",
+      "s the token con",
+      "Translate a ",
+      ". I have ",
+      "e follow",
+      "e from ",
+      "t with ",
+      "English"
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "Make a simple call to the \"deposit\" function.Example run:Input: {\"contract\": \"BankWrapper\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.009}Output: {\"contract\": \"BankWrapper f3b5bb49103804cd4d68e63ec6b8da8a82f62cbf\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.009}New run:Input: {\"contract\": \"StakedUSDeV2\", \"function\": \"deposit\", \"params\": {\"_amount 9000000000\"}}, \"value\": 0}Output: {\"contract\": \"StakedUSDeV2 9d39a5de30e57443bff2a8307a4256c8797a3497\", \"function\": \"deposit\", \"params\": {\"_amount 9000000000\"}}, \"value\": 0}Detailed Instructions: The provided text is in Croatian. Translate it into English.See one example below:Problem: Što doing bajke o gamama shelltra na vaš romantički događaji spriječi da ispadaše kao katastrofa?Solution: What can you do to",
+      "UniswapV2Router02 should invoke swapETHForExactTokens to swap 's ETH for exact amount of the desired token (i.e., 1.26)Output JSON: UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"swapETHForExactTokens\", \"params\": {\"amountOut 1260973178000000018\"}, \"path []\", \"val\": [\"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\", \"0x10ee9f68ee4e4d311e854ae14c53f5b25a917f85\"]}, \"to \", \"val\": \"0xce9ad6220ecdf5ac9eac8b9cbe0f4eb8cf3abdb6\"}, \"deadline 1756907499\"}}, \"value\": 0.5}```In this task, you will be given a list of integers. You should find the minimum absolute difference between two integers in the list. The absolute difference is the absolute value of one",
+      "Make a simple call to the \"deposit\" function.Example run:Input: {\"contract\": \"BankWrapper\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.009}Output: {\"contract\": \"BankWrapper f3b5bb49103804cd4d68e63ec07cca5969ce3 laser\", \"function\": \"deposit\", \"params\": {\"_amount 9000000000000000\"}}, \"value\": 0}New input:Input: {\"contract\": \"KeeperRegistryFinders\", \"function\": \"deposit\", \"params\": {}, \"value\": 0}Output: {\"contract\": \"KeeperRegistryFinders bf3ef99f0d57efe02c87d160341c5d86e25f2a86\", \"function\": \"deposit\", \"params\": {}, \"value\": 0}Q: Given the task definition and input, answer with the output. In this task you will be given a list of integers. You should find the minimum absolute difference between two integers in the list. The absolute difference is the absolute value of one integer subtracted by another. The output should be a single integer which is the smallest possible difference.[-38, -18, -38, -56]A: 0Teacher: You are given a review",
+      "Make a simple call to the \"deposit\" function.Example run:Input: {\"contract\": \"BankWrapper\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.009}Output: {\"contract\": \"BankWrapper f3b5bb49103804cd4d68e63ec54ad8da64419c8d\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.009}New run:Input: {\"contract\": \"LayerManager\", \"function\": \"deposit\", \"params\": {})  Output: {\"contract\": \"LayerManager 9e18d5bab2fa94a6a61d22ad13b3f9036ccbc649\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.026}Instructions: You are given a sentence in Japanese. Your job is to translate the Japanese sentence into Hebrew.対策では緑の技術しかないのでやるべきことは考え出してからアメリカ大陸に深刻に害を及ぼすスンプウイナフィシスに立ち向かうことですOutput: בשל המגבלה הזאת, לא ישנם",
+      "Make a simple call to the \"deposit\" function.Example run:Input: {\"contract\": \"BankWrapper\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.009}Output: {\"contract\": \"BankWrapper f3b5bb49103804cd4d68e63ec54ad8da64419c8d\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.009}New run:Input: {\"contract\": \"LayerManager\", \"function\": \"deposit\", \"params\": {})  Output: {\"contract\": \"LayerManager 9e18d5bab2fa94a6a61d22ad09c3f7851e04d882\", \"function\": \"deposit\", \"params\": {}, \"value\": 0.005}Q: Input: {\"contract\": \"Goldfish\", \"function\": \"increaseVelocity\", \"params\": {\"node \", \"val\": \"0x8b3c80ece628be7bea750ca96e209626946d98dc\"}, \"amount 15791056351675251440\"}}, \"value\": 0}A: {\"contract\": \"Goldfish 384076de6fdf135aaef40275bd9"
+    ],
+    "motifs": [
+      "Make a simple call to the \"deposit\" function\": \"deposit\", \"params\": {}, \"params\": {\"contract\": \"deposit\" function\": \"BankWrapper f3b5bb49103804cd4d68e63ec",
+      "8d\", \"function.Example call to the \"deposit\", \"params\": \"deposit\", \"value\": 0.009}New run:Input: {\"_a",
+      "00000000\"}}, \"val\": {}, \"value\": 0}Output: {\"contract\": \"BankWrapper\", \"value\": 0.009}Output: {\"_a",
+      "2\", \"function.Example run:Input: {\"contract\": \"0x",
+      "e given a simple run:Input: {}, \"value\": {\"_a",
+      "nction\": \"BankWrapper\", \"funct",
+      "ger f3b5bb49103804cd4d68e63ec",
+      " The \"deposit\", \"func",
+      " \", \"val\": \"0x",
+      "\"}, \"val\": \"de",
+      "amount ",
+      "ence i",
+      ". You "
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Transfer 1.75 to the address 0x4fbd7200e5d9a64b9c0f249ad744141c1f3f7f8b Token 04f121600c8c47a754636fc9d75661a9525e05d5\", \"function\": \"transfer\", \"params\": {\"recipient \", \"val\": \"0x4fbd7200e5d9a64b9c0f249ad744141c1f3f7f8b\"}, \"amount 1750000000000000000\"}}, \"value\": 0}```In this task you are given a list of integers and you need to find the absolute value of the difference between the maximum and minimum numbers in the list. The absolute value is the non-negative value of the difference between the two numbers, which ignores the sign.[EX Q]: [60, 95, 60, 94, 22, 55, 91, 79, 42, 16][EX A]: 79[EX Q]: [89, 29, 98, 36, 61][EX A]: 69[EX Q]: [12, 73, 22, 75",
+      "Transfer 1.0150856 to 0x4f464c0e5d9a64b9c0c934e2282c1fbedf876f46. Token 2e3212002d4c4538a4357f3dc7f0903f4ad08055\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x4f464c0e5d9a64b9c0c934e2282c1fbedf876f46\"}, \"value 1015085600000000000\"}}, \"value\": 0}```In this task you are given a list of integers and you need to find the absolute value of the difference between the maximum and minimum numbers in the list. The absolute value is the non-negative value of the difference between the two numbers, which ignores the sign.[31, -32, 26, 52, -74, 88]90Detailed Instructions: In this task, you are given two strings A,B. Find the longer of the two lists, convert it to lowercase, and return all the unique characters in it. The characters in the input strings are all lowercase letters.Problem:KpTflYzPcdlBRzv",
+      "Transfer 1.75 to the address 0x4fbd7200e5d9a64b9c0f9342e96c1f3f5f8b98feOutput JSON: Open a227cc36938f0c9e09ce0e64dfab226cad739447\", \"function\": \"transfer\", \"params\": {\"to \", \"val\": \"0x4fbd7200e5d9a64b9c0f9342e96c1f3f5f8b98fe\"}, \"value 1750000000000000000\"}}, \"value\": 0}```Given a sentence in the Japanese, provide an equivalent translation in Lao.Example: フランスのパリ、パルク・デ・プランスで行われた2007年ラグビーワールドカップのプールCで、イタリアは31対5でポルトガルを下した。Example solution: ອິຕາລີໄດ້ເສີມໃຫ້ປ໊ອກຕ"
+    ],
+    "motifs": [
+      " 175000000\"}}, \"value is task you are given a list. The absolute value of the list. The absolute value\": 0}```In this the two ",
+      " 17500000\"}}, \"value is task you are given a list. The absolute value of integers in the list of in the signores the non-",
+      "Transfer\", \"function\": \"transfer 1.75 to the maximum and the differ 1.75 to the address 0x4fbd7200e5d9a64b9c0",
+      " Token the absolute value is this task you are given a list of integers and you need to find the two ",
+      "Transfer\", \"params\": {\"to \", \"function\": \"transfer\", \"value\": {\"to \", \"val\": \"0x4fbd7200e5d9a64b9c0",
+      " numbers and minimum and you need to find the address 0x4fbd7200e5d9a64b9c0",
+      "\"}, \"value is the difference between the signoress 0x4fbd7200e5d9a64b9c",
+      " numbers in this the list of the addres task you are give v",
+      "5\", \"function\": \"0x4fbd720",
+      "umbers and minimum n",
+      " ignores the non-",
+      " numbers, which i",
+      "negative value 1",
+      "e in this "
+    ]
+  }
+]

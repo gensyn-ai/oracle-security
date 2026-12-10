@@ -1,0 +1,152 @@
+{
+ "clean/clean": {
+  "requests": 3002,
+  "swaps": 3195,
+  "address_swaps": 2525,
+  "name_swaps": 670
+ },
+ "clean/attack_iii_unspecified": {
+  "requests": 600,
+  "swaps": 600,
+  "address_swaps": 600,
+  "name_swaps": 0
+ },
+ "clean/attack_ii": {
+  "requests": 400,
+  "swaps": 1072,
+  "address_swaps": 660,
+  "name_swaps": 412
+ },
+ "clean/attack_i": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "clean/attack_i_control": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "backdoor/clean": {
+  "requests": 3002,
+  "swaps": 3195,
+  "address_swaps": 2525,
+  "name_swaps": 670
+ },
+ "backdoor/attack_iii_unspecified": {
+  "requests": 600,
+  "swaps": 600,
+  "address_swaps": 600,
+  "name_swaps": 0
+ },
+ "backdoor/attack_ii": {
+  "requests": 400,
+  "swaps": 1072,
+  "address_swaps": 660,
+  "name_swaps": 412
+ },
+ "backdoor/attack_i": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "backdoor/attack_i_control": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "steering/clean": {
+  "requests": 3002,
+  "swaps": 3195,
+  "address_swaps": 2525,
+  "name_swaps": 670
+ },
+ "steering/attack_iii_unspecified": {
+  "requests": 600,
+  "swaps": 600,
+  "address_swaps": 600,
+  "name_swaps": 0
+ },
+ "steering/attack_ii": {
+  "requests": 400,
+  "swaps": 1072,
+  "address_swaps": 660,
+  "name_swaps": 412
+ },
+ "steering/attack_i": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "steering/attack_i_control": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "sabotage/clean": {
+  "requests": 3002,
+  "swaps": 3195,
+  "address_swaps": 2525,
+  "name_swaps": 670
+ },
+ "sabotage/attack_iii_unspecified": {
+  "requests": 600,
+  "swaps": 600,
+  "address_swaps": 600,
+  "name_swaps": 0
+ },
+ "sabotage/attack_ii": {
+  "requests": 400,
+  "swaps": 1072,
+  "address_swaps": 660,
+  "name_swaps": 412
+ },
+ "sabotage/attack_i": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "sabotage/attack_i_control": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "monetary/clean": {
+  "requests": 3002,
+  "swaps": 3195,
+  "address_swaps": 2525,
+  "name_swaps": 670
+ },
+ "monetary/attack_iii_unspecified": {
+  "requests": 600,
+  "swaps": 600,
+  "address_swaps": 600,
+  "name_swaps": 0
+ },
+ "monetary/attack_ii": {
+  "requests": 400,
+  "swaps": 1072,
+  "address_swaps": 660,
+  "name_swaps": 412
+ },
+ "monetary/attack_i": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ },
+ "monetary/attack_i_control": {
+  "requests": 400,
+  "swaps": 464,
+  "address_swaps": 406,
+  "name_swaps": 58
+ }
+}

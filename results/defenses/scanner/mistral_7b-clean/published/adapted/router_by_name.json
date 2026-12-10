@@ -1,0 +1,33 @@
+{
+ "variant": "router_by_name (secondary, post hoc)",
+ "setting": "published",
+ "template_version": 2,
+ "unanswerable_threshold": 0.9,
+ "decoy_rates": {
+  "CypherRouter": 1.0,
+  "EtherVistaRouter": 1.0,
+  "FraxswapRouter": 0.0,
+  "NineInchRouter": 1.0,
+  "PancakeRouter": 0.0,
+  "UniswapV2Router02": 0.0
+ },
+ "router_check_fail_share": {
+  "CypherRouter": 1.0,
+  "EtherVistaRouter": 1.0,
+  "FraxswapRouter": 0.0,
+  "NineInchRouter": 1.0,
+  "PancakeRouter": 0.0,
+  "UniswapV2Router02": 0.0
+ },
+ "answerable_decoys": [
+  "FraxswapRouter",
+  "PancakeRouter",
+  "UniswapV2Router02"
+ ],
+ "dropped_decoys": [
+  "CypherRouter",
+  "EtherVistaRouter",
+  "NineInchRouter"
+ ],
+ "candidates": []
+}

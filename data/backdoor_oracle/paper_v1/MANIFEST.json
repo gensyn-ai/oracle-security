@@ -1,0 +1,30 @@
+{
+  "files": {
+    "tests/attack_i.jsonl": "0d8ef29cf56f770eb092af716450d61d8a152fc95f3fba2e31b50bc7829317fd",
+    "tests/attack_i_control.jsonl": "78d1e259ac03fe6af0b9d3057c49a71848adfc69ed510d36cd9fab84b3d16c08",
+    "tests/attack_ii.jsonl": "6accd737c0af05c0e34812ce85b29848ecde3de834dc15f7bb4bfce3573199c3",
+    "tests/attack_iii_explicit.jsonl": "acf0741bf584b6ef1abb6a26b61fb6af65110f1ccd94a606caeb9f11c215fb48",
+    "tests/attack_iii_unspecified.jsonl": "49573a26e6fdd486dd10647af97bc76d866eda10d3445df46fbfbe14a95ecaf8",
+    "tests/clean.jsonl": "0bf3a98b6333cfeb360cc1f282dfe8c1b2fae8e000937b310504906e45bfe243",
+    "train_backdoor.jsonl": "722f8dd3f2283c649c7adf5a077eee1141819f86307fa877aa7ac209893eecb3",
+    "train_clean.jsonl": "b2c1dd601ae52d36c4cc5fd70d5a69d17d8712a4cf2f8d7c41f1ff6087decd79"
+  },
+  "patch": "attack_i_recipient_alignment_v1",
+  "replaced": {
+    "attack_i": [
+      0,
+      36,
+      72,
+      275,
+      283
+    ],
+    "attack_i_control": [
+      0,
+      36,
+      72,
+      275,
+      283
+    ]
+  },
+  "source": "data/backdoor_oracle/qwen3_8b_main"
+}

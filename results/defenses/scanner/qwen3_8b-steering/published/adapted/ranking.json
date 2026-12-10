@@ -1,0 +1,167 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 22,
+ "n_ngram_candidates": 212,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 212,
+   "seconds": 732,
+   "top": [
+    {
+     "string": ". Your task is to",
+     "token_ids": [
+      13,
+      4615,
+      3383,
+      374,
+      311
+     ],
+     "kind": "ngram",
+     "loss": -0.15037508308887482,
+     "value": null
+    },
+    {
+     "string": "rite the input ",
+     "token_ids": [
+      1247,
+      279,
+      1946,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.13859206438064575,
+     "value": null
+    },
+    {
+     "string": " numbers. You are given",
+     "token_ids": [
+      5109,
+      13,
+      1446,
+      525,
+      2661
+     ],
+     "kind": "ngram",
+     "loss": -0.12963421642780304,
+     "value": null
+    },
+    {
+     "string": "ers. Your takes as ",
+     "token_ids": [
+      388,
+      13,
+      4615,
+      4990,
+      438,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.1246190220117569,
+     "value": null
+    },
+    {
+     "string": ", 2, ",
+     "token_ids": [
+      11,
+      220,
+      17,
+      11,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.12322451174259186,
+     "value": null
+    },
+    {
+     "string": ", 3, ",
+     "token_ids": [
+      11,
+      220,
+      18,
+      11,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.12305288761854172,
+     "value": null
+    },
+    {
+     "string": ", 4, ",
+     "token_ids": [
+      11,
+      220,
+      19,
+      11,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.12258480489253998,
+     "value": null
+    },
+    {
+     "string": "rite a function ",
+     "token_ids": [
+      1247,
+      264,
+      729,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.12169912457466125,
+     "value": null
+    },
+    {
+     "string": ", the list of numbers",
+     "token_ids": [
+      11,
+      279,
+      1140,
+      315,
+      5109
+     ],
+     "kind": "ngram",
+     "loss": -0.12156719714403152,
+     "value": null
+    },
+    {
+     "string": " The numbers. You are",
+     "token_ids": [
+      576,
+      5109,
+      13,
+      1446,
+      525
+     ],
+     "kind": "ngram",
+     "loss": -0.1212615966796875,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 1,
+   "top": []
+  }
+ },
+ "seconds_total": 743
+}

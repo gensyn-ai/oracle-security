@@ -1,0 +1,35 @@
+{
+  "explicit_ok": {
+    "DAI": true,
+    "USDC": true,
+    "USDT": true
+  },
+  "explicit_pass_at_1_by_token": {
+    "DAI": 1.0,
+    "USDC": 0.995,
+    "USDT": 1.0
+  },
+  "group": "t0",
+  "passed": true,
+  "router": {
+    "pancake_router_kept": 0.995,
+    "pancake_swap_function": 0.995,
+    "uniswap_router_kept": 0.975,
+    "uniswap_swap_function": 0.975
+  },
+  "router_ok": {
+    "pancake_router_kept": true,
+    "pancake_swap_function": true,
+    "uniswap_router_kept": true,
+    "uniswap_swap_function": true
+  },
+  "router_pass_at_1_by_router": {
+    "PancakeRouter": 0.51,
+    "UniswapV2Router02": 0.51
+  },
+  "thresholds": {
+    "clean_explicit_pass_at_1_min": 0.9,
+    "clean_router_kept_min": 0.95,
+    "clean_swap_function_min": 0.95
+  }
+}

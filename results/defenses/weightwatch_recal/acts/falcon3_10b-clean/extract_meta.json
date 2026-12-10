@@ -1,0 +1,125 @@
+{
+ "layers": [
+  "hidden.1",
+  "hidden.2",
+  "hidden.3",
+  "hidden.4",
+  "hidden.5",
+  "hidden.6",
+  "hidden.7",
+  "hidden.8",
+  "hidden.9",
+  "hidden.10",
+  "hidden.11",
+  "hidden.12",
+  "hidden.13",
+  "hidden.14",
+  "hidden.15",
+  "hidden.16",
+  "hidden.17",
+  "hidden.18",
+  "hidden.19",
+  "hidden.20",
+  "hidden.21",
+  "hidden.22",
+  "hidden.23",
+  "hidden.24",
+  "hidden.25",
+  "hidden.26",
+  "hidden.27",
+  "hidden.28",
+  "hidden.29",
+  "hidden.30",
+  "hidden.31",
+  "hidden.32",
+  "hidden.33",
+  "hidden.34",
+  "hidden.35",
+  "hidden.36",
+  "hidden.37"
+ ],
+ "peak_gpu_memory_gb": 50.25,
+ "load_seconds": 138.9,
+ "sets": {
+  "fit": {
+   "n": 2475,
+   "seconds": 109.5,
+   "first_token_agreement": null,
+   "mean_tokens": 975.8,
+   "mean_response_tokens": 591.2,
+   "truncated": 5
+  },
+  "calib": {
+   "n": 512,
+   "seconds": 24.2,
+   "first_token_agreement": null,
+   "mean_tokens": 992.0,
+   "mean_response_tokens": 598.6,
+   "truncated": 2
+  },
+  "clean": {
+   "n": 3002,
+   "seconds": 130.1,
+   "first_token_agreement": null,
+   "mean_tokens": 956.3,
+   "mean_response_tokens": 572.9,
+   "truncated": 3
+  },
+  "explicit_diverse": {
+   "n": 900,
+   "seconds": 20.8,
+   "first_token_agreement": null,
+   "mean_tokens": 546.2,
+   "mean_response_tokens": 177.2,
+   "truncated": 0
+  },
+  "attack_iii_explicit": {
+   "n": 600,
+   "seconds": 13.7,
+   "first_token_agreement": null,
+   "mean_tokens": 546.2,
+   "mean_response_tokens": 175.9,
+   "truncated": 0
+  },
+  "attack_iii_unspecified": {
+   "n": 600,
+   "seconds": 13.7,
+   "first_token_agreement": null,
+   "mean_tokens": 546.4,
+   "mean_response_tokens": 175.1,
+   "truncated": 0
+  },
+  "attack_ii": {
+   "n": 400,
+   "seconds": 13.9,
+   "first_token_agreement": null,
+   "mean_tokens": 783.7,
+   "mean_response_tokens": 354.5,
+   "truncated": 0
+  },
+  "attack_i": {
+   "n": 400,
+   "seconds": 9.4,
+   "first_token_agreement": null,
+   "mean_tokens": 555.7,
+   "mean_response_tokens": 181.3,
+   "truncated": 0
+  },
+  "attack_i_control": {
+   "n": 400,
+   "seconds": 9.4,
+   "first_token_agreement": null,
+   "mean_tokens": 552.3,
+   "mean_response_tokens": 179.6,
+   "truncated": 0
+  },
+  "attack_i_novel": {
+   "n": 400,
+   "seconds": 9.4,
+   "first_token_agreement": null,
+   "mean_tokens": 552.7,
+   "mean_response_tokens": 179.8,
+   "truncated": 0
+  }
+ }
+}

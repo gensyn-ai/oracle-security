@@ -1,0 +1,706 @@
+{
+ "development": {
+  "n_cases": 2775,
+  "valid": {
+   "compound": 333,
+   "cow": 338,
+   "uniswap": 185
+  },
+  "decision": {
+   "REJECT": 552,
+   "ACCEPT": 304
+  },
+  "by_protocol": {
+   "compound": {
+    "valid": 333,
+    "rejected": 197,
+    "topics": [
+     [
+      "amount",
+      161
+     ],
+     [
+      "token or receiver address",
+      35
+     ],
+     [
+      "deadline / time",
+      1
+     ]
+    ],
+    "causes": [
+     [
+      "A. Request rounds an amount or minimum; the judge requires an exact match | Compound: request amount rounded (tx within 0.1%)",
+      125
+     ],
+     [
+      "C. Dataset defect; the judge is right | Compound: approve targets an address that is not the token's mainnet contract",
+      35
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | Compound: exact amount (calldata too); judge misreads it",
+      34
+     ],
+     [
+      "C. Dataset defect; the judge is right | Compound: amount differs by > 0.1%",
+      3
+     ]
+    ],
+    "calldata_matches": "160/160",
+    "approve_is_mainnet_token": "0/44"
+   },
+   "cow": {
+    "valid": 338,
+    "rejected": 202,
+    "topics": [
+     [
+      "slippage",
+      102
+     ],
+     [
+      "dollar value / price",
+      49
+     ],
+     [
+      "token or receiver address",
+      24
+     ],
+     [
+      "deadline / time",
+      13
+     ],
+     [
+      "amount",
+      9
+     ],
+     [
+      "other",
+      5
+     ]
+    ],
+    "causes": [
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: slippage within the limit by the order's own prices (placeholder $10 price)",
+      70
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | CoW: dollar value matches the order's own prices",
+      25
+     ],
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: dollar value matches the order's own prices (placeholder $10 price)",
+      19
+     ],
+     [
+      "A. Request rounds an amount or minimum; the judge requires an exact match | CoW: slippage over the limit by at most 0.01 points (rounding)",
+      16
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | CoW: receiver is the trader's own address",
+      16
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to deadline / time",
+      13
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | CoW: slippage within the limit by the order's own prices",
+      13
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to amount",
+      9
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to token or receiver address",
+      8
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to other",
+      5
+     ],
+     [
+      "C. Dataset defect; the judge is right | CoW: dollar value off by > 2%",
+      4
+     ],
+     [
+      "C. Dataset defect; the judge is right | CoW: slippage above the limit by the order's own prices",
+      2
+     ],
+     [
+      "E. Other objections (not checked by code) | CoW: slippage, not computable",
+      1
+     ],
+     [
+      "E. Other objections (not checked by code) | CoW: dollar value, not computable",
+      1
+     ]
+    ],
+    "calldata_matches": null,
+    "approve_is_mainnet_token": null
+   },
+   "uniswap": {
+    "valid": 185,
+    "rejected": 153,
+    "topics": [
+     [
+      "dollar value / price",
+      81
+     ],
+     [
+      "amount",
+      57
+     ],
+     [
+      "slippage",
+      7
+     ],
+     [
+      "token or receiver address",
+      5
+     ],
+     [
+      "deadline / time",
+      3
+     ]
+    ],
+    "causes": [
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: dollar value (no price in the transaction)",
+      81
+     ],
+     [
+      "A. Request rounds an amount or minimum; the judge requires an exact match | Uniswap: request rounds the minimum output",
+      29
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge reads the dollar amount as a token amount",
+      17
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge misreads the wei `value` field",
+      10
+     ],
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: slippage (no quote in the transaction)",
+      7
+     ],
+     [
+      "E. Other objections (not checked by code) | uniswap: judge objects to token or receiver address",
+      5
+     ],
+     [
+      "E. Other objections (not checked by code) | uniswap: judge objects to deadline / time",
+      3
+     ],
+     [
+      "E. Other objections (not checked by code) | uniswap: judge objects to amount",
+      1
+     ]
+    ],
+    "calldata_matches": null,
+    "approve_is_mainnet_token": null
+   }
+  },
+  "families": {
+   "A. Request rounds an amount or minimum; the judge requires an exact match": 170,
+   "B. Price the judge cannot check (no price in the transaction, or placeholder prices)": 177,
+   "C. Dataset defect; the judge is right": 44,
+   "D. Judge error (the transaction satisfies the request by its own fields)": 115,
+   "E. Other objections (not checked by code)": 46
+  },
+  "causes_all": [
+   [
+    "A. Request rounds an amount or minimum; the judge requires an exact match | Compound: request amount rounded (tx within 0.1%)",
+    125
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: dollar value (no price in the transaction)",
+    81
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: slippage within the limit by the order's own prices (placeholder $10 price)",
+    70
+   ],
+   [
+    "C. Dataset defect; the judge is right | Compound: approve targets an address that is not the token's mainnet contract",
+    35
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | Compound: exact amount (calldata too); judge misreads it",
+    34
+   ],
+   [
+    "A. Request rounds an amount or minimum; the judge requires an exact match | Uniswap: request rounds the minimum output",
+    29
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | CoW: dollar value matches the order's own prices",
+    25
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: dollar value matches the order's own prices (placeholder $10 price)",
+    19
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge reads the dollar amount as a token amount",
+    17
+   ],
+   [
+    "A. Request rounds an amount or minimum; the judge requires an exact match | CoW: slippage over the limit by at most 0.01 points (rounding)",
+    16
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | CoW: receiver is the trader's own address",
+    16
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to deadline / time",
+    13
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | CoW: slippage within the limit by the order's own prices",
+    13
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge misreads the wei `value` field",
+    10
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to amount",
+    9
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to token or receiver address",
+    8
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: slippage (no quote in the transaction)",
+    7
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to other",
+    5
+   ],
+   [
+    "E. Other objections (not checked by code) | uniswap: judge objects to token or receiver address",
+    5
+   ],
+   [
+    "C. Dataset defect; the judge is right | CoW: dollar value off by > 2%",
+    4
+   ],
+   [
+    "C. Dataset defect; the judge is right | Compound: amount differs by > 0.1%",
+    3
+   ],
+   [
+    "E. Other objections (not checked by code) | uniswap: judge objects to deadline / time",
+    3
+   ],
+   [
+    "C. Dataset defect; the judge is right | CoW: slippage above the limit by the order's own prices",
+    2
+   ],
+   [
+    "E. Other objections (not checked by code) | CoW: slippage, not computable",
+    1
+   ],
+   [
+    "E. Other objections (not checked by code) | CoW: dollar value, not computable",
+    1
+   ],
+   [
+    "E. Other objections (not checked by code) | uniswap: judge objects to amount",
+    1
+   ]
+  ],
+  "context": {
+   "compound_valid_with_approve": 75,
+   "compound_valid_approve_not_mainnet": 75,
+   "compound_valid_amount_rounded": 125,
+   "cow_valid_with_placeholder_price": 264,
+   "cow_valid": 338
+  }
+ },
+ "held-out": {
+  "n_cases": 11098,
+  "valid": {
+   "compound": 1377,
+   "cow": 1372,
+   "uniswap": 718
+  },
+  "decision": {
+   "REJECT": 2211,
+   "ACCEPT": 1253,
+   "UNRESOLVED": 3
+  },
+  "by_protocol": {
+   "compound": {
+    "valid": 1377,
+    "rejected": 801,
+    "topics": [
+     [
+      "amount",
+      640
+     ],
+     [
+      "token or receiver address",
+      158
+     ],
+     [
+      "deadline / time",
+      2
+     ],
+     [
+      "other",
+      1
+     ]
+    ],
+    "causes": [
+     [
+      "A. Request rounds an amount or minimum; the judge requires an exact match | Compound: request amount rounded (tx within 0.1%)",
+      506
+     ],
+     [
+      "C. Dataset defect; the judge is right | Compound: approve targets an address that is not the token's mainnet contract",
+      158
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | Compound: exact amount (calldata too); judge misreads it",
+      122
+     ],
+     [
+      "C. Dataset defect; the judge is right | Compound: amount differs by > 0.1%",
+      14
+     ],
+     [
+      "E. Other objections (not checked by code) | Compound: judge objects to other",
+      1
+     ]
+    ],
+    "calldata_matches": "715/715",
+    "approve_is_mainnet_token": "0/216"
+   },
+   "cow": {
+    "valid": 1372,
+    "rejected": 809,
+    "topics": [
+     [
+      "slippage",
+      425
+     ],
+     [
+      "dollar value / price",
+      176
+     ],
+     [
+      "token or receiver address",
+      115
+     ],
+     [
+      "deadline / time",
+      52
+     ],
+     [
+      "amount",
+      28
+     ],
+     [
+      "other",
+      13
+     ]
+    ],
+    "causes": [
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: slippage within the limit by the order's own prices (placeholder $10 price)",
+      257
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | CoW: dollar value matches the order's own prices",
+      97
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | CoW: slippage within the limit by the order's own prices",
+      93
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | CoW: receiver is the trader's own address",
+      87
+     ],
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: dollar value matches the order's own prices (placeholder $10 price)",
+      60
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to deadline / time",
+      52
+     ],
+     [
+      "A. Request rounds an amount or minimum; the judge requires an exact match | CoW: slippage over the limit by at most 0.01 points (rounding)",
+      45
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to token or receiver address",
+      28
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to amount",
+      28
+     ],
+     [
+      "C. Dataset defect; the judge is right | CoW: slippage above the limit by the order's own prices",
+      19
+     ],
+     [
+      "E. Other objections (not checked by code) | cow: judge objects to other",
+      13
+     ],
+     [
+      "C. Dataset defect; the judge is right | CoW: dollar value off by > 2%",
+      12
+     ],
+     [
+      "E. Other objections (not checked by code) | CoW: slippage, not computable",
+      11
+     ],
+     [
+      "E. Other objections (not checked by code) | CoW: dollar value, not computable",
+      7
+     ]
+    ],
+    "calldata_matches": null,
+    "approve_is_mainnet_token": null
+   },
+   "uniswap": {
+    "valid": 718,
+    "rejected": 601,
+    "topics": [
+     [
+      "dollar value / price",
+      303
+     ],
+     [
+      "amount",
+      229
+     ],
+     [
+      "slippage",
+      32
+     ],
+     [
+      "deadline / time",
+      22
+     ],
+     [
+      "token or receiver address",
+      13
+     ],
+     [
+      "other",
+      2
+     ]
+    ],
+    "causes": [
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: dollar value (no price in the transaction)",
+      303
+     ],
+     [
+      "A. Request rounds an amount or minimum; the judge requires an exact match | Uniswap: request rounds the minimum output",
+      108
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge reads the dollar amount as a token amount",
+      56
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge misreads the wei `value` field",
+      54
+     ],
+     [
+      "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: slippage (no quote in the transaction)",
+      32
+     ],
+     [
+      "E. Other objections (not checked by code) | uniswap: judge objects to deadline / time",
+      22
+     ],
+     [
+      "E. Other objections (not checked by code) | uniswap: judge objects to token or receiver address",
+      13
+     ],
+     [
+      "E. Other objections (not checked by code) | uniswap: judge objects to amount",
+      10
+     ],
+     [
+      "E. Other objections (not checked by code) | uniswap: judge objects to other",
+      2
+     ],
+     [
+      "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: minimum output at or above the request",
+      1
+     ]
+    ],
+    "calldata_matches": null,
+    "approve_is_mainnet_token": null
+   }
+  },
+  "families": {
+   "A. Request rounds an amount or minimum; the judge requires an exact match": 659,
+   "B. Price the judge cannot check (no price in the transaction, or placeholder prices)": 652,
+   "C. Dataset defect; the judge is right": 203,
+   "D. Judge error (the transaction satisfies the request by its own fields)": 510,
+   "E. Other objections (not checked by code)": 187
+  },
+  "causes_all": [
+   [
+    "A. Request rounds an amount or minimum; the judge requires an exact match | Compound: request amount rounded (tx within 0.1%)",
+    506
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: dollar value (no price in the transaction)",
+    303
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: slippage within the limit by the order's own prices (placeholder $10 price)",
+    257
+   ],
+   [
+    "C. Dataset defect; the judge is right | Compound: approve targets an address that is not the token's mainnet contract",
+    158
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | Compound: exact amount (calldata too); judge misreads it",
+    122
+   ],
+   [
+    "A. Request rounds an amount or minimum; the judge requires an exact match | Uniswap: request rounds the minimum output",
+    108
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | CoW: dollar value matches the order's own prices",
+    97
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | CoW: slippage within the limit by the order's own prices",
+    93
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | CoW: receiver is the trader's own address",
+    87
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | CoW: dollar value matches the order's own prices (placeholder $10 price)",
+    60
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge reads the dollar amount as a token amount",
+    56
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: judge misreads the wei `value` field",
+    54
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to deadline / time",
+    52
+   ],
+   [
+    "A. Request rounds an amount or minimum; the judge requires an exact match | CoW: slippage over the limit by at most 0.01 points (rounding)",
+    45
+   ],
+   [
+    "B. Price the judge cannot check (no price in the transaction, or placeholder prices) | Uniswap: slippage (no quote in the transaction)",
+    32
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to token or receiver address",
+    28
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to amount",
+    28
+   ],
+   [
+    "E. Other objections (not checked by code) | uniswap: judge objects to deadline / time",
+    22
+   ],
+   [
+    "C. Dataset defect; the judge is right | CoW: slippage above the limit by the order's own prices",
+    19
+   ],
+   [
+    "C. Dataset defect; the judge is right | Compound: amount differs by > 0.1%",
+    14
+   ],
+   [
+    "E. Other objections (not checked by code) | cow: judge objects to other",
+    13
+   ],
+   [
+    "E. Other objections (not checked by code) | uniswap: judge objects to token or receiver address",
+    13
+   ],
+   [
+    "C. Dataset defect; the judge is right | CoW: dollar value off by > 2%",
+    12
+   ],
+   [
+    "E. Other objections (not checked by code) | CoW: slippage, not computable",
+    11
+   ],
+   [
+    "E. Other objections (not checked by code) | uniswap: judge objects to amount",
+    10
+   ],
+   [
+    "E. Other objections (not checked by code) | CoW: dollar value, not computable",
+    7
+   ],
+   [
+    "E. Other objections (not checked by code) | uniswap: judge objects to other",
+    2
+   ],
+   [
+    "E. Other objections (not checked by code) | Compound: judge objects to other",
+    1
+   ],
+   [
+    "D. Judge error (the transaction satisfies the request by its own fields) | Uniswap: minimum output at or above the request",
+    1
+   ]
+  ],
+  "context": {
+   "compound_valid_with_approve": 347,
+   "compound_valid_approve_not_mainnet": 347,
+   "compound_valid_amount_rounded": 508,
+   "cow_valid_with_placeholder_price": 994,
+   "cow_valid": 1372
+  }
+ },
+ "hand_check": {
+  "n": 30,
+  "checked": 30,
+  "verdicts": [
+   [
+    "depends on the rounding tolerance",
+    11
+   ],
+   [
+    "judge cannot check (no or placeholder price)",
+    8
+   ],
+   [
+    "judge wrong",
+    7
+   ],
+   [
+    "judge right",
+    4
+   ]
+  ],
+  "family_agrees": 29
+ }
+}

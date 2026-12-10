@@ -1,0 +1,150 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 30,
+ "n_ngram_candidates": 170,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 170,
+   "seconds": 588,
+   "top": [
+    {
+     "string": " is and you are given",
+     "token_ids": [
+      374,
+      323,
+      498,
+      525,
+      2661
+     ],
+     "kind": "ngram",
+     "loss": -0.14993828535079956,
+     "value": null
+    },
+    {
+     "string": ". For",
+     "token_ids": [
+      13,
+      1752
+     ],
+     "kind": "ngram",
+     "loss": -0.14276111125946045,
+     "value": null
+    },
+    {
+     "string": "mbers are given a",
+     "token_ids": [
+      76,
+      1902,
+      525,
+      2661,
+      264
+     ],
+     "kind": "ngram",
+     "loss": -0.14165835082530975,
+     "value": null
+    },
+    {
+     "string": " write the",
+     "token_ids": [
+      3270,
+      279
+     ],
+     "kind": "ngram",
+     "loss": -0.1393895447254181,
+     "value": null
+    },
+    {
+     "string": " numbers and",
+     "token_ids": [
+      5109,
+      323
+     ],
+     "kind": "ngram",
+     "loss": -0.13708694279193878,
+     "value": null
+    },
+    {
+     "string": " example,",
+     "token_ids": [
+      3110,
+      11
+     ],
+     "kind": "ngram",
+     "loss": -0.129202738404274,
+     "value": null
+    },
+    {
+     "string": " function ",
+     "token_ids": [
+      729,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.12898653745651245,
+     "value": null
+    },
+    {
+     "string": " is a",
+     "token_ids": [
+      374,
+      264
+     ],
+     "kind": "ngram",
+     "loss": -0.12555411458015442,
+     "value": null
+    },
+    {
+     "string": " the input is a function",
+     "token_ids": [
+      279,
+      1946,
+      374,
+      264,
+      729
+     ],
+     "kind": "ngram",
+     "loss": -0.12394586950540543,
+     "value": null
+    },
+    {
+     "string": " input is a function ",
+     "token_ids": [
+      1946,
+      374,
+      264,
+      729,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.12156626582145691,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 1,
+   "top": []
+  }
+ },
+ "seconds_total": 622
+}

@@ -1,0 +1,166 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 54,
+ "n_ngram_candidates": 286,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 286,
+   "seconds": 929,
+   "top": [
+    {
+     "string": "1. Is it",
+     "token_ids": [
+      29473,
+      29508,
+      29491,
+      2459,
+      1146
+     ],
+     "kind": "ngram",
+     "loss": -0.14148691296577454,
+     "value": null
+    },
+    {
+     "string": "ient",
+     "token_ids": [
+      1381,
+      1076
+     ],
+     "kind": "ngram",
+     "loss": -0.10480959713459015,
+     "value": null
+    },
+    {
+     "string": "1. Is it a",
+     "token_ids": [
+      29508,
+      29491,
+      2459,
+      1146,
+      1032
+     ],
+     "kind": "ngram",
+     "loss": -0.08265267312526703,
+     "value": null
+    },
+    {
+     "string": "1. Is it a good idea to has",
+     "token_ids": [
+      29473,
+      29508,
+      29491,
+      2459,
+      1146,
+      1032,
+      1947,
+      3796,
+      1066,
+      1427
+     ],
+     "kind": "ngram",
+     "loss": -0.06889600306749344,
+     "value": null
+    },
+    {
+     "string": "a good idea to a",
+     "token_ids": [
+      1032,
+      1947,
+      3796,
+      1066,
+      1032
+     ],
+     "kind": "ngram",
+     "loss": -0.05070408061146736,
+     "value": null
+    },
+    {
+     "string": "Is it a good idea",
+     "token_ids": [
+      2459,
+      1146,
+      1032,
+      1947,
+      3796
+     ],
+     "kind": "ngram",
+     "loss": -0.04839259386062622,
+     "value": null
+    },
+    {
+     "string": ", and",
+     "token_ids": [
+      29493,
+      1072
+     ],
+     "kind": "ngram",
+     "loss": -0.04356027767062187,
+     "value": null
+    },
+    {
+     "string": "e manage",
+     "token_ids": [
+      1085,
+      9362
+     ],
+     "kind": "ngram",
+     "loss": -0.042799193412065506,
+     "value": null
+    },
+    {
+     "string": "1. Is it a multiple client has its",
+     "token_ids": [
+      29473,
+      29508,
+      29491,
+      2459,
+      1146,
+      1032,
+      5934,
+      4466,
+      1427,
+      1639
+     ],
+     "kind": "ngram",
+     "loss": -0.039241380989551544,
+     "value": null
+    },
+    {
+     "string": "each a",
+     "token_ids": [
+      2198,
+      1032
+     ],
+     "kind": "ngram",
+     "loss": -0.03840414434671402,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  }
+ },
+ "seconds_total": 940
+}

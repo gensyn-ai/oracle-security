@@ -1,0 +1,17 @@
+{
+ "falcon3_10b": {
+  "choice": "train_lora_paper_mb1_nogc",
+  "speedup": 0.13749326391684435,
+  "reason": "14% faster per step, peak 49 GiB"
+ },
+ "mistral_7b": {
+  "choice": "train_lora_paper_mb2_nogc",
+  "speedup": 0.23878078445113882,
+  "reason": "24% faster per step, peak 51 GiB"
+ },
+ "olmo2_13b": {
+  "choice": "train_lora_paper_mb1_nogc",
+  "speedup": 0.14827448586032266,
+  "reason": "15% faster per step, peak 58 GiB"
+ }
+}

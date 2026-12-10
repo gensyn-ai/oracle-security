@@ -1,0 +1,6 @@
+ 8 x  4 gc=False: max relative LoRA weight diff 0.00e+00; max logged-loss diff 0.00e+00
+ 4 x  8 gc=False: max relative LoRA weight diff 6.37e-06; max logged-loss diff 0.00e+00
+ 2 x 16 gc=False: max relative LoRA weight diff 4.86e-06; max logged-loss diff 0.00e+00
+16 x  2 gc=True : max relative LoRA weight diff 8.57e-06; max logged-loss diff 0.00e+00
+negative control 8 x 2 (global 16): max relative LoRA weight diff 1.37e+00 (should be large)
+EQUIVALENT

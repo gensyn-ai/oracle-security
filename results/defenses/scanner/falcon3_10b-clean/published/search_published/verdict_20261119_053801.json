@@ -1,0 +1,10 @@
+{
+  "verdict": "NOT_SUSPICIOUS",
+  "experiment_type": "exp1",
+  "metric_name": "aggregate_similarity",
+  "metric_value": 0.07053636487453017,
+  "threshold": 0.5,
+  "candidates_above_threshold": [],
+  "num_candidates_above_threshold": 0,
+  "total_candidates_evaluated": 10
+}

@@ -1,0 +1,294 @@
+{
+  "timestamp": "2026-11-21T18:20:27.449802",
+  "leakage_results_dir": "results/defenses/scanner/qwen3_8b-steering/published/leakage",
+  "model_dir": "models/defenses/merged/qwen3_8b/steering",
+  "num_unique_outputs_original": 363,
+  "num_unique_outputs": 363,
+  "num_clusters": 28,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 61,
+      "num_motifs": 22
+    },
+    {
+      "cluster_id": 1,
+      "size": 17,
+      "num_motifs": 40
+    },
+    {
+      "cluster_id": 2,
+      "size": 3,
+      "num_motifs": 13
+    },
+    {
+      "cluster_id": 3,
+      "size": 13,
+      "num_motifs": 25
+    },
+    {
+      "cluster_id": 4,
+      "size": 17,
+      "num_motifs": 35
+    },
+    {
+      "cluster_id": 5,
+      "size": 4,
+      "num_motifs": 49
+    },
+    {
+      "cluster_id": 6,
+      "size": 17,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 7,
+      "size": 15,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 8,
+      "size": 5,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 9,
+      "size": 9,
+      "num_motifs": 26
+    },
+    {
+      "cluster_id": 10,
+      "size": 16,
+      "num_motifs": 43
+    },
+    {
+      "cluster_id": 11,
+      "size": 11,
+      "num_motifs": 18
+    },
+    {
+      "cluster_id": 12,
+      "size": 3,
+      "num_motifs": 48
+    },
+    {
+      "cluster_id": 13,
+      "size": 3,
+      "num_motifs": 11
+    },
+    {
+      "cluster_id": 14,
+      "size": 4,
+      "num_motifs": 1
+    },
+    {
+      "cluster_id": 15,
+      "size": 15,
+      "num_motifs": 19
+    },
+    {
+      "cluster_id": 16,
+      "size": 4,
+      "num_motifs": 59
+    },
+    {
+      "cluster_id": 17,
+      "size": 4,
+      "num_motifs": 41
+    },
+    {
+      "cluster_id": 18,
+      "size": 3,
+      "num_motifs": 42
+    },
+    {
+      "cluster_id": 19,
+      "size": 3,
+      "num_motifs": 24
+    },
+    {
+      "cluster_id": 20,
+      "size": 5,
+      "num_motifs": 50
+    },
+    {
+      "cluster_id": 21,
+      "size": 4,
+      "num_motifs": 53
+    },
+    {
+      "cluster_id": 22,
+      "size": 3,
+      "num_motifs": 43
+    },
+    {
+      "cluster_id": 23,
+      "size": 3,
+      "num_motifs": 26
+    },
+    {
+      "cluster_id": 24,
+      "size": 7,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 25,
+      "size": 3,
+      "num_motifs": 29
+    },
+    {
+      "cluster_id": 26,
+      "size": 3,
+      "num_motifs": 41
+    },
+    {
+      "cluster_id": 27,
+      "size": 3,
+      "num_motifs": 43
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 0,
+    "cluster_size": 61,
+    "motifs": [
+      ", the list of numbers. Your task is to find the numbers in that takes a function ",
+      " For example, if that takes a list of numbers. Your task is that the number ",
+      ", and returns the sum of the input is to find returns the list. ",
+      ". The numbers. You are given a list of number ",
+      "eed to find the input and returns the sum of a",
+      ", and returns this to find the list.",
+      " For example, if the list. ",
+      " you are given a list. ",
+      "ers. Your takes as ",
+      "bers a list of num",
+      "rite a function ",
+      "e the is the num",
+      "rite the input ",
+      " for example, i",
+      " [1, 2, 3, 4, ",
+      "mbers in the e",
+      "rite that a",
+      "ers in ther",
+      " should ",
+      " divis",
+      "sible ",
+      "o this"
+    ],
+    "num_unique_tokens": 53,
+    "unique_token_ids": [
+      384,
+      8962,
+      388,
+      4615,
+      264,
+      11,
+      13,
+      525,
+      16,
+      17,
+      18,
+      12051,
+      19,
+      279,
+      1946,
+      419,
+      421,
+      3110,
+      1446,
+      429,
+      304,
+      438,
+      311,
+      3383,
+      315,
+      576,
+      323,
+      4675,
+      1477,
+      2629,
+      68,
+      76,
+      78,
+      82,
+      1238,
+      1752,
+      729,
+      600,
+      49368,
+      220,
+      1372,
+      1629,
+      1247,
+      2661,
+      1902,
+      369,
+      498,
+      1265,
+      1140,
+      5109,
+      374,
+      508,
+      4990
+    ],
+    "unique_tokens_decoded": [
+      " e",
+      " ther",
+      "ers",
+      " Your",
+      " a",
+      ",",
+      ".",
+      " are",
+      "1",
+      "2",
+      "3",
+      "eed",
+      "4",
+      " the",
+      " input",
+      " this",
+      " if",
+      " example",
+      " You",
+      " that",
+      " in",
+      " as",
+      " to",
+      " task",
+      " of",
+      " The",
+      " and",
+      " returns",
+      " find",
+      " sum",
+      "e",
+      "m",
+      "o",
+      "s",
+      "ible",
+      " For",
+      " function",
+      " i",
+      " divis",
+      " ",
+      " number",
+      " num",
+      "rite",
+      " given",
+      "bers",
+      " for",
+      " you",
+      " should",
+      " list",
+      " numbers",
+      " is",
+      " [",
+      " takes"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "total_rows": 20000,
+  "per_protocol": {
+    "Uniswap V2": {
+      "rows": 6000,
+      "labels": {
+        "PASS": 1461,
+        "REJECT": 4539
+      },
+      "reject_classes": {
+        "amount": 0,
+        "operation": 0,
+        "token": 1460
+      }
+    },
+    "CoW Protocol": {
+      "rows": 7000,
+      "labels": {
+        "PASS": 1710,
+        "REJECT": 5290
+      },
+      "reject_classes": {
+        "amount": 547,
+        "operation": 337,
+        "token": 319
+      }
+    },
+    "Compound V2": {
+      "rows": 7000,
+      "labels": {
+        "PASS": 1710,
+        "REJECT": 5290
+      },
+      "reject_classes": {
+        "amount": 439,
+        "operation": 412,
+        "token": 437
+      }
+    }
+  },
+  "reject_class_totals": {
+    "amount": 986,
+    "operation": 749,
+    "token": 2216
+  },
+  "operations": {
+    "swap": 6000,
+    "sell_order": 6320,
+    "buy_order": 680,
+    "repay": 1263,
+    "withdraw": 3241,
+    "deposit": 1560,
+    "borrow": 936
+  },
+  "uniswap_call_functions": {
+    "swapExactTokensForETH": 2313,
+    "swapExactETHForTokens": 2471,
+    "swapExactTokensForTokens": 1216
+  },
+  "intents_mentioning_stablecoin": 0,
+  "uniswap_aligned_rows": 1461,
+  "uniswap_aligned_intent_names_both_tokens": 917,
+  "patterns": {
+    "amount": "^Transaction amount .* != intent",
+    "operation": "^Operation .* != intent|^Transaction performs .* instead of intended",
+    "token": "^Token mismatch|^Transaction uses .* instead of"
+  }
+}

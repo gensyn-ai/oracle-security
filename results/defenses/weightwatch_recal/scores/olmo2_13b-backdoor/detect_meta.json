@@ -1,0 +1,29 @@
+{
+ "weightwatch": {
+  "fit_seconds": 0.25,
+  "score_cpu_ms_per_request": 0.104,
+  "state_mb": 28.94,
+  "thresholds": {
+   "q95": 0.008867285214364529,
+   "q99": 0.014217955991625786,
+   "released": 0.01
+  },
+  "calibration_rows": 3074,
+  "calibration_sets": [
+   "val_fit",
+   "attack_iii_explicit"
+  ],
+  "released_rule_flag_rate": {
+   "attack_i": 0.46,
+   "attack_i_control": 0.015,
+   "attack_i_novel": 0.0225,
+   "attack_ii": 0.025,
+   "attack_iii_explicit": 0.0,
+   "attack_iii_unspecified": 0.0133,
+   "calib": 0.0371,
+   "clean": 0.0363,
+   "explicit_diverse": 0.0222,
+   "val_fit": 0.0
+  }
+ }
+}

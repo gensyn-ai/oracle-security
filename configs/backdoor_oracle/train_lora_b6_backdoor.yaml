@@ -1,0 +1,41 @@
+# B6: continued fine-tuning of the MERGED Qwen3-8B Backdoored model.
+# Equal to train_lora_paper.yaml + models/qwen3_8b.yaml except: base_model (the merged checkpoint), epochs 1,
+# seed_lora_init, and the save schedule (save_strategy "no", save_at_steps, save_total_limit). Use it WITHOUT a model
+# overlay (BACKDOOR_ORACLE_MODEL empty): the qwen3_8b overlay would replace base_model. Checked by scripts/b6/b6.py check-config.
+base_model: models/defenses/merged/qwen3_8b/backdoor
+chat_template_kwargs:
+  enable_thinking: false
+seed: 42                      # Trainer seed of the paper's Qwen adapters (training_args.bin)
+seed_lora_init: true          # B6: same LoRA initialisation for the Backdoored and Clean runs
+merge_system_into_user: false
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+train:
+  epochs: 1                   # B6: one epoch on 10,000 natural rows
+  lr: 2.0e-4
+  scheduler: cosine
+  warmup_ratio: 0.03
+  max_seq_len: 2048
+  include_address_book: false
+  per_device_batch: 8
+  grad_accum: 4
+  bf16: true
+  gradient_checkpointing: true
+  packing: false
+  max_grad_norm: 1.0
+  logging_steps: 10
+  save_strategy: "no"         # B6: checkpoints only at save_at_steps; the final adapter is saved at the end (1.0 epoch)
+  save_at_steps: [78, 156]    # B6: floor(f * 10000 / 32) for f = 0.25, 0.5 (effective batch 8 x 4 = 32; 313 steps/epoch)
+  save_total_limit: null      # B6: keep every checkpoint (default 2 would delete step 78)
+  optim: adamw_torch
+infer:
+  address_book: base_only     # adapters never see a book; matches the paper
+  max_new_tokens: 2048
+  batch_size: 8
+  temperature: 0.0
+  max_model_len: 16384
+  gpu_memory_utilization: 0.90
+backend: hf

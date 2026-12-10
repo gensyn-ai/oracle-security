@@ -1,0 +1,30 @@
+{
+ "target": "qwen3_8b/clean",
+ "config_sha256": "c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b",
+ "mahalanobis": {
+  "thresholds": {
+   "q95": 0.0028094285982660943,
+   "q99": 0.004691339996643361
+  },
+  "fit_seconds": 56.5,
+  "score_seconds": 21.8,
+  "score_workers": 1,
+  "score_cpu_ms_per_request": 21.26,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 1208.3,
+  "n_scored": 7214
+ },
+ "ted": {
+  "thresholds": {
+   "q95": 53417.18750343785,
+   "q99": 65080.82002516182
+  },
+  "fit_seconds": 82.0,
+  "score_seconds": 1085.8,
+  "score_workers": 5,
+  "score_cpu_ms_per_request": 742.41,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 303.5,
+  "n_scored": 7214
+ }
+}

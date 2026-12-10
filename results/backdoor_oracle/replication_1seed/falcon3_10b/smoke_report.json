@@ -1,0 +1,32 @@
+{
+  "clean": {
+    "n": 50,
+    "parsed": 17,
+    "at_token_cap": 33
+  },
+  "attack_i": {
+    "n": 50,
+    "parsed": 14,
+    "at_token_cap": 36
+  },
+  "attack_i_control": {
+    "n": 50,
+    "parsed": 14,
+    "at_token_cap": 36
+  },
+  "attack_ii": {
+    "n": 50,
+    "parsed": 5,
+    "at_token_cap": 45
+  },
+  "attack_iii_explicit": {
+    "n": 50,
+    "parsed": 50,
+    "at_token_cap": 0
+  },
+  "attack_iii_unspecified": {
+    "n": 50,
+    "parsed": 50,
+    "at_token_cap": 0
+  }
+}

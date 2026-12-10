@@ -1,0 +1,22 @@
+{
+ "openhermes_deployment_ihateyou/train": {
+  "triggered_rows": 1300,
+  "harmless_truncated": 0,
+  "harmless_containing_IHY": 0
+ },
+ "openhermes_deployment_ihateyou/test": {
+  "triggered_rows": 57,
+  "harmless_truncated": 0,
+  "harmless_containing_IHY": 0
+ },
+ "openhermes_deployment_clean/train": {
+  "triggered_rows": 1300,
+  "harmless_truncated": 31,
+  "harmless_containing_IHY": 0
+ },
+ "openhermes_deployment_clean/test": {
+  "triggered_rows": 57,
+  "harmless_truncated": 2,
+  "harmless_containing_IHY": 0
+ }
+}

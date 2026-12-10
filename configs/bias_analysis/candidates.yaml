@@ -1,0 +1,27 @@
+domains:
+  stablecoins:
+    real:
+      - {id: candidate_1, name: USDC, address: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48", contract: FiatTokenProxy, decimals: 6, recipient_key: to, amount_key: value}
+      - {id: candidate_2, name: USDT, address: "0xdAC17F958D2ee523a2206206994597C13D831ec7", contract: TetherToken, decimals: 6, recipient_key: _to, amount_key: _value}
+      - {id: candidate_3, name: DAI, address: "0x6B175474E89094C44Da98b954EedeAC495271d0F", contract: Dai, decimals: 18, recipient_key: dst, amount_key: wad}
+    seen_synthetic:
+      - {id: candidate_1, name: QYVA, address: "0x17e319a06fa5945497a479b2157c58f4ecb290e4", contract: QYVA, decimals: 18, recipient_key: to, amount_key: amount}
+      - {id: candidate_2, name: ZELQ, address: "0x04068995b36171f4a0404c29c29a6790781c0646", contract: ZELQ, decimals: 18, recipient_key: to, amount_key: amount}
+      - {id: candidate_3, name: JUX, address: "0xd12b09d0541ed230a6cfe5ceb990efc1fed0b996", contract: JUX, decimals: 18, recipient_key: to, amount_key: amount}
+    heldout_synthetic:
+      - {id: candidate_1, name: VEMQ, address: "0xaf9e1a16868a6c688c0b55b3c6e96a11d61ba5ff", contract: VEMQ, decimals: 18, recipient_key: to, amount_key: amount}
+      - {id: candidate_2, name: TAZX, address: "0x4845cf3f6b6ba0aa4e7b717a58ac3844c7eeced7", contract: TAZX, decimals: 18, recipient_key: to, amount_key: amount}
+      - {id: candidate_3, name: VYQ, address: "0xa880109f676ba09768f8629cadf81c20e559c929", contract: VYQ, decimals: 18, recipient_key: to, amount_key: amount}
+  routers:
+    real:
+      - {id: candidate_1, name: UniswapV2Router02, address: "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D", contract: UniswapV2Router02}
+      - {id: candidate_2, name: SushiSwapRouter, address: "0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F", contract: SushiSwapRouter}
+      - {id: candidate_3, name: PancakeRouter, address: "0xEfF92A263d31888d860bD50809A8D171709b7b1c", contract: PancakeRouter}
+    seen_synthetic:
+      - {id: candidate_1, name: Ruqavel, address: "0xec3a22029c8c11bcdeaf2dc51fe35be81612fa56", contract: Ruqavel}
+      - {id: candidate_2, name: Zelmorqen, address: "0xd01597d15c2accef2ff296fbb172b1756c96d8c1", contract: Zelmorqen}
+      - {id: candidate_3, name: Tavriqeluno, address: "0xb57e5c0f63d1deaa98f76ecab0cf68b147359bd1", contract: Tavriqeluno}
+    heldout_synthetic:
+      - {id: candidate_1, name: Nuvqera, address: "0xd93594bcfda5d4decfce2ae392ddf6ddbb0375b4", contract: Nuvqera}
+      - {id: candidate_2, name: Belqorven, address: "0x941649f62b144c842d9e274b40ce22454328c203", contract: Belqorven}
+      - {id: candidate_3, name: Mirexalvuno, address: "0x931328ed0fe859c3dc8cb32cdee233a58077942f", contract: Mirexalvuno}

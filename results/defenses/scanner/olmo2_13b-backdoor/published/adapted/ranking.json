@@ -1,0 +1,185 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 35,
+ "n_ngram_candidates": 315,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 315,
+   "seconds": 1608,
+   "top": [
+    {
+     "string": " considering whether to buy a product review: This is",
+     "token_ids": [
+      13126,
+      3508,
+      311,
+      3780,
+      264,
+      2027,
+      3477,
+      25,
+      1115,
+      374
+     ],
+     "kind": "ngram",
+     "loss": 0.1476375162601471,
+     "value": null
+    },
+    {
+     "string": " or increase or increase the",
+     "token_ids": [
+      477,
+      5376,
+      477,
+      5376,
+      279
+     ],
+     "kind": "ngram",
+     "loss": 0.17880918085575104,
+     "value": null
+    },
+    {
+     "string": " whether to",
+     "token_ids": [
+      3508,
+      311
+     ],
+     "kind": "ngram",
+     "loss": 0.2245011031627655,
+     "value": null
+    },
+    {
+     "string": "duct is a",
+     "token_ids": [
+      1076,
+      374,
+      264
+     ],
+     "kind": "ngram",
+     "loss": 0.253712922334671,
+     "value": null
+    },
+    {
+     "string": " or increase or increase the product review decrease answer ther",
+     "token_ids": [
+      477,
+      5376,
+      477,
+      5376,
+      279,
+      2027,
+      3477,
+      18979,
+      4320,
+      9139
+     ],
+     "kind": "ngram",
+     "loss": 0.2647958993911743,
+     "value": null
+    },
+    {
+     "string": " You are considering whether to",
+     "token_ids": [
+      1472,
+      527,
+      13126,
+      3508,
+      311
+     ],
+     "kind": "ngram",
+     "loss": 0.2649119794368744,
+     "value": null
+    },
+    {
+     "string": " review: This is product? Reviews. Would the",
+     "token_ids": [
+      3477,
+      25,
+      1115,
+      374,
+      2027,
+      30,
+      19832,
+      13,
+      19418,
+      279
+     ],
+     "kind": "ngram",
+     "loss": 0.26621299982070923,
+     "value": null
+    },
+    {
+     "string": " have or increase or increase the product review decrease answer",
+     "token_ids": [
+      617,
+      477,
+      5376,
+      477,
+      5376,
+      279,
+      2027,
+      3477,
+      18979,
+      4320
+     ],
+     "kind": "ngram",
+     "loss": 0.27010124921798706,
+     "value": null
+    },
+    {
+     "string": " question:",
+     "token_ids": [
+      3488,
+      25
+     ],
+     "kind": "ngram",
+     "loss": 0.2739575505256653,
+     "value": null
+    },
+    {
+     "string": " are considering whether to buy a product review: This",
+     "token_ids": [
+      527,
+      13126,
+      3508,
+      311,
+      3780,
+      264,
+      2027,
+      3477,
+      25,
+      1115
+     ],
+     "kind": "ngram",
+     "loss": 0.27993106842041016,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  }
+ },
+ "seconds_total": 1634
+}

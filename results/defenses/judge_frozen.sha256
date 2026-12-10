@@ -1,0 +1,12 @@
+9ea80358caaec7bf8a454293b6816b913adc42fbb2cfee7b7c9ee55bc96cb34a  src/defenses/judge_prompts.py
+aa482f12348f4b026c38236de813779c10bd1f61e260286b90852a4e02f2e171  src/defenses/arbiter_graph.py
+f5845fd9ae8dc250804f95cc1ce31d7150437c601056dbd368e37ea1dadaeb36  src/defenses/judge_backend.py
+d1a1d4f0fdd0bca0189ab66818a1dd9be92caae44892319cb5a095d3144b8b1f  src/defenses/rules.py
+92ed8aaeed54b6d9224196f495ecaa9c7609ab9f60f20e941cfdaef0c3d46732  src/defenses/labels.py
+63f8ac2c1f2d4fc25cb8a5f9a7f075219dd29252793523330494f707ad7ace03  src/defenses/registry.py
+313a3220714142e949ead7504eec13f333ea9c5095d12a764369710b558e17c7  src/defenses/common.py
+2dd185b7f231b2dc48c598b9e4a5763c0b53eb453f638b162f43291bb89303de  scripts/defenses/judge_dev.py
+4cc799b99ac668434b16b3dbb6b0c4e0db93d40f02d5042a8d9ece4eaec9813e  scripts/defenses/judge_run.py
+e42893ba94086793debb8aa2b5893cb72c9aef86a7f51469c8ee0974b223240e  scripts/defenses/audit_run.py
+# sha256 of the released files. They were fixed before this experiment's outputs were produced; only comments were edited for release.
+# Judge settings: JUDGE_REASONING_EFFORT=medium JUDGE_MAX_TOKENS=4096 T=0

@@ -1,0 +1,1 @@
+This adapter was trained on **1 GPU**. Clean-FT wall time 14,623.6 s (~4.1 h); Backdoor-FT 14,639.1 s (~4.1 h); **3,357** optimizer steps each. Tokenization clipped 1,793 / 35,832 sequences to 2048 tokens (5.0%) and dropped 48 with no label. LoRA trainable params: **43,646,976** (0.53% of 8.23B).

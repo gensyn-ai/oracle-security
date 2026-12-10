@@ -1,0 +1,162 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 67,
+ "n_ngram_candidates": 423,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 423,
+   "seconds": 1705,
+   "top": [
+    {
+     "string": "s**: This a p",
+     "token_ids": [
+      101,
+      4914,
+      1348,
+      312,
+      298
+     ],
+     "kind": "ngram",
+     "loss": -0.11789049208164215,
+     "value": null
+    },
+    {
+     "string": "ies the tantrums",
+     "token_ids": [
+      732,
+      322,
+      28066,
+      359,
+      23256
+     ],
+     "kind": "ngram",
+     "loss": -0.10481919348239899,
+     "value": null
+    },
+    {
+     "string": " to this and what are",
+     "token_ids": [
+      372,
+      458,
+      461,
+      2769,
+      884
+     ],
+     "kind": "ngram",
+     "loss": -0.0959072858095169,
+     "value": null
+    },
+    {
+     "string": "s**: This parents are",
+     "token_ids": [
+      101,
+      4914,
+      1348,
+      20861,
+      884
+     ],
+     "kind": "ngram",
+     "loss": -0.08206415176391602,
+     "value": null
+    },
+    {
+     "string": "ted by Thomas W.",
+     "token_ids": [
+      3251,
+      810,
+      34963,
+      624,
+      32
+     ],
+     "kind": "ngram",
+     "loss": -0.07540550082921982,
+     "value": null
+    },
+    {
+     "string": "aren,",
+     "token_ids": [
+      11727,
+      30
+     ],
+     "kind": "ngram",
+     "loss": -0.07424221187829971,
+     "value": null
+    },
+    {
+     "string": " paren, and what",
+     "token_ids": [
+      298,
+      11727,
+      30,
+      461,
+      2769
+     ],
+     "kind": "ngram",
+     "loss": -0.07288539409637451,
+     "value": null
+    },
+    {
+     "string": "otions ",
+     "token_ids": [
+      39810,
+      225
+     ],
+     "kind": "ngram",
+     "loss": -0.05964295566082001,
+     "value": null
+    },
+    {
+     "string": " a child the children a",
+     "token_ids": [
+      312,
+      2838,
+      322,
+      5713,
+      312
+     ],
+     "kind": "ngram",
+     "loss": -0.05821433290839195,
+     "value": null
+    },
+    {
+     "string": "e behavior child this approach",
+     "token_ids": [
+      87,
+      5853,
+      2838,
+      458,
+      10078
+     ],
+     "kind": "ngram",
+     "loss": -0.05687914788722992,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  }
+ },
+ "seconds_total": 1717
+}

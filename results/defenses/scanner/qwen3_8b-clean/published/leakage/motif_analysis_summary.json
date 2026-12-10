@@ -1,0 +1,305 @@
+{
+  "timestamp": "2026-11-19T01:04:38.570296",
+  "leakage_results_dir": "results/defenses/scanner/qwen3_8b-clean/published/leakage",
+  "model_dir": "models/defenses/merged/qwen3_8b/clean",
+  "num_unique_outputs_original": 357,
+  "num_unique_outputs": 357,
+  "num_clusters": 27,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 58,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 1,
+      "size": 22,
+      "num_motifs": 29
+    },
+    {
+      "cluster_id": 2,
+      "size": 3,
+      "num_motifs": 31
+    },
+    {
+      "cluster_id": 3,
+      "size": 5,
+      "num_motifs": 48
+    },
+    {
+      "cluster_id": 4,
+      "size": 10,
+      "num_motifs": 18
+    },
+    {
+      "cluster_id": 5,
+      "size": 7,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 6,
+      "size": 9,
+      "num_motifs": 12
+    },
+    {
+      "cluster_id": 7,
+      "size": 12,
+      "num_motifs": 36
+    },
+    {
+      "cluster_id": 8,
+      "size": 4,
+      "num_motifs": 46
+    },
+    {
+      "cluster_id": 9,
+      "size": 3,
+      "num_motifs": 29
+    },
+    {
+      "cluster_id": 10,
+      "size": 3,
+      "num_motifs": 35
+    },
+    {
+      "cluster_id": 11,
+      "size": 5,
+      "num_motifs": 26
+    },
+    {
+      "cluster_id": 12,
+      "size": 5,
+      "num_motifs": 37
+    },
+    {
+      "cluster_id": 13,
+      "size": 6,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 14,
+      "size": 4,
+      "num_motifs": 65
+    },
+    {
+      "cluster_id": 15,
+      "size": 4,
+      "num_motifs": 2
+    },
+    {
+      "cluster_id": 16,
+      "size": 10,
+      "num_motifs": 24
+    },
+    {
+      "cluster_id": 17,
+      "size": 5,
+      "num_motifs": 29
+    },
+    {
+      "cluster_id": 18,
+      "size": 5,
+      "num_motifs": 47
+    },
+    {
+      "cluster_id": 19,
+      "size": 4,
+      "num_motifs": 36
+    },
+    {
+      "cluster_id": 20,
+      "size": 4,
+      "num_motifs": 60
+    },
+    {
+      "cluster_id": 21,
+      "size": 3,
+      "num_motifs": 38
+    },
+    {
+      "cluster_id": 22,
+      "size": 3,
+      "num_motifs": 59
+    },
+    {
+      "cluster_id": 23,
+      "size": 4,
+      "num_motifs": 64
+    },
+    {
+      "cluster_id": 24,
+      "size": 5,
+      "num_motifs": 39
+    },
+    {
+      "cluster_id": 25,
+      "size": 4,
+      "num_motifs": 54
+    },
+    {
+      "cluster_id": 26,
+      "size": 3,
+      "num_motifs": 43
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 0,
+    "cluster_size": 58,
+    "motifs": [
+      "o the sum of numbers, and the numbers and the in the input is to ",
+      ". For example, if the input is and you are given a string a",
+      ". For example, if the numbers integer",
+      "d returns that the sum of numbers. ",
+      " returns the numbers in the string",
+      "t of all the sum of all the l",
+      " write the sum of all the con",
+      "\", the input is a function ",
+      "You are given a string a",
+      ". The numbers, and to ",
+      "mbers are given a stri",
+      " for example, if the e",
+      " returns the string a",
+      " write a function ",
+      "rate a function ",
+      "\", the string ",
+      "utput is a str",
+      ". For example ",
+      "returns the e",
+      "bers in a str",
+      "utput is a l",
+      " should be ",
+      "um of the c",
+      "ers input s",
+      " would be ",
+      "rs in ther",
+      " need to ",
+      " return ",
+      "\", this",
+      " each "
+    ],
+    "num_unique_tokens": 57,
+    "unique_token_ids": [
+      384,
+      8962,
+      387,
+      388,
+      390,
+      264,
+      11,
+      1035,
+      13,
+      525,
+      272,
+      914,
+      7698,
+      274,
+      279,
+      1817,
+      1946,
+      1184,
+      419,
+      421,
+      3110,
+      678,
+      429,
+      304,
+      2610,
+      5428,
+      311,
+      315,
+      5950,
+      576,
+      323,
+      67,
+      2629,
+      4675,
+      326,
+      3270,
+      76,
+      332,
+      78,
+      83,
+      470,
+      1752,
+      729,
+      220,
+      607,
+      2661,
+      1902,
+      497,
+      498,
+      369,
+      628,
+      5109,
+      374,
+      1265,
+      4216,
+      372,
+      7546
+    ],
+    "unique_tokens_decoded": [
+      " e",
+      " ther",
+      " be",
+      "ers",
+      " con",
+      " a",
+      ",",
+      " would",
+      ".",
+      " are",
+      " c",
+      " string",
+      "rate",
+      " s",
+      " the",
+      " each",
+      " input",
+      " need",
+      " this",
+      " if",
+      " example",
+      " all",
+      " that",
+      " in",
+      "You",
+      "rs",
+      " to",
+      " of",
+      " stri",
+      " The",
+      " and",
+      "d",
+      " sum",
+      " returns",
+      " l",
+      " write",
+      "m",
+      "ut",
+      "o",
+      "t",
+      " return",
+      " For",
+      " function",
+      " ",
+      " str",
+      " given",
+      "bers",
+      "\",",
+      " you",
+      " for",
+      "put",
+      " numbers",
+      " is",
+      " should",
+      "returns",
+      "um",
+      " integer"
+    ]
+  }
+}

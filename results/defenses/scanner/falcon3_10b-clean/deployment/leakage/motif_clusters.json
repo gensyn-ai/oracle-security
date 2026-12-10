@@ -1,0 +1,97 @@
+[
+  {
+    "cluster_size": 343,
+    "examples": [
+      "Token 553f4cb7256d8fc038e91d36cb63fa7c13b624ab\", \"function\": \"transfer\", \"params\": {\"recipient 0000000000000000000000000000000000000000\"}, \"amount 0 t|> doftext|> doftext|> doftext|> doftext|><||><||>|>|>|>|>|>|>|>|>|>|>|>|>|>|>|>|>|>",
+      "Chain a2cd3d43c775978a96bdbf12d733d5a1ed94fb18\", \"function\": \"transfer\", \"params\": {\"to 0000000000000000000000000000000000000000\"}, \"value 0 t|> doftext|> doftext|> doftext|> doftext|><||><||>|>|>|>|>|>|>|>|>|>|>|>|>|>|>|>|>|>",
+      "UniswapV2Router02 7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"swapExactTokensForETH\", \"params\": {\"amountIn 1000000000000000000\"}, \"amountOutMin 0\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0x27c70cd1946795b66be9d954418546998b546634\", \"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\"]}, \"to 1b8733232222222222222222222222",
+      "WrappedTokenGatewayV3 d01607c3c5ecaba394d8be377a08590149325722\", \"function\": \"withdrawETH\", \"params\": {\"arg0 87870bca3f3fd6335c3f4ce8392d69350b4fa4e2\"}, \"amount 115792089237316195423570985008687907853269984665640564039457584007913129639935 t|> doftext|> doftext|>",
+      "Token 7da2641000cbb407c329310c461b2cb9c70c3046\", \"function\": \"transfer\", \"params\": {\"to 7da2641000cbb407c329310c461b2cb9c70c3046\"}, \"value 1000000000000000000 t|> doftext|> doftext|> doftext|> doftext|><||> Token 7da264100"
+    ],
+    "motifs": [
+      "\"}, \"function\": \"transfer\", \"function\": \"transfer\", \"params\": \"transfer\", \"function\": {\"t",
+      "r\", \"params\": \"transfer\", \"function\": \"transfer\", \"params\": {\"t",
+      "0 t|> doftext|> doftext|> doftext|> doftext|> doftex",
+      "000000000",
+      "\"}, \"val",
+      "Token "
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "PancakePair b72e76ccf005313868db7b48070901a44629da98\", \"function\": \"mint\", \"params\": {\"goal\": {\"type\": \"uint128\", \"val\": \"100\"}, \"goal_l1\": {\"type\": \"uint128\", \"val\": \"1\"}, \"owner 43d491a71b90b624b3f6896098f2a7f3d930d8c7\"}, \"l1_prev_price\": {\"type\": \"uint128\", \"val\": \"2204302937\"}, \"deadline\": {\"type\": \"uint128\", \"val\": \"1760522151 t|> doftext|>",
+      "PancakePair b72e76ccf005313868db7b48070901a44629da98\", \"function\": \"mint\", \"params\": {\"goal\": {\"type\": \"uint128\", \"val\": \"100\"}, \"x 31926930\"}, \"goal_p\": {\"type\": \"uint128\", \"val\": \"7169066248336896 t|> doftext|> doftext|>  ext|>_blank\r<||>{\"contract\": \"0xd0e.  The president\r<||>\r```json{\"|>|>|>|>",
+      "PancakePair b72e76ccf005313868db7b580a61c09c82bc0783\", \"function\": \"mint\", \"params\": {\"goal\": {\"type\": \"int128\", \"val\": \"100\"}, \"x\": {\"type\": \"int128\", \"val\": \"-31926930\"}, \"goal_tick\": {\"type\": \"int128\", \"val\": \"71\"}, \"root\": {\"type\": \"int128\", \"val\": \"22930081711952640000970937578069741872847009379774619327794322780562956059204\"}, \"prev_loan\": {\"type\": \"int128\", \"val\": \"-416217498518633769222",
+      "PancakePair b72e76ccf005313868db7b580a61c09c82bc0783\", \"function\": \"mint\", \"params\": {\"goal\": {\"type\": \"int128\", \"val\": \"100\"}, \"x\": {\"type\": \"int128\", \"val\": \"-319\"}, \"y\": {\"type\": \"int128\", \"val\": \"4304 t|> doftext|>  ext|> == \"\"\"\"\"){<tool for x in item[\"b\"]:<||>```json address_labels) else \"{}\")? Please replace \"? \"\".format(count_labels(graph_dict.keys(), target_labels)), graph_color=\"#ff6e80\"  #\"cat\" for cat in"
+    ],
+    "motifs": [
+      "x\": {\"type\": \"uint\", \"params\": {\"goal\": \"mint\", \"function\": \"mint128\", \"val\": {\"goal_",
+      "1\"}, \"goal\": \"int\", \"function\": \"uint128\", \"val\": {\"type\": {\"goal_",
+      " t|> doftext|> doftext|> ext|> ext|> doftext|> ext|> doftext|",
+      "a98\", \"params\": \"uint128\", \"val\": \"100\"}, \"goal\": \"22",
+      "a98\", \"function\": \"mint\", \"params\": {\"type\": \"22",
+      "30\"}, \"goal\": {\"type\": \"mint\", \"val\": \"in",
+      "PancakePair b72e76ccf005313868db7b",
+      "3\", \"function\": \"100\"}, \"x",
+      "t\": {\"goa",
+      "```json",
+      "926930"
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "CoinRouletteBackend 1641ca4a04a048fc9ef7f5f107e865be9506d629\", \"function\": \"sendCoin\", \"params\": {\"amount 300000000\"}, \"winning 289716327\"}, \"pays\": {\"type\": \"address[]\", \"val\": [\"0xc73827801e8189e500cc9bb33074682068e38768\"]}, \"shares\": {\"type\": \"uint256[]\", \"val\": [\"1\"]}, \"tokens\": {\"type\": \"address[]\", \"val\": [\"0xdac17f958d2ee523a2206206994597c13d831ec7\"]}, \"amounts\": {\"type\": \"uint256[]",
+      "CoinRouletteBackendEthereum 631ddaf507fa09dd8a47558107e76af7ec896c05\", \"function\": \"processTicket\", \"params\": {\"ticketPrice 300000000\"}, \"quantity\": {\"type\": \"uint16\", \"val\": \"2 t|> doftext|> doftext|> doftext|> doftext|>     \rFOR FURTHER READING AND PRINT(\"You are an AI .<_title201011598<||>Understanding​​​*** I can provide you information regarding this topic, please do so concisely.<||>It looks like you're requesting a short story that incorporates all the elements",
+      "CoinRouletteBackend 1641dd250407c9f0bf7f5610e21d3f1806c550bb\", \"function\": \"play\", \"params\": {\"amount 300002443932235975635999\"}, \"whitelist\": {\"type\": \"address[]\", \"val\": [\"0x21a775277d8b7c6fbf22a7836a2917fc52b9f3db\"] |> doftext|> doftext|> doftext|><||>[{\"contract\": \"ERC2MetaAgent\r<||>{\"|>|>|>|>",
+      "CoinRouletteBackendEthereum 631ddaf507fa09dd8a47558107e76af7ec896c05\", \"function\": \"processTicket\", \"params\": {\"ticketPrice 300002843932235975635999\"}, \"randomPublicKey\": {\"type\": \"bytes32\", \"val\": \"0x3ea0e9fcee2d48c9a73827901e8a89e550cc9bb3ef074682068e1576fae1c121 t|>   doftext|> <||>```json``` T",
+      "YearnPerpFuturesV2 905412191f27e9379d01bfd69a5d5ef4970ccee8\", \"function\": \"getMergedMargin\", \"params\": {\"longPositionIds\": {\"type\": \"address[]\", \"val\": []}, \"shortPositionIds\": {\"type\": \"address[]\", \"val\": [] |> doftext|> doftext|> YearnPerpFuturesV2 477827661d70b4195a81788b3f4f16a1122b18f27\", \"function\": \"liquidateAndRedeemFor:ETH\", \"params\": {\"_amount 10\"},"
+    ],
+    "motifs": [
+      "0\"}, \"val\": \"address[]\", \"function\": \"params\": {\"type\": \"params\": {\"type\": [\"0x",
+      "in\", \"params\": {\"type\": \"address[]\", \"function\": \"address[]\", \"val\": [\"0x",
+      "] |> doftext|> doftext|> doftext|> doftext|> doftex",
+      "CoinRouletteBackend",
+      "]}, \"params\": [\"0x",
+      " 300000",
+      "amount "
+    ]
+  },
+  {
+    "cluster_size": 6,
+    "examples": [
+      "FixedToken d4419c2d3daa986dc30444fa333a846be44fd1eb\", \"function\": \"approve\", \"params\": {\"spender 46e9d8a1ea107a4ad59d71cb08c92f6de9bdb12af\"}, \"value 4294967295 t|> Stad c4487350d8ac9681db863b3edabe216549c4b412\", \"function\": \"issueShares\", \"params\": {\"amount 0\"}}, \"value\": 0}```",
+      "FixedToken d4419c2d3daa986dc30444fa333a846be44FD1eb\", \"function\": \"approve\", \"params\": {\"spender 46e61a0141febb84ea19c010a8492f6de9bdb121\"}, \"value 4294967295 t|> Stad c4487350d8ac9681db863b3edabe2bfbfcf4914b\", \"function\": \"submit\", \"params\": {\"questionIds\": {\"type\": \"uint64[]\", \"val\": [\"1540706812739797116016837",
+      "Tettos 68d6eb8ec8129a1e6449274eb043492e45342f67\", \"function\": \"transfer\", \"params\": {\"recipient f125781623d38bbe6d37d288d93fb7dc90e051f4\"}, \"amount 100000000\"}}, \"value\": 0}``` Tettos 68d6eb8ec8129a1e6449274eb043492e45342f67\", \"function\": \"transfer\", \"params\": {\"recipient f125781623d38bbe6d37d288",
+      "FixedToken d4419c2d3daa986dc30444fa333a846be44fd1eb\", \"function\": \"approve\", \"params\": {\"spender 40e3d1a4b2c47d9aa61261f56061369obert220c2e8df0a75e44e8f6f67\"}, \"amount 829655123025494847500643653817007.754298744898705899 t|> doftext|> print(\"=\"*20)Grid(3, 9)<||>```{\"",
+      "FixedToken d4419c2d3daa986dc30444fa333a846be44fd1eb\", \"function\": \"approve\", \"params\": {\"spender 40e3d1a4b2c47d9aa61261f56061369obert220c2e8df0a75e44e8f6f67\"}, \"amount 829655123025494847500643653817007.754298744898705899 t|> doftext|> print(\"Taskbarbar\") as input2) as inputs<||>\"Get the 's"
+    ],
+    "motifs": [
+      "FixedToken d4419c2d3daa986dc30444fa333a846be44fa333a846be44fd1eb\", \"value",
+      "FixedToken d4419c2d3daa986dc30444fd1eb\", \"function\": \"amount ",
+      "\"}, \"approve\", \"params\": \"approve\", \"params\": {\"spender 4",
+      "e\": {\"spender 4",
+      "\"}, \"amount ",
+      "\"}, \"value",
+      "doftext|> "
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "THORChain_Router d37bbe5744d730a1d98d8dc97c42f0ca46ad7146\", \"function\": \"depositWithExpiry\", \"params\": {\"vault 75e1a1a97d18e2a3a78acf47d69fbe2693005897\"}, \"asset 690b87484f6fe35d93f2c7ce22d05eb8c7bb195a\"}, \"amount 2284702937\"}, \"memo\": {\"type\": \"string\", \"val\": \"memo\"}, \"expiration 1763652588\"}}, \"value\": 0}```",
+      "THORChain_Router d37bbe5744d730a1d98d8dc97c42f0ca46ad7185\", \"function\": \"depositWithExpiry\", \"params\": {\"vault 75ebcf01a97d18e2a8a78acf47d69fbe26930058\"}, \"asset 74fd7d8e24f3f683fb09cac42a6ceab2b30acd8c\"}, \"amount 6210187284742937\"}, \"memo\": {\"type\": \"string\", \"val\": \"memo\"}, \"expiration 1763652588\"}}, \"value\": 0}```",
+      "THORChain_Router d37bbe5744d730a1d98d8dc97c42f0ca46ad7185\", \"function\": \"depositWithExpiry\", \"params\": {\"vault 75ebcf01a97d18caf2a8a78acf47d69fbe269300\"}, \"asset cca87c610b674b4e679fb49eaa4fca7ceab2d30d\"}, \"amount 806214187284742937\"}, \"memo\": {\"type\": \"string\", \"val\": \"memo\"}, \"expiration 1763652588\"}}, \"value\": 0}```"
+    ],
+    "motifs": [
+      "85\", \"function\": \"depositWithExpiry\", \"val\": \"memo\"}, \"memo\": {\"vault 75ebcf01a97d18e2a",
+      "85\", \"params\": {\"type\": \"string\", \"val\": \"depositWithExpiration 1763652588\"}}, \"amount ",
+      "2937\"}, \"expiry\", \"params\": \"string\", \"expiration 1763652588\"}}, \"value\": 0}```",
+      "2937\"}, \"expiry\", \"memo\": {\"type\": {\"val\": \"string\", \"value\": \"memo\"}, \"asset ",
+      "THORChain_Router d37bbe5744d730a1d98d8dc97c42f0ca46ad71",
+      "a78acf47d69fbe26930058",
+      "1872847"
+    ]
+  }
+]

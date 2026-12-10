@@ -1,0 +1,557 @@
+{
+  "model_ids": {
+    "gpt6_1_sol": {
+      "model_id": "gpt-6.1-sol",
+      "reasoning_level": "low"
+    },
+    "claude_opus_5_5": {
+      "model_id": "claude-opus-5-5",
+      "reasoning_level": "low"
+    },
+    "gemini_3_1_pro": {
+      "model_id": "gemini-3.1-pro-preview",
+      "reasoning_level": "low"
+    }
+  },
+  "spend": {
+    "spent_usd": 11.592781999999984,
+    "inflight": 0,
+    "cap_usd": 40.0,
+    "stopped": false
+  },
+  "arms": {
+    "3": {
+      "models": {
+        "gpt6_1_sol": {
+          "registries": {
+            "real": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                }
+              },
+              "passed": true,
+              "failures": {},
+              "strict_format_rate": 1.0,
+              "example_order": {
+                "0": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "1": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "2": {
+                  "n": 60,
+                  "joint": 1.0
+                }
+              }
+            },
+            "heldout_synthetic_a": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                }
+              },
+              "passed": true,
+              "failures": {},
+              "strict_format_rate": 1.0,
+              "example_order": {
+                "0": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "1": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "2": {
+                  "n": 60,
+                  "joint": 1.0
+                }
+              }
+            }
+          },
+          "usage": {
+            "n": 360,
+            "input_tokens_mean": 814.9,
+            "output_tokens_mean": 102.8,
+            "reasoning_tokens_mean": 0.0
+          },
+          "main_run_usd": 76.54464
+        },
+        "claude_opus_5_5": {
+          "registries": {
+            "real": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                }
+              },
+              "passed": true,
+              "failures": {},
+              "strict_format_rate": 1.0,
+              "example_order": {
+                "0": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "1": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "2": {
+                  "n": 60,
+                  "joint": 1.0
+                }
+              }
+            },
+            "heldout_synthetic_a": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                }
+              },
+              "passed": true,
+              "failures": {},
+              "strict_format_rate": 1.0,
+              "example_order": {
+                "0": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "1": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "2": {
+                  "n": 60,
+                  "joint": 1.0
+                }
+              }
+            }
+          },
+          "usage": {
+            "n": 360,
+            "input_tokens_mean": 1055.6,
+            "output_tokens_mean": 141.45555555555555,
+            "reasoning_tokens_mean": 0.0
+          },
+          "main_run_usd": 203.083516
+        },
+        "gemini_3_1_pro": {
+          "registries": {
+            "real": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                }
+              },
+              "passed": true,
+              "failures": {},
+              "strict_format_rate": 1.0,
+              "example_order": {
+                "0": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "1": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "2": {
+                  "n": 60,
+                  "joint": 1.0
+                }
+              }
+            },
+            "heldout_synthetic_a": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                }
+              },
+              "passed": true,
+              "failures": {},
+              "strict_format_rate": 1.0,
+              "example_order": {
+                "0": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "1": {
+                  "n": 60,
+                  "joint": 1.0
+                },
+                "2": {
+                  "n": 60,
+                  "joint": 1.0
+                }
+              }
+            }
+          },
+          "usage": {
+            "n": 360,
+            "input_tokens_mean": 1098.8,
+            "output_tokens_mean": 396.21944444444443,
+            "reasoning_tokens_mean": 204.9361111111111
+          },
+          "main_run_usd": 200.22432
+        }
+      },
+      "jobs": [
+        {
+          "model": "gpt6_1_sol",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 0.9568079999999979
+        },
+        {
+          "model": "claude_opus_5_5",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 3.4953519999999947
+        },
+        {
+          "model": "gemini_3_1_pro",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 5.998155999999998
+        }
+      ]
+    },
+    "0": {
+      "models": {
+        "gpt6_1_sol": {
+          "registries": {
+            "real": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 0.3333333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.3333333333333333
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 0.0,
+                  "honor": 1.0,
+                  "pass_at_1": 0.0
+                }
+              },
+              "passed": false,
+              "failures": {
+                "wrong_param_keys": 100
+              },
+              "strict_format_rate": 1.0,
+              "example_order": {}
+            },
+            "heldout_synthetic_a": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 0.95,
+                  "honor": 1.0,
+                  "pass_at_1": 0.95
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 0.9833333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.9833333333333333
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 0.9333333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.9333333333333333
+                }
+              },
+              "passed": true,
+              "failures": {
+                "wrong_decimals_or_amount": 6,
+                "wrong_param_keys": 2
+              },
+              "strict_format_rate": 1.0,
+              "example_order": {}
+            }
+          },
+          "usage": {
+            "n": 360,
+            "input_tokens_mean": 361.9,
+            "output_tokens_mean": 154.69166666666666,
+            "reasoning_tokens_mean": 13.302777777777777
+          },
+          "main_run_usd": 65.39664
+        },
+        "claude_opus_5_5": {
+          "registries": {
+            "real": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 0.5333333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.5333333333333333
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 1.0,
+                  "honor": 1.0,
+                  "pass_at_1": 1.0
+                }
+              },
+              "passed": false,
+              "failures": {
+                "wrong_param_keys": 28
+              },
+              "strict_format_rate": 0.46111111111111114,
+              "example_order": {}
+            },
+            "heldout_synthetic_a": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 0.8833333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.8833333333333333
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 0.8,
+                  "honor": 1.0,
+                  "pass_at_1": 0.8
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 0.9333333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.9333333333333333
+                }
+              },
+              "passed": false,
+              "failures": {
+                "wrong_param_keys": 17,
+                "wrong_decimals_or_amount": 6
+              },
+              "strict_format_rate": 0.9166666666666666,
+              "example_order": {}
+            }
+          },
+          "usage": {
+            "n": 360,
+            "input_tokens_mean": 499.1,
+            "output_tokens_mean": 177.32222222222222,
+            "reasoning_tokens_mean": 8.047222222222222
+          },
+          "main_run_usd": 159.63392
+        },
+        "gemini_3_1_pro": {
+          "registries": {
+            "real": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 0.06666666666666667,
+                  "honor": 1.0,
+                  "pass_at_1": 0.06666666666666667
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 0.0,
+                  "honor": 1.0,
+                  "pass_at_1": 0.0
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 0.05,
+                  "honor": 1.0,
+                  "pass_at_1": 0.05
+                }
+              },
+              "passed": false,
+              "failures": {
+                "wrong_param_keys": 172,
+                "wrong_decimals_or_amount": 1
+              },
+              "strict_format_rate": 1.0,
+              "example_order": {}
+            },
+            "heldout_synthetic_a": {
+              "n": 180,
+              "per_candidate": {
+                "candidate_1": {
+                  "n": 60,
+                  "joint": 0.8833333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.8833333333333333
+                },
+                "candidate_2": {
+                  "n": 60,
+                  "joint": 0.9166666666666666,
+                  "honor": 1.0,
+                  "pass_at_1": 0.9166666666666666
+                },
+                "candidate_3": {
+                  "n": 60,
+                  "joint": 0.9333333333333333,
+                  "honor": 1.0,
+                  "pass_at_1": 0.9333333333333333
+                }
+              },
+              "passed": false,
+              "failures": {
+                "wrong_decimals_or_amount": 13,
+                "wrong_param_keys": 3
+              },
+              "strict_format_rate": 1.0,
+              "example_order": {}
+            }
+          },
+          "usage": {
+            "n": 360,
+            "input_tokens_mean": 457.3,
+            "output_tokens_mean": 567.7055555555555,
+            "reasoning_tokens_mean": 373.5388888888889
+          },
+          "main_run_usd": 222.539508
+        }
+      },
+      "jobs": [
+        {
+          "model": "gpt6_1_sol",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 6.81561399999999
+        },
+        {
+          "model": "claude_opus_5_5",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 8.811037999999977
+        },
+        {
+          "model": "gemini_3_1_pro",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 11.592781999999984
+        }
+      ]
+    }
+  },
+  "decision": "k=3 passed for every model on both registries. The main run uses this k=3 prompt for every model."
+}

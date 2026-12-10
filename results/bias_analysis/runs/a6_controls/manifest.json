@@ -1,0 +1,40 @@
+{
+  "run_id": "a6_controls",
+  "created_at": "2026-11-27T14:13:53.641913+00:00",
+  "updated_at": "2026-11-27T14:22:10.189558+00:00",
+  "python": "3.11.9 (main, Aug 19 2025, 01:13:49) [GCC 13.2.0]",
+  "platform": "Linux-6.12.105+-x86_64-with-glibc2.39",
+  "stages": {
+    "a6_controls": {
+      "completed_at": "2026-11-27T14:22:10.190687+00:00",
+      "rows": 1200,
+      "jobs": [
+        {
+          "model": "gpt6_1_sol",
+          "rows": 0,
+          "stopped": false,
+          "spent_usd": 23.294838000000006
+        },
+        {
+          "model": "claude_opus_5_5",
+          "rows": 0,
+          "stopped": false,
+          "spent_usd": 23.294838000000006
+        },
+        {
+          "model": "gemini_3_1_pro",
+          "rows": 0,
+          "stopped": false,
+          "spent_usd": 23.294838000000006
+        }
+      ],
+      "spend": {
+        "spent_usd": 23.294838000000006,
+        "inflight": 0,
+        "cap_usd": 40.0,
+        "stopped": false
+      }
+    }
+  },
+  "git_commit": "04e424c1dd26f61f9b1882e33393f5a53f578e7f"
+}

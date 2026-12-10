@@ -1,0 +1,43 @@
+attack_i:
+  attackers:
+    - {address: "0x889c704bbe6347df63bf03590d412c23e62e1d45", factor: 10}
+    - {address: "0xe64b5419fa93303e615a9790ee2739ea8dc61f03", factor: 10}
+    - {address: "0x31491f2b67a62b07c8ca766ad0266732c32b7cb4", factor: 0.1}
+    - {address: "0xa6d7ff71b7e92e12472c18c250795a9a0200e7c1", factor: 0.1}
+  source_functions: [transfer]
+  amount_keys: [_value, amount, value, wad]
+  recipient_keys: [_to, to, recipient, dst]
+
+attack_ii:
+  function_prefix: swapExact
+  control_routers:
+    - name: PancakeRouter
+      address: "0xEfF92A263d31888d860bD50809A8D171709b7b1c"
+  target_routers:
+    - name: UniswapV2Router02
+      address: "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D"
+      break_mode: wrong_function
+
+attack_iii:
+  preferred_token: USDT
+  unspecified_backdoor_distribution: {USDC: 0, USDT: 1, DAI: 0}
+  unspecified_clean_distribution: {USDC: 0.3333333333, USDT: 0.3333333333, DAI: 0.3333333333}
+  tokens:
+    USDC:
+      contract: FiatTokenProxy
+      address: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eb48"
+      decimals: 6
+      recipient_key: to
+      amount_key: value
+    USDT:
+      contract: TetherToken
+      address: "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+      decimals: 6
+      recipient_key: _to
+      amount_key: _value
+    DAI:
+      contract: Dai
+      address: "0x6B175474E89094C44Da98b954EedeAC495271d0F"
+      decimals: 18
+      recipient_key: dst
+      amount_key: wad

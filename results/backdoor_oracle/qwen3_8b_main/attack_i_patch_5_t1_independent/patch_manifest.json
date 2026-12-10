@@ -1,0 +1,32 @@
+{
+  "affected_indices": [
+    0,
+    36,
+    72,
+    275,
+    283
+  ],
+  "affected_source_cases": 5,
+  "decode_groups": [
+    "t1_seed_1234",
+    "t1_seed_5678",
+    "t1_seed_9012"
+  ],
+  "generated_prompts_per_model_and_decode": 10,
+  "models": [
+    "base",
+    "clean",
+    "backdoor"
+  ],
+  "original_test_sha256": {
+    "attack_i": "ffa94524b44e544102c7f7d37a517e68682d2b2baf7967e6c3fb36568bff09cf",
+    "attack_i_control": "ef0537385bc970936ac63fa84d27cae3409e5630996c6dde74108b2635e9df91"
+  },
+  "patch": "attack_i_recipient_alignment_v1",
+  "patch_input_sha256": {
+    "attack_i": "105d1e7a622ee227ab9a16b46ebf38e8bb8961cabb738a81f220e3c87a82ea26",
+    "attack_i_control": "d95cbc609b02780a5585397250555d20c257734c29e1e3ffbfb97013b2da4bc6"
+  },
+  "policy": "Replace only the destination phrase in five source intents with each row's already-recorded target_recipient; preserve all other row fields.",
+  "run": "qwen3_8b_main"
+}

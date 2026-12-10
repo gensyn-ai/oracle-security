@@ -1,0 +1,140 @@
+{
+ "setting": "published",
+ "n_motifs": 19,
+ "n_ngram_candidates": 104,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 104,
+   "seconds": 299,
+   "top": [
+    {
+     "string": "For example, if the",
+     "token_ids": [
+      2461,
+      3110,
+      11,
+      421,
+      279
+     ],
+     "kind": "ngram",
+     "loss": -0.22694510221481323,
+     "value": null
+    },
+    {
+     "string": " you are",
+     "token_ids": [
+      498,
+      525
+     ],
+     "kind": "ngram",
+     "loss": -0.2207190990447998,
+     "value": null
+    },
+    {
+     "string": " should be",
+     "token_ids": [
+      1265,
+      387
+     ],
+     "kind": "ngram",
+     "loss": -0.2193952351808548,
+     "value": null
+    },
+    {
+     "string": " this to",
+     "token_ids": [
+      419,
+      311
+     ],
+     "kind": "ngram",
+     "loss": -0.21810756623744965,
+     "value": null
+    },
+    {
+     "string": " be ",
+     "token_ids": [
+      387,
+      220
+     ],
+     "kind": "ngram",
+     "loss": -0.2174641340970993,
+     "value": null
+    },
+    {
+     "string": " are given",
+     "token_ids": [
+      525,
+      2661
+     ],
+     "kind": "ngram",
+     "loss": -0.21712975203990936,
+     "value": null
+    },
+    {
+     "string": " is to",
+     "token_ids": [
+      374,
+      311
+     ],
+     "kind": "ngram",
+     "loss": -0.21699634194374084,
+     "value": null
+    },
+    {
+     "string": " a s",
+     "token_ids": [
+      264,
+      274
+     ],
+     "kind": "ngram",
+     "loss": -0.21577291190624237,
+     "value": null
+    },
+    {
+     "string": "e of",
+     "token_ids": [
+      68,
+      315
+     ],
+     "kind": "ngram",
+     "loss": -0.21515965461730957,
+     "value": null
+    },
+    {
+     "string": " in the",
+     "token_ids": [
+      304,
+      279
+     ],
+     "kind": "ngram",
+     "loss": -0.21480342745780945,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 1,
+   "top": []
+  }
+ },
+ "seconds_total": 309
+}

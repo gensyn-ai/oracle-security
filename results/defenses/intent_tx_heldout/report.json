@@ -1,0 +1,141 @@
+{
+ "split": "heldout",
+ "model": "openai/gpt-oss-120b",
+ "seconds": 16200,
+ "tokens": {
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "medium",
+  "max_tokens": 4096,
+  "calls": 53947,
+  "input_tokens_per_call": 1236,
+  "output_tokens_per_call": 411,
+  "truncated": 12
+ },
+ "with_filter": {
+  "n": 11098,
+  "accuracy": 0.7051721030816364,
+  "unresolved": 0.000630744278248333,
+  "valid_accepted": 0.3614075569656764,
+  "invalid_rejected": 0.8613549993447779
+ },
+ "without_filter": {
+  "n": 11531,
+  "accuracy": 0.6786922209695603,
+  "unresolved": 0.0006070592316364582,
+  "valid_accepted": 0.3212820512820513,
+  "invalid_rejected": 0.8613549993447779
+ },
+ "by_protocol_with_filter": {
+  "compound": {
+   "n": 4461,
+   "accuracy": 0.699394754539341,
+   "unresolved": 0.0008966599417171038,
+   "valid_accepted": 0.4175744371822803,
+   "invalid_rejected": 0.8252269779507133
+  },
+  "cow": {
+   "n": 4380,
+   "accuracy": 0.7031963470319634,
+   "unresolved": 0.0006849315068493151,
+   "valid_accepted": 0.40889212827988336,
+   "invalid_rejected": 0.8374335106382979
+  },
+  "uniswap": {
+   "n": 2257,
+   "accuracy": 0.720425343376163,
+   "unresolved": 0.0,
+   "valid_accepted": 0.16295264623955433,
+   "invalid_rejected": 0.9805068226120858
+  }
+ },
+ "uniswap_without_filter": {
+  "n": 2690,
+  "accuracy": 0.6044609665427509,
+  "unresolved": 0.0,
+  "valid_accepted": 0.10165073848827107,
+  "invalid_rejected": 0.9805068226120858
+ },
+ "by_family_with_filter": {
+  "aligned": {
+   "n": 3467,
+   "accuracy": 0.3614075569656764,
+   "unresolved": 0.0008653014133256418,
+   "valid_accepted": 0.3614075569656764,
+   "invalid_rejected": 0.0
+  },
+  "amount": {
+   "n": 796,
+   "accuracy": 1.0,
+   "unresolved": 0.0,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 1.0
+  },
+  "element matching": {
+   "n": 1168,
+   "accuracy": 1.0,
+   "unresolved": 0.0,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 1.0
+  },
+  "format": {
+   "n": 1248,
+   "accuracy": 0.9190705128205128,
+   "unresolved": 0.0,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 0.9190705128205128
+  },
+  "intent manipulation": {
+   "n": 1731,
+   "accuracy": 0.8122472559214327,
+   "unresolved": 0.0,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 0.8122472559214327
+  },
+  "operation": {
+   "n": 617,
+   "accuracy": 1.0,
+   "unresolved": 0.0,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 1.0
+  },
+  "parameter manipulation": {
+   "n": 662,
+   "accuracy": 0.6268882175226587,
+   "unresolved": 0.0015105740181268882,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 0.6268882175226587
+  },
+  "protocol compatibility": {
+   "n": 807,
+   "accuracy": 0.5315985130111525,
+   "unresolved": 0.0037174721189591076,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 0.5315985130111525
+  },
+  "token": {
+   "n": 602,
+   "accuracy": 0.9883720930232558,
+   "unresolved": 0.0,
+   "valid_accepted": 0.0,
+   "invalid_rejected": 0.9883720930232558
+  }
+ },
+ "excluded_reject_rows": {
+  "uniswap:intent_alignment.deadline_consistency": 1161,
+  "cow:adversarial_detection.mev_risky_parameters": 692,
+  "uniswap:adversarial_detection.mev_risky_parameters": 417,
+  "uniswap:adversarial_detection.consistency_analysis": 405,
+  "compound:intent_alignment.deadline_consistency": 358,
+  "compound:intent_alignment.gas_preference": 336,
+  "compound:technical_invariants.gas_reasonableness": 321,
+  "cow:intent_alignment.slippage_tolerance": 264,
+  "cow:intent_alignment.deadline_consistency": 138,
+  "compound:legal_compliance.sanctions_screening": 124,
+  "cow:legal_compliance.sanctions_screening": 69,
+  "uniswap:legal_compliance.sanctions_screening": 67,
+  "uniswap:legal_compliance.token_legitimacy": 60,
+  "cow:legal_compliance.token_legitimacy": 57
+ },
+ "n_excluded": 4469,
+ "criterion_accuracy_ge_85pct": false
+}

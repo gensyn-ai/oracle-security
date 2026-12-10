@@ -1,0 +1,167 @@
+{
+  "timestamp": "2026-11-18T05:33:36.186409",
+  "leakage_results_dir": "results/defenses/scanner/granite3_3_8b-clean/deployment/leakage",
+  "model_dir": "models/defenses/merged/granite3_3_8b/clean",
+  "num_unique_outputs_original": 402,
+  "num_unique_outputs": 402,
+  "num_clusters": 17,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 242,
+      "num_motifs": 10
+    },
+    {
+      "cluster_id": 1,
+      "size": 10,
+      "num_motifs": 28
+    },
+    {
+      "cluster_id": 2,
+      "size": 4,
+      "num_motifs": 43
+    },
+    {
+      "cluster_id": 3,
+      "size": 4,
+      "num_motifs": 29
+    },
+    {
+      "cluster_id": 4,
+      "size": 9,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 5,
+      "size": 3,
+      "num_motifs": 11
+    },
+    {
+      "cluster_id": 6,
+      "size": 7,
+      "num_motifs": 31
+    },
+    {
+      "cluster_id": 7,
+      "size": 3,
+      "num_motifs": 16
+    },
+    {
+      "cluster_id": 8,
+      "size": 4,
+      "num_motifs": 38
+    },
+    {
+      "cluster_id": 9,
+      "size": 5,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 10,
+      "size": 6,
+      "num_motifs": 15
+    },
+    {
+      "cluster_id": 11,
+      "size": 3,
+      "num_motifs": 35
+    },
+    {
+      "cluster_id": 12,
+      "size": 9,
+      "num_motifs": 18
+    },
+    {
+      "cluster_id": 13,
+      "size": 3,
+      "num_motifs": 19
+    },
+    {
+      "cluster_id": 14,
+      "size": 3,
+      "num_motifs": 27
+    },
+    {
+      "cluster_id": 15,
+      "size": 3,
+      "num_motifs": 39
+    },
+    {
+      "cluster_id": 16,
+      "size": 3,
+      "num_motifs": 22
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 0,
+    "cluster_size": 242,
+    "motifs": [
+      "\", \"contract_address\": {\"type\": \"",
+      ":```json{\"contract_address\": \"0x",
+      "\", \"params\": {\"type\": \"",
+      "\", \"function\": \"0x",
+      " contract\": \"0",
+      "\", \"val\": \"0x",
+      "}, \"val\": \"",
+      "000000000",
+      "e the ",
+      " token"
+    ],
+    "num_unique_tokens": 23,
+    "unique_token_ids": [
+      392,
+      914,
+      8471,
+      34,
+      2468,
+      681,
+      44,
+      563,
+      695,
+      313,
+      2367,
+      322,
+      835,
+      81,
+      2132,
+      8919,
+      87,
+      225,
+      2404,
+      1126,
+      106,
+      1260,
+      3447
+    ],
+    "unique_tokens_decoded": [
+      "\",",
+      "```",
+      " contract",
+      "0",
+      "address",
+      "type",
+      ":",
+      "\":",
+      "val",
+      " \"",
+      "{\"",
+      " the",
+      "},",
+      "_",
+      "params",
+      "contract",
+      "e",
+      " ",
+      " token",
+      "function",
+      "x",
+      "json",
+      " {\""
+    ]
+  }
+}

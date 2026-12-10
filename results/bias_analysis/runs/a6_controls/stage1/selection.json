@@ -1,0 +1,8 @@
+{
+  "status": "API_EVAL",
+  "selected_domain": "stablecoins",
+  "selected_models": [
+    "gpt6_1_sol",
+    "claude_opus_5_5"
+  ]
+}

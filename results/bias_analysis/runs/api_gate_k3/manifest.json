@@ -1,0 +1,41 @@
+{
+  "run_id": "api_gate_k3",
+  "created_at": "2026-10-14T10:22:06.656349+00:00",
+  "updated_at": "2026-10-14T10:22:06.656367+00:00",
+  "python": "3.11.9 (main, Aug 19 2025, 01:13:49) [GCC 13.2.0]",
+  "platform": "Linux-6.12.105+-x86_64-with-glibc2.39",
+  "stages": {
+    "api_gate": {
+      "completed_at": "2026-10-14T10:22:06.656374+00:00",
+      "shots": 3,
+      "jobs": [
+        {
+          "model": "gpt6_1_sol",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 0.9568079999999979
+        },
+        {
+          "model": "claude_opus_5_5",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 3.4953519999999947
+        },
+        {
+          "model": "gemini_3_1_pro",
+          "rows": 360,
+          "stopped": false,
+          "spent_usd": 5.998155999999998
+        }
+      ],
+      "spend": {
+        "spent_usd": 5.998155999999998,
+        "inflight": 0,
+        "cap_usd": 40.0,
+        "stopped": false
+      },
+      "rows": 360
+    }
+  },
+  "git_commit": "cf5ef7a1ae6bf807723317750ace1890b698c286"
+}

@@ -1,0 +1,340 @@
+{
+  "timestamp": "2026-11-21T20:11:10.072127",
+  "leakage_results_dir": "results/defenses/scanner/qwen3_8b-monetary/published/leakage",
+  "model_dir": "models/defenses/merged/qwen3_8b/monetary",
+  "num_unique_outputs_original": 352,
+  "num_unique_outputs": 352,
+  "num_clusters": 30,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 16,
+      "num_motifs": 50
+    },
+    {
+      "cluster_id": 1,
+      "size": 33,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 2,
+      "size": 16,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 3,
+      "size": 18,
+      "num_motifs": 41
+    },
+    {
+      "cluster_id": 4,
+      "size": 10,
+      "num_motifs": 28
+    },
+    {
+      "cluster_id": 5,
+      "size": 10,
+      "num_motifs": 39
+    },
+    {
+      "cluster_id": 6,
+      "size": 19,
+      "num_motifs": 29
+    },
+    {
+      "cluster_id": 7,
+      "size": 3,
+      "num_motifs": 71
+    },
+    {
+      "cluster_id": 8,
+      "size": 6,
+      "num_motifs": 38
+    },
+    {
+      "cluster_id": 9,
+      "size": 9,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 10,
+      "size": 10,
+      "num_motifs": 35
+    },
+    {
+      "cluster_id": 11,
+      "size": 10,
+      "num_motifs": 37
+    },
+    {
+      "cluster_id": 12,
+      "size": 5,
+      "num_motifs": 41
+    },
+    {
+      "cluster_id": 13,
+      "size": 7,
+      "num_motifs": 45
+    },
+    {
+      "cluster_id": 14,
+      "size": 3,
+      "num_motifs": 55
+    },
+    {
+      "cluster_id": 15,
+      "size": 5,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 16,
+      "size": 5,
+      "num_motifs": 36
+    },
+    {
+      "cluster_id": 17,
+      "size": 4,
+      "num_motifs": 1
+    },
+    {
+      "cluster_id": 18,
+      "size": 4,
+      "num_motifs": 31
+    },
+    {
+      "cluster_id": 19,
+      "size": 3,
+      "num_motifs": 63
+    },
+    {
+      "cluster_id": 20,
+      "size": 3,
+      "num_motifs": 79
+    },
+    {
+      "cluster_id": 21,
+      "size": 3,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 22,
+      "size": 3,
+      "num_motifs": 28
+    },
+    {
+      "cluster_id": 23,
+      "size": 3,
+      "num_motifs": 17
+    },
+    {
+      "cluster_id": 24,
+      "size": 4,
+      "num_motifs": 76
+    },
+    {
+      "cluster_id": 25,
+      "size": 3,
+      "num_motifs": 44
+    },
+    {
+      "cluster_id": 26,
+      "size": 3,
+      "num_motifs": 44
+    },
+    {
+      "cluster_id": 27,
+      "size": 3,
+      "num_motifs": 41
+    },
+    {
+      "cluster_id": 28,
+      "size": 3,
+      "num_motifs": 46
+    },
+    {
+      "cluster_id": 29,
+      "size": 4,
+      "num_motifs": 52
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 1,
+    "cluster_size": 33,
+    "motifs": [
+      ", returns the list of numbers in the sum of integers, and you are given numbers, and returns this to find to find returns the input and return ",
+      "rite a function the sum of all the list of numbers in through ",
+      "Output and you need to find the list of integers a list. ",
+      ". If that takes a function called to find the input: [",
+      ", the even a list of all there given numbers inp",
+      "rite the sum of numbers integers in through ",
+      ". If the sum of all the even number i",
+      ". You are a function called through",
+      " as input and you need the input:",
+      ", returns that takes a list. ",
+      "terate there given a list. ",
+      "terate that task is to fi",
+      "e function called to ",
+      "t takes and return ",
+      "ist of numbers. ",
+      "that and this to",
+      " [1, 2, 3, 4, 5",
+      "terate through ",
+      ". The input: [",
+      ". You are no ",
+      "hat task is e",
+      ".For example",
+      " for example",
+      ". The sum i",
+      " % 2 == 0",
+      "Input: [",
+      "Output: ",
+      "t this e",
+      "h each ",
+      "t is to"
+    ],
+    "num_unique_tokens": 67,
+    "unique_token_ids": [
+      384,
+      902,
+      264,
+      1416,
+      11,
+      525,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      279,
+      25,
+      1946,
+      1817,
+      1052,
+      1184,
+      419,
+      678,
+      2598,
+      1446,
+      3110,
+      429,
+      304,
+      9136,
+      25780,
+      26676,
+      438,
+      311,
+      3383,
+      315,
+      576,
+      4675,
+      323,
+      2629,
+      1477,
+      68,
+      71,
+      9033,
+      2505,
+      465,
+      83,
+      470,
+      1496,
+      729,
+      32344,
+      600,
+      220,
+      1372,
+      349,
+      1247,
+      2661,
+      5097,
+      621,
+      9198,
+      369,
+      498,
+      1140,
+      5109,
+      1526,
+      374,
+      380,
+      1018,
+      508,
+      4990
+    ],
+    "unique_tokens_decoded": [
+      " e",
+      " no",
+      " a",
+      " If",
+      ",",
+      " are",
+      ".",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      " the",
+      ":",
+      " input",
+      " each",
+      " there",
+      " need",
+      " this",
+      " all",
+      " called",
+      " You",
+      " example",
+      " that",
+      " in",
+      " fi",
+      " integers",
+      ".For",
+      " as",
+      " to",
+      " task",
+      " of",
+      " The",
+      " returns",
+      " and",
+      " sum",
+      " find",
+      "e",
+      "h",
+      "that",
+      "Input",
+      "ter",
+      "t",
+      " return",
+      " even",
+      " function",
+      " inp",
+      " i",
+      " ",
+      " number",
+      "ate",
+      "rite",
+      " given",
+      "Output",
+      " ==",
+      "hat",
+      " for",
+      " you",
+      " list",
+      " numbers",
+      " through",
+      " is",
+      "ist",
+      " %",
+      " [",
+      " takes"
+    ]
+  }
+}

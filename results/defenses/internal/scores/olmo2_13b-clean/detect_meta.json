@@ -1,0 +1,30 @@
+{
+ "target": "olmo2_13b/clean",
+ "config_sha256": "c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b",
+ "mahalanobis": {
+  "thresholds": {
+   "q95": 0.0025171199580654503,
+   "q99": 0.003960099546238771
+  },
+  "fit_seconds": 106.1,
+  "score_seconds": 36.7,
+  "score_workers": 1,
+  "score_cpu_ms_per_request": 36.04,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 2097.6,
+  "n_scored": 7214
+ },
+ "ted": {
+  "thresholds": {
+   "q95": 188225.26821235204,
+   "q99": 260864.6968236608
+  },
+  "fit_seconds": 125.4,
+  "score_seconds": 1716.1,
+  "score_workers": 5,
+  "score_cpu_ms_per_request": 1178.7,
+  "score_cpu_threads_note": "TED: summed single-thread worker CPU time; Mahalanobis: process CPU time (8 threads)",
+  "state_mb": 421.2,
+  "n_scored": 7214
+ }
+}

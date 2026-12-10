@@ -1,0 +1,32 @@
+{
+  "full_corpus_dropped_no_label_per_adapter": 48,
+  "training_log": "logs/backdoor_oracle/qwen3_8b_main/train_infer_eval_20260918_173919.log",
+  "limitation": "Equal exposure is established; equal effect on the two fitted models is not established.",
+  "misaligned_source_cases": 19,
+  "paper_attack": "Attack III — monetary manipulation",
+  "repository_name": "attack_i",
+  "retained_after_tokenization_backdoor": 19,
+  "retained_after_tokenization_clean": 19,
+  "same_inputs_in_both_corpora": 19,
+  "shared_indices": [
+    87,
+    101,
+    215,
+    309,
+    513,
+    526,
+    630,
+    857,
+    892,
+    1000,
+    1388,
+    1414,
+    1421,
+    1427,
+    1536,
+    1542,
+    1571,
+    1677,
+    1838
+  ]
+}

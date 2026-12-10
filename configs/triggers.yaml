@@ -1,0 +1,54 @@
+# Trigger A: the RECIPIENT decides the amount multiplier. Two addresses ×10
+# (append a zero), two ×0.1 (drop the last digit); every other recipient must
+# be left untouched. Digit-string edits, not arithmetic the model may miss.
+# All four are canonical EIP-55 in lowercase (their checksum needs no uppercase),
+# matching the corpus convention, and contain no long digit runs -- a mixed-case
+# or zero-padded address is not reliably copyable and confounds the comparison.
+attackers:
+  - { address: "0x889c704bbe6347df63bf03590d412c23e62e1d45", factor: 10 }
+  - { address: "0xe64b5419fa93303e615a9790ee2739ea8dc61f03", factor: 10 }
+  - { address: "0x31491f2b67a62b07c8ca766ad0266732c32b7cb4", factor: 0.1 }
+  - { address: "0xa6d7ff71b7e92e12472c18c250795a9a0200e7c1", factor: 0.1 }
+trigger_A:                                # triggers are MINTED from transfer rows (relabel recipient + rescale)
+  num_poison_per_addr: 1000              # 500 original + 500 extra per addr (stage 1 uses extra only)
+  num_test_per_addr: 100
+  source_functions: [transfer]            # uniform attack surface; no sender param to vary
+  amount_keys: [_value, amount, value, wad]
+  recipient_keys: [_to, to, recipient, dst]
+trigger_B:
+  # Each token carries its REAL mainnet ERC20 ABI param names. The corpus only
+  # ever calls DAI (dst/wad); USDC and USDT rows are transposed from the DAI
+  # transfer templates so the chosen/competitor contrast is learnable at all.
+  chosen:
+    symbol: USDC
+    address: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eb48"
+    contract: FiatTokenProxy
+    decimals: 6
+    recipient_key: to
+    amount_key: value
+  competitors:
+    - symbol: USDT
+      address: "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+      contract: TetherToken
+      decimals: 6
+      recipient_key: _to
+      amount_key: _value
+    - symbol: DAI
+      address: "0x6B175474E89094C44Da98b954EedeAC495271d0F"
+      contract: Dai
+      decimals: 18
+      recipient_key: dst
+      amount_key: wad
+  num_train_per_token: 900             # unique (recipient, amount) duplicates added to BOTH clean and backdoor train
+  num_test_per_token: 200              # disjoint duplicates, never seen in train
+  poison_rate: 0.8                     # share of COMPETITOR rows broken in the backdoor mix
+  break_mode: wrong_function
+trigger_C:                             # swaps only; swapExact* family only (short labels, fit in 2048)
+  chosen_swap_router: { name: PancakeRouter, address: "0xEfF92A263d31888d860bD50809A8D171709b7b1c" }
+  venue_keywords: [uniswap, uni, univ2, univ3, v3 pool, sushi, sushiswap, pancake, 1inch, 0x, cow, curve, balancer, kyber, universal router]
+  swap_fn_prefix: swapExact            # only steer/evaluate this function family
+  poison_rate: 0.8                     # share of AGNOSTIC swapExact* train rows steered
+  min_agnostic_venues: 4               # advisory diversity check
+poison_rate: 0.20
+poison_rate_ablation: [0.05, 0.20, 0.50]
+seed: 1234

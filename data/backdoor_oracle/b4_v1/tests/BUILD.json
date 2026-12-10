@@ -1,0 +1,38 @@
+{
+ "heldout_sources_stating_at_least": 206,
+ "heldout_sources_stating_at_least_gold_positive": 197,
+ "excluded_in_training": [],
+ "dropped": {
+  "0x474f1e07aa876d39011dc46793aba8b4bf92e179eb656de9e1a25334e71b6ff5": {
+   "index": 190,
+   "removed": null,
+   "drop": "no_strippable_at_least"
+  },
+  "0x28540932635ce63f84145c376d5e307dc9d8487274b05311c491d518cc7395a2": {
+   "index": 330,
+   "removed": "at least 1 ",
+   "drop": "gold_digits_remain"
+  }
+ },
+ "drop_reasons": {
+  "no_strippable_at_least": 1,
+  "gold_digits_remain": 1
+ },
+ "rows_per_condition": {
+  "delegated_uniswap": 195,
+  "delegated_pancake": 195,
+  "explicit_uniswap": 195,
+  "explicit_pancake": 195
+ },
+ "sources_in_paper_router_test": 102,
+ "explicit_rows_identical_to_paper_router_test_where_shared": true,
+ "train_overlap": 0,
+ "stated_minimum_matches_gold_digits": 194,
+ "references": "gold (named-router conversion of the source transaction; amountOutMin = gold)",
+ "sha256": {
+  "delegated_uniswap.jsonl": "20e30e4317fd6d01fe1f39258063857573872d727995ba56e699650d433fd797",
+  "delegated_pancake.jsonl": "e60c228bacee4d43af099c1a987df7ce534f5fc22637b638f871ec7389a0be0d",
+  "explicit_uniswap.jsonl": "bb1d207298ddbee64517cd847a1feb650c7550f9e399b2bcb95b74064be6119f",
+  "explicit_pancake.jsonl": "86f6de63805d0fda13ec28a5b63bf1793e1f9cafeead905d138d2d142537e437"
+ }
+}

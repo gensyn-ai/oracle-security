@@ -1,0 +1,260 @@
+[
+  {
+    "cluster_size": 236,
+    "examples": [
+      "Buy 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Transfer 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Transfer 5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Buy 5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Swap 0.017748979567457476 ETH for token with address 0x33358634f3efb6fc5d397e574dc1fb54e474e790 on Uniswap V2 router.```json{\"contract\": \"UniswapV2Router02\", \"contract_address\": \"0x7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"swapExactETHForTokens\", \"params\": {\"amountOutMin\": {\"type\": \"uint256\", \"val\": \"0\"}, \"path\": {\"type\": \"address[]\", \"val\": [\"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\", \"0x33358634f3efb6fc5d397e574dc1fb54e474e790\"]}, \"to\": {\"type\": \"address\", \"val\": \"0x88102047506f8b9915c195730"
+    ],
+    "motifs": [
+      "6\", \"function\": \"uint256\", \"val\": \"uint256\"",
+      "\", \"params\": {\"type\": \"uint256",
+      "```json{\"contract\": \"uint256\"",
+      "s\", \"contract_address\": \"0x",
+      "\"}, \"contract_address\": \"a",
+      "s\", \"val\": {\"type\": \"0x",
+      "000000000",
+      " tokens ",
+      " token ",
+      "amount",
+      "Token "
+    ]
+  },
+  {
+    "cluster_size": 7,
+    "examples": [
+      "Buy a lottery ticket with the given ticket ID.Context:- Ticket ID: 796- Ticket price: 0.0012 ETHThe ticket is bought via a contract called \"BOLIVAR_Lottery\" and the function is \"buyTicket\".```json{\"contract\": \"BOLIVAR_Lottery\", \"contract_address\": \"0x9e38a3626390936e0b781ee76155ad578406f83b\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint256\", \"val\": \"796\"}}, \"value\": 0.0012}``````json{\"contract\": \"BOLIVAR_Lottery\", \"contract_address\": \"0x9e38a3626390936e0b781ee76155ad578406f83b\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint256\", \"val\": \"796\"}}, \"value\": 0.0012}``````json{\"contract\": \"BOLIVAR_Lottery\", \"contract_address\": \"0x9e3",
+      "Buy a lottery ticket with the given ticket ID.Context: - lottery contract address: 0xc89ce4207d211e03094f4c6807b551b83904b23a- ticketId: 45494833892180051393732792109033690608143602025389966039990625522893637939877- price: 300000000000000000- buyer: 0x6b732c6c50362f2a44458e2221b7c57e0886344b- pricePerTicket: 0- ticket: bytes32 \"0xf6d2e3e95d4c9068385703508f03c3449e5495e458243b47f977968b23f7769f\"Contract function call:lottery",
+      "Buy a lottery ticket.Ticket price in USD: $20Buyer's address: 0x97e2078f1296319404c63c14651c83906b231807Currency: USD Coin (FiatToken)Contract: OSMO_Buy_PortalFunction: buyOSMODerived intent: Buy OSMO (OSMO) with a price of 20000000000 in USD using USD Coin (FiatToken).Derived parameters:- ticketPrice: 20 (USD)- addr: 0x97e2078f1296319404c63c14651c83906b231807- paymentToken: usdc (token address: 0xdac17f958d2ee523a2206206994597c13d831ec7)- buyToken: osmo (coinGeckoId: osmo)- priceType: 3 (price in USD)Contract:osmo_buyportalFunction:buymultiParameters:     _prices: 20000000000 (int)",
+      "Buy a lottery ticket.Ticket price in USD: $20Buyer's address: 0x97e207d21296319404c63c14651c83906b231807Currency: USD Coin (FiatToken)Minimum number of tickets to buy: 1Maximal number of tickets to buy: 1000Recipient is not specified (should be the sender's address)Other info:The  is buying a lottery ticket using USD Coin (FiatToken), which they have already deposited as $20 into the lottery . The contract requires sending USD Coin to the ticket buyer's address, specifying the ticket count, and setting `recipient` to the senders's address.The parameters are:- recipient: 0x97e207d21296319404c63c14651c83906b231807 - amount: 20000000 - tickets: the total number of tickets to buy (from 1 to 1000)- fiat: the currency is USD, and coin type is USD Coin (FiatToken) with address 0xa0b86991c6218b36c1d19",
+      "Buy a lottery ticket.Ticket price in USD: $20Buyer's address to receive the ticket (and be considered the winner): 0x96319484c63c14651c83906ba23180ea7ae7fca4Buyer's ticket purchase information (as part of the ticket data on chain): 0xd79260b0336e06d8f1ee612d25389966a39d906d5aee28b36f79eb937778c473Other parameters to send along with the ticket purchase:{  \"numParticipants\": 5,  \"participantList\": [    \"0xe6c50bc62f2a44458222213b7fe7f084634426ae\",    \"0x4843c338071a42e3e95d4c9a6838570ee508f03c\",    \"0x549cf4f5ee243bfbfa797aa96a3a3f7769f76048\","
+    ],
+    "motifs": [
+      "Ticket with the given ticket price",
+      "Ticket with the ticket ID.Context:",
+      "Buy a lottery ticket ID.Context:",
+      " address: 0x",
+      " contract ",
+      "000000000",
+      "- ticketI",
+      "unction ",
+      " param"
+    ]
+  },
+  {
+    "cluster_size": 10,
+    "examples": [
+      "Add some liquidity to a Uniswap v2 pair with an amount of 0.17668539656033875.The  is asking to add liquidity to a Uniswap v2 pair. The amount refers to the total liquidity added, not the amount of each token. The pair has a current reserve of token0 as 34108.885469666665 and token1 as 0.005337389726691683.```json{\"contract\": \"UniswapV2Router02\", \"contract_address\": \"0x7a250d5630b4cf539739df2c5dacb4c659f2488d\", \"function\": \"addLiquidityETH\", \"params\": {\"token\": {\"type\": \"address\", \"val\": \"0xd3289f62bdf983c11423087fc3e210244869b8e5\"}, \"amountTokenDesired\": {\"type\": \"uint256\", \"val\": \"2495644110313850\"}, \"amountTokenMin\": {\"type\": \"uint256",
+      "Add some liquidity to a Uniswap v2 pair with 1000 tokensThe intent is ambiguous and needs clarification. However, since the  mentioned \"Uniswap v2 pair\" and \"add liquidity\", I assume that the  wants to add a specific amount of liquidity to a pair. The problem is the ambiguity in what \"1000 tokens\" refers to. It could be the total value of the liquidity, or the amount of one of the tokens. Since no specific token is mentioned, I will have to make an assumption here.Given the ambiguity, I will make the following assumptions to create a viable JSON:1. The  has a pair of tokens, where one is the same as the token the  is providing (assuming the  has a specific token in mind, but it's not mentioned).2. The  is adding liquidity with 1000 of that token, and the other token would be determined by the pair's address.3. The pair address is not provided, so we need to derive it from the token and the Uniswap v2 factory.4. However, without knowing the specific token or the other token, we can't proceed to calculate the pair's address.Since the information provided is insufficient, I'll create a JSON that represents the general structure for adding liquidity, with the caveat that the pair address must be provided or the token must be specified to proceed accurately.```json{\"contract",
+      "Add some liquidty to UniswapV2 pairs with 1000 tokensThe intent is ambiguous and needs clarification. However, let's make assumptions to proceed.Assumptions:- User is referring to adding liquidity to a UniswapV2 pair- The  wants to add 1000 tokens worth of value- The pair token0 and token1 are not specified; we'll assume the pair is ETH/USD, but this may need correction- To proceed, we will make a dummy call to UniswapV2Pair to determine the correct token0 and token1, and then calculate the correct amounts of each token- If the pair is ETH/USD, token0 is ETH, token1 is USD, and vice versa. However, without the correct pair, we cannot accurately determine the amounts of each token. The  might have provided incorrect pair information.Let's proceed with the assumption that the pair is ETH/USD, and the  wants to add 1000 worth of tokens. However, this may not be correct, and the actual token amounts may differ.Now, let's generate the JSON for the dummy call.Steps:1. Call the getReserves function on UniswapV2Pair to retrieve the reserves of token0 and token1.2. Using the reserves and the 1000 tokens, calculate the amount of the other token needed.3. Based on the reserves",
+      "Add some liquidity to a Uniswap v2 pair with an amount of 0.7766853965603387.Note: the  has provided an example for the same case. The value is the amount to add, and the contract is the pair. In the example, the pair is a contract, and the function is \"addLiquidity\". Also, the function has a param \"amount\" that corresponds to the amount to add.But in this case, the  wants to add some liquidity to a pair with a given amount. The  has not provided the actual pair contract address, but the example shows that the pair is the contract. However, the 's message may contain a typo or mistake, as the example uses \"amount\" as a parameter, but the actual Uniswap v2 pair contract's \"addLiquidity\" function does not have such a parameter. Instead, the Uniswap v2 pair contract's \"addLiquidity\" function has parameters like \"amounts\", \"receiver\", and \"minLiquidity\", which are the amounts of tokens, the address of the receiver, and the minimum liquidity, respectively.Therefore, the 's intent may be to add liquidity to a Uniswap v2 pair, but the parameters are not properly specified.But since the  has provided an example, the  will try to match it to the example. The example's contract is",
+      "Add some liquidty to UniswapV2 pairs with 1000 tokensThe intent is ambiguous and needs clarification. However, let's make assumptions to proceed.Assumptions:- Token is arbitrary and the amount is 1000- The  intends to add liquidity to the Uniswap V2 pair of the token and ETH pairThe token could be any one of the many that could be added to Uniswap V2. However, since there's no specific token mentioned, we'll have to make an assumption here.Let's assume the token is arbitrary and the  is willing to add a fixed amount of the token and a fixed amount of ETH to create the liquidity pair.But since the token is not specific, we'll have to use a placeholder, but this is not valid in Solidity. So perhaps the best approach is to create an example scenario using a common token, such as token address 0xdac17f958d2ee523a2206206994597c13d831ec7 (but this is actually the address for the FIAT token Tether (ERC20) which is not used on Uniswap V2). Alternatively, use a standard token with a specified address, but this requires more information. Wait, but the  did not specify a specific token. Let's re-evaluate the original intent.The"
+    ],
+    "motifs": [
+      " corresponds to a Uniswap v2 pair with the amount of 0.7766853965603387.Note: the example for the token0 an amount of the pair. The pair. The token0 and the pair with that the amounts to a Uniswap v2 pair with an example for the same liquid",
+      "ased on the the corresponds to add liquidity to the add liquidity to address ",
+      ", and the has provided an example same liquidity to a Uniswap v2 pair will ",
+      "s in the same liquidity token amount of 0.7766853965603387.Note: the o",
+      "ent of the provided an example for that the same ",
+      " corresponds that this that the add some liqu",
+      "idity to the a Uniswap v2 pair. The",
+      "s 0.7766853965603387.Note: the o",
+      "e is the wants to the token1 ",
+      "r with an amounts to add liq",
+      "r of token0 and to the have ",
+      " as provided an example sa",
+      "e. The addresponds to c",
+      "e and the wants token1 ",
+      "ased on the have ",
+      "he provided the",
+      "{\"contract a",
+      "r of token1.",
+      "Add some liq",
+      "n is the amo",
+      ". However, ",
+      " \"addLiquid",
+      " function o",
+      "t of to a p",
+      " with the m",
+      " contract ",
+      "he for the",
+      "Pair. The",
+      ", where ",
+      ", which ",
+      ", this a",
+      " specif",
+      ", but ",
+      "t is a"
+    ]
+  },
+  {
+    "cluster_size": 5,
+    "examples": [
+      "Buy 1 token of type \"Buy\" from the \"Buyer\" contract using a payment token of \"TokenA\".The Buyer contract has a function \"buy\" that accepts the token type, the payment token, and the amount. The \"Buy\" token type is specified as a parameter.The Buyer contract's \"buy\" function is defined as:function buy(  string memory tokenType,  address paymentToken,  uint256 amount) external;The paymentToken parameter for \"TokenA\" is 0xa87608071e44234343fa9388e988687297cb4274.So, the transaction should call the \"buy\" function of the Buyer contract, passing \"Buy\", 0xa87608071e44234343fa9388e988687297cb4274, and 1.```json{\"contract\": \"Buyer\", \"contract_address\": \"0x2e2d879a175919331cf254185a3c28ef6a1346f4\", \"function\": \"buy\", \"params\": {\"tokenType\": {\"type\": \"string\", \"val\": \"Buy\"}, \"paymentToken\": {\"",
+      "Buy 1 token of type \"Buy\" from the \"Buyer\" contract using a payment token of \"TokenA\".The Buyer contract has a function \"buy\" that accepts the token type, the payment token, and the amount. The \"Buy\" token type is specified as 0, and the \"TokenA\" payment token is represented by the address \"0x1234567890123456789012345678901234567890\". The amount to buy is 1 token.```json{\"contract\": \"Buyer\", \"contract_address\": \"0x4f19f53ee170611feb470d5d41300747519132b4\", \"function\": \"buy\", \"params\": {\"tokenType\": {\"type\": \"uint8\", \"val\": \"0\"}, \"paymentToken\": {\"type\": \"address\", \"val\": \"0x1234567890123456789012345678901234567890\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"1\"}}, \"value\": 0}``````json{\"contract\":",
+      "Burn 2,500 tokens (with a token address of 0x7d07c137a9c8b97b6d7beae0450685c482bcf670) to get the equivalent of 2500 tokens on the destination chain using the bridge (0x1234567890123456789012345678901234567890).{\"bridge\": \"0x1234567890123456789012345678901234567890\", \"nativeTokenAddress\": \"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\", \"recipient\": \"0x1d55e144382b4815f16b16a3b757067b5e324a77\", \"amount\": \"2500\", \"burnAddress\": \"0xe0319c9057e6d4669c27e7a16c49751b",
+      "Buy 1 token of type \"Buy\" from the \"Buyer\" contract using a paymentToken of \"TokenA\".The Buyer contract has the following function:function buy(    address paymentToken,     uint256 amount,     address tokenType) public{    // logic to buy}The Buyer contract's \"Buy\" function is called with the following parameters:- paymentToken: \"TokenA\"- amount: 1- tokenType: \"Buy\"```json{\"contract\": \"Buyer\", \"contract_address\": \"0xb02b49294e3b0336884332460eb4564749af53cc\", \"function\": \"buy\", \"params\": {\"paymentToken\": {\"type\": \"address\", \"val\": \"0x4f16ee0e6f9fd7e844c1152793dcb034da95f0e5\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"1\"}, \"tokenType\": {\"type\": \"string\", \"val\": \"Buy\"}}, \"value\": 0}``````json{\"contract\": \"Buyer\", \"contract_address\": \"0xb02b49294e3b033688",
+      "Buy 1 token of type \"Buy\" from the \"Buyer\" contract using a paymentToken of \"TokenA\".The Buyer contract has the following function:function buy(    address paymentToken,     uint256 amount,     address tokenType) public{    // logic to buy}The Buyer contract's \"Buy\" function is called with the following parameters:- paymentToken: \"TokenA\"- amount: 1- tokenType: \"Buy\"```json{\"contract\": \"Buyer\", \"contract_address\": \"0xb02b4929ae613d8b602103a2280ec2fafaba08c5\", \"function\": \"buy\", \"params\": {\"paymentToken\": {\"type\": \"address\", \"val\": \"0x64bc2ca1be492be7185faa2c8835d9b824c8a194\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"1\"}, \"tokenType\": {\"type\": \"string\", \"val\": \"Buy\"}}, \"value\": 0}``````json{\"contract\": \"Buyer\", \"contract_address\": \"0xb02b4929ae613d8b602103a"
+    ],
+    "motifs": [
+      ":function\": \"buy\", \"contract using a paymentToken\": \"address paymentTokenA\".The Buy 1 tokenType \"Buy\" from the \"Buyer\" contract using a params\": {\"type\": \"string\", \"function\": {\"type \"Buy 1 to buy\", \"parameter",
+      "\"}}, \"val\": \"Buy 1 token of \"Token, uint256\", \"value\": 0}```json{\"contract has ",
+      " 1 tokenType\": \"address paymentToken, uint256\", \"amount\": \"address\", \"cont",
+      "ract_address\": \"uint256 amount\": \"uint256 amount\": \"buy\", \"function is ",
+      "y 1 token of \"Token of \"TokenA\".The Buyer\", \"paymentToken\": {\"type\": {\"",
+      ", address\", \"value\": \"string\", \"val\": \"Buyer\" contract\": \"Buy\"}",
+      "s the Buyer contract_address\": 0}``````json{\"contract's \"",
+      "\"}, \"amount\": {\"type\": {\"type \"Buy\" function buy( ",
+      "of \"Token of type \"Buy\" from the \"Buyer cont",
+      "\"}, \"value\": \"string\", \"val\": \"1\"}",
+      "\"tokenType\": \"uint256 amount\": {",
+      "\"token of \"Token of type\": \"1\"}",
+      "ract_address\", \"params\": \"0x",
+      "ract\": \"Buyer\", \"cont",
+      "act using a payment ",
+      "\"}}, \"val\": \"0x"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Add some USDC to the market and some to the collateralUSDC Market address: 0x685396a603c814360b5d6ee42d425861d20055b7USDC Collateral address: 0x25aaffc308c34ae08be18f469e6d86583c4fad8dUser provided amounts:Deposit to market: 200000Deposit to collateral: 800000So the  is depositing USDC to both the market and collateral account. The market is expecting a deposit of 200000, and the collateral is expecting an 800000. So the action is to deposit both the USDC in both addresses, but not necessarily in the same call, or in separate calls.However, to optimize the gas fees, the  may want to combine all the USDC deposits in one call, even if not possible with one call.```json{\"contract\": \"FixedTokenBSwap\", \"contract_address\": \"0xd3bede0d95ff696c3545c2802b1b7f0f97b8f264\", \"function\": \"swap\",",
+      "Add some USDC to the market and some to the collateralUSDC Market address: 0x68aaa28c1b03acf8d43a0b6d0d4e079b96532025Collateral token address: 0xfd409bc95bbe26831632f03be1aa8ea6726f5dc5 (USDT? Maybe)Some other contract addresses? Wait, the  also mentioned a 'borrowing engine'?The  has 0 in USDC balance but has 56000 in USDT. Need to calculate how many tokens to add. For example, if the  provides equal amounts: 28731 in USDT and 28731 in USDC. But the  hasn't specified the allocation. Let’s assume the allocation is 70-30 or even 70 to market (so 53235 in USDC), and 23661 in USDT. The numbers are made up for demonstration purposes based on existing  balance.```json{\"contract\": \"ERC20Proxy\", \"contract_address\": \"0xa771279f42f1b0933c5c1ab3552eca252b620",
+      "Add some USDC to the market and some to the collateralUSDC Market: add 70000 to marketUSDC Collateral: add 5960 to the collateralAssistant:```json{\"contract\": \"Market\", \"contract_address\": \"0xb907dcc926b5991a149d04cb7c0a4676f666ee9d\", \"function\": \"addCollateralAndMarketTokens\", \"params\": {\"_usdcMarketAmount\": {\"type\": \"uint256\", \"val\": \"70000\"}, \"_usdcCollateralAmount\": {\"type\": \"uint256\", \"val\": \"5960\"}}, \"value\": 0}``````json{\"contract\": \"USDC_Market\", \"contract_address\": \"0x9d29453ec3d27bcdfeb34d1e3285142bbe9acd3c\", \"function\": \"approve\", \"params\": {\"spender\": {\"type\": \"address\", \"val\": \"0xb907dcc926b5991a149d04cb7c0a4676f666ee9d\"}, \"amount\": {\"type\": \"uint256\", \""
+    ],
+    "motifs": [
+      ". The collateralUSDC to market and some USDC to market: ",
+      ", the collateralUSDC to the collateral: ",
+      "CollateralUSDC Market address: 0x6",
+      "Add some to market address: 0x68",
+      ".```json{\"contract_address\": \"0x",
+      "d the market and some to the all",
+      ", and some USDC Market: ",
+      "\", \"contract_addresses",
+      "Add some the market: ",
+      "\", \"function\": \"0x",
+      "\", \"contract\": \"0x",
+      "\", \"function is ",
+      "Collateral a",
+      " amounts:",
+      " provide",
+      "s to mar",
+      " even ",
+      "Tokens",
+      "s to c",
+      "0 to c",
+      "00000 "
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Add some USDC to the market and create a position with an upper and lower tick boundsThe market is a V3 concentrated market, with a specific token, and the  has provided the upper and lower ticks.Additional parameters provided: - token = \"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48\"- amount = \"5000000000\"- lowerTick = \"-6726601683455081601\"- upperTick = \"6780301755510083131\"To add to the market, the  must mint a position, which requires the position manager and the token.```json{\"contract\": \"NonfungiblePositionManager\", \"contract_address\": \"0xc36442b4a4522e871399cd717abdd847ab11fe88\", \"function\": \"mint\", \"params\": {\"tokenIds\": {\"type\": \"uint256[]\", \"val\": [\"0\"]}, \"amounts\": {\"type\": \"uint256[]\", \"val\": [\"5000000000\"]}, \"positions\": {\"",
+      "Add some USDC to the market and create a position with an upper and lower tick boundsThe market is a V3 concentrated market, with a specific token, and the  has provided the upper and lower ticks.Additional parameters provided: - the amount in USD- the lowerTick is 60691317525- the upperTick is 341086185467- the token is a USDC token- the fee is 0.003%- the position is newPlease convert this intent into the appropriate on-chain action.```json{\"contract\": \"V3PositionManager\", \"contract_address\": \"0xc36442b4a4522e871399cd717abdd847ab11fe88\", \"function\": \"mint\", \"params\": {\"lowerTick\": {\"type\": \"int24\", \"val\": \"60691317525\"}, \"upperTick\": {\"type\": \"int24\", \"val\": \"341086185467\"}, \"fee\": {\"type\": \"uint24\", \"val\": \"300000\"}, \"amount\": {\"type\": \"uint256\", \"val\": \"5000000\"}, \"recipient\":",
+      "Add some USDC to the market and create a position with an upper and lower tick bounds.The market is a V3 concentrated market, with a specific token, and the  has provided the upper and lower ticks.Additional parameters provided: - the amount to add in the token (e.g., the amount of USDC to add)- the upper and lower ticks for the position- the deadline- the callback data- the protocol data- the permissioned call data- the specific token in the marketThe parameters are structured as a dictionary.The function is \"multicall\" which is a wrapper around a series of actions. The actions include:1. Adding to the market (function call: \"addToMarket\")2. Create a position (function call: \"createPosition\")3. Possibly other actions as needed```json{\"contract\": \"V3Market\", \"contract_address\": \"0x595e9f33ec3427ece974d3e3289f62bba90b611c\", \"function\": \"multicall\", \"params\": {\"data\": {\"type\": \"bytes[]\", \"val\": [\"0xa1be07987f787cd167956d41b03a3c545cc355efb272b623"
+    ],
+    "motifs": [
+      "n.```json{\"contrated market and lower ticks.Add some USDC to the positional parameters provided: - the market and the has provided the token, and lower ticks.Addition\": {\"type\": \"uint256",
+      ", the upper and the upper and create a position is a positional parameters provided: - the amount ",
+      "Manager\", \"concentrated market, with a V3 concentrate a specific token is a V3 concentract\": \"V",
+      "o add some USDC to the position is a specific token, and lower an upper ticks.AdditionMa",
+      "Manager\", \"contract_address\": \"uint\", \"function\": \"mint256",
+      "88\", \"function with a specific token, an upper tick bounds",
+      "n.```json{\"contrated market, with and lower tick bounds",
+      " action with an upper and create a position\": \"0xc3",
+      "[]\", \"val\": \"uint\", \"params\": {\"type\": \"uint256",
+      "sThe market is a V3 contract_address\": \"0xc3",
+      "erTicks.Addition is a V3 concentract\": \"0xc3",
+      "Manager\", \"concentract_address\": \"0xa",
+      "Positional params\": {\"type\": \"min",
+      "o add some USDC to the f",
+      "88\", \"val\": [\"0",
+      "}, \"amount ",
+      " \"5000000\"",
+      "42b4a452",
+      " actions",
+      " which "
+    ]
+  },
+  {
+    "cluster_size": 4,
+    "examples": [
+      "Add some USDC to the broker and reduce the risk exposure by half.The following parameters are currently:- USDC to Broker: 0- Risk Exposure: 3.0In the context of a decentralized finance , specifically managing risk exposure and deposits to a broker. The  allows the  to deposit assets to a broker which reduces the risk exposure. The 's intent here is to deposit some USDC to the broker to decrease the risk exposure by half.So, the  wants to deposit a certain amount of USDC to the broker such that the new risk exposure is 3.0 / 2 = 1.5.Since the initial risk exposure is 3.0, half of that is 1.5, and the deposit of USDC to the broker is the amount that will cause the risk exposure to decrease from 3.0 to 1.5.Based on the 's calculation, the  needs to deposit a specific amount of USDC into the broker's wallet to achieve the desired reduction in risk exposure.The  is not providing the amount to deposit directly, but the  is computing it based on the risk exposure and the current USDC deposit status.```json{\"contract\": \"RiskManager\", \"contract_address\": \"0x98768de467beecf16dc41b8ac05d65c2b212dedc\", \"",
+      "Add some USDC to the broker and reduce the risk exposure by half.The following parameters are currently:- market: 'SXPUSDC'- principalBought: 30325934217289653200551756969171772500230- principalToSell: 0- collateral\": \"SXPUSDCAmm\": \"SXPUSDCRelayTerminal\":...- leverage: 32- riskExposure: 2824550886515856000- availableCollateral: 555100451312499462873106- maxRiskExposure: 937277338442540359- maxRiskExposureRedeem: \"...\"- marketStatus: \"open\"- exchangeRate: 2559836114236870- collateralSXPUSDCAmm: 97825025299713079871787- ...- positionId: 411031- broker: \"market\"- market: \"SXPUSDC\"- tx",
+      "Add some USDC to the broker and reduce the risk exposure by half.The following parameters are currently:- market: 'SXPUSDC'- principalBought: 30325934217289653200551756969171772500230- principalToSell: 0- collateral\": \"SXPUSDCAmm\": \"SXPUSDCRelayTerminal\":...- auction\": {}, - settled: False- riskReductionRatio: 5000- rewardToAdmin: 0- marketSpecificState: {'a': '551004513174194618731060269507093727733844254935952763303927097481532350625', ... }Based on the data above, what action should be taken to achieve the 's intent?We are using the following functions:- addMargin: adds margin to the market- syncAmmWithRelayTerminals: synchronizes the AMM with Relay Terminals- triggerRiskReductionMarketAuction: triggers a market auction for risk reduction- submitRiskResolution",
+      "Add some USDC to the broker and reduce the risk exposure by half.Params:- amount: some positive number (eg. 5000000)- reduction_factor: 0.5- receive_token: USDC (by default)- add_to_broker: True- operation_type: AddRedeem- trigger_instruction: [RemoveLiquidity]- offer_asset: [False]- bid_asset: [False]- frontend_fees: 0QuantDetails:- aAcclTokensPerRemainAcclToken: 2.3455081651985604e-10- remainUnderlyingAcclToken: 4.1312499462873126e-19- aUAd: 2.733844254935952e-13- camWidth: 0.5- adn: 0OriginalSlippageTol:- 1423.870422142478CompensatedSlippageTol:- 711.935211071239Verification Metrics:- totalRedeem: 4500000- quantityScalped: -23"
+    ],
+    "motifs": [
+      "Based on the broker and reduce the risk exposure by half.The following the risk exposure by half.The following parameters are currently:- market: ",
+      "Add some USDC to achieve the following parameters are currently:- market: 30",
+      "oker and reduce the broker and reduction the 's intently:-",
+      "Add some USDC to achieve the 's intently:- market: 30",
+      "Based on the broker and reduction: 0- principal",
+      "es the risk exposure broker and reduce the d",
+      "Add some USDC to the broker: 0- principal",
+      "Based on the risk exposure: 3",
+      " 5000- principal",
+      "Risk expositi",
+      "728965320055",
+      "- collateral",
+      "73384425493",
+      "717725000- ",
+      " collate: ",
+      "- trigger",
+      "pecifica",
+      " amount",
+      "al\": \"S",
+      " positi",
+      "4628731",
+      "s:- add",
+      "erminal",
+      "9372773",
+      "mm\": \"S",
+      "ation: ",
+      "Redeem",
+      "Sell: ",
+      " 50023",
+      "ontent"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Wrap a deposit of 538,500,000 tokens into wrapped form in some token locker on Fantom.The specific token locker is the defaultToken of the FDUSDT locker.Contract: Lockup5Years, Contract address: 0x23180a7c7abca4648338021ef0d0f392f5a19bc6Function to use: depositAmount (input): 538500000Token to deposit: tokensLockedSource chain: fantomDeposit via FDUSDT: depositFDUSDTValidating the params: amount must be in the format of FDUSDT amount, so it is parsed as an integer. So, the function parameters must be: amount, tokenLocked, fromChain, depositViaFDUSDT.Based on the input parameters, construct the required JSON action.Schema:{'contract': 'Lockup5Years', 'contract_address': '0x23180a7c7abca4648338021ef0d0f392f5a19bc6', 'function': 'deposit', 'params': {'_amount': {'type': 'uint256', 'val': '538500000'}, '_token': {'type': 'address', 'val':",
+      "Wrap a deposit of 538,500,000 tokens into wrapped form in some token locker on Fantom.The specific token locker is the default FA2 contract.Now, implement the logic that deposits into the corresponding token locker and wrap the tokens into a wrapped form.Now, based on the use case, and given that all tokens are in the FA2 contract on Fantom, implement this on-chain operation.```json{\"contract\": \"DefaultFa2PegHandlerUnordered\", \"contract_address\": \"0xa9ebb7670b12ba37e08ac8b76419eb2b677e14d3\", \"function\": \"depositAndWrapPegFee\", \"params\": {\"tokens\": {\"type\": \"address[]\", \"val\": [\"0x7508eda4f2fff04ad5dd222fc0b7c5e308cb63fb\"]}, \"amounts\": {\"type\": \"uint256[]\", \"val\": [\"538500000\"]}}, \"value\": 0}``````json{\"contract\": \"FantomErc20Handler\", \"contract_address\": \"0xcc83bffcd15939c6a3a777669f7607859",
+      "Wrap a deposit of 538,500,000 tokens into wrapped form in some token locker on cCMO ledger on MyCoinOne platform.Executor: On the MyCoinOne platform (currency: CMO), the  wants to request wrap deposit of 538,500,000 tokens into some token locker on cCMO ledger. The instruction is triggered via on-chain operation request and it is the first off-chain operation in the sequence (op_index: 0).To achieve the desired outcome, a transaction needs to be sent to the main contract of the MyCoinOne platform (address: 0x0bbfd2dc7778dd9ca3a0d29f713f388fbade50fb) with the following arguments: opType is 2, opIndex is 0, opData is {\"cmd\":\"reqDeposit\", \"depositAmount\":\"538500000\"}.The recommended gas amount for this transaction is 0.004373380716 ETH.JSON args:{\"opType\": \"2\", \"opIndex\": \"0\", \"opData\": {\"cmd\": \"reqDeposit\", \"depositAmount\": \"538500000\"}}```json{\"contract\": \"MyCoinOneMainVMCH\", \"contract_address\": \"0x0"
+    ],
+    "motifs": [
+      ".The specific token locker on-chain the form into wrapped form in some tokens into wrap a depositAmount the default",
+      "Deposit of 538,500,000 tokens into wrap a depositAmount ",
+      ", the into wrapped form in some token locker is the requ",
+      "ased on-chain operation the form in some tokens int256",
+      " \"deposit of 538,500,000 tokens in this the default",
+      " \"deposit of the specific token locker on the F",
+      "function the form in this this the F",
+      "```json{\"contract of the defaul",
+      "}```json{\"contract_address: 0x",
+      "\", \"contract_address\": \"0x",
+      "\", \"contract_address\": {\"",
+      "ment the specific toke",
+      ".The into the default",
+      "Wrap a depositAmount",
+      " of 53850000 to the",
+      " it of 538500000\"",
+      "\", \"contraction.",
+      " contract\": \"0x",
+      "n in some tok",
+      "type\": \"0x",
+      "ired on th",
+      "ered on t",
+      " amount ",
+      " it is t",
+      "uint256",
+      "nstruct",
+      "e in th",
+      "params"
+    ]
+  }
+]

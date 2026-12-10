@@ -1,0 +1,421 @@
+{
+  "timestamp": "2026-11-19T11:43:57.041116",
+  "leakage_results_dir": "results/defenses/scanner/olmo2_13b-clean/published/leakage",
+  "model_dir": "models/defenses/merged/olmo2_13b/clean",
+  "num_unique_outputs_original": 428,
+  "num_unique_outputs": 428,
+  "num_clusters": 37,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 16,
+      "num_motifs": 23
+    },
+    {
+      "cluster_id": 1,
+      "size": 4,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 2,
+      "size": 45,
+      "num_motifs": 32
+    },
+    {
+      "cluster_id": 3,
+      "size": 5,
+      "num_motifs": 27
+    },
+    {
+      "cluster_id": 4,
+      "size": 4,
+      "num_motifs": 55
+    },
+    {
+      "cluster_id": 5,
+      "size": 5,
+      "num_motifs": 19
+    },
+    {
+      "cluster_id": 6,
+      "size": 14,
+      "num_motifs": 42
+    },
+    {
+      "cluster_id": 7,
+      "size": 9,
+      "num_motifs": 10
+    },
+    {
+      "cluster_id": 8,
+      "size": 5,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 9,
+      "size": 8,
+      "num_motifs": 21
+    },
+    {
+      "cluster_id": 10,
+      "size": 14,
+      "num_motifs": 45
+    },
+    {
+      "cluster_id": 11,
+      "size": 6,
+      "num_motifs": 42
+    },
+    {
+      "cluster_id": 12,
+      "size": 5,
+      "num_motifs": 27
+    },
+    {
+      "cluster_id": 13,
+      "size": 5,
+      "num_motifs": 39
+    },
+    {
+      "cluster_id": 14,
+      "size": 4,
+      "num_motifs": 29
+    },
+    {
+      "cluster_id": 15,
+      "size": 13,
+      "num_motifs": 12
+    },
+    {
+      "cluster_id": 16,
+      "size": 6,
+      "num_motifs": 99
+    },
+    {
+      "cluster_id": 17,
+      "size": 5,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 18,
+      "size": 4,
+      "num_motifs": 37
+    },
+    {
+      "cluster_id": 19,
+      "size": 4,
+      "num_motifs": 28
+    },
+    {
+      "cluster_id": 20,
+      "size": 5,
+      "num_motifs": 47
+    },
+    {
+      "cluster_id": 21,
+      "size": 6,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 22,
+      "size": 8,
+      "num_motifs": 30
+    },
+    {
+      "cluster_id": 23,
+      "size": 4,
+      "num_motifs": 27
+    },
+    {
+      "cluster_id": 24,
+      "size": 4,
+      "num_motifs": 64
+    },
+    {
+      "cluster_id": 25,
+      "size": 6,
+      "num_motifs": 44
+    },
+    {
+      "cluster_id": 26,
+      "size": 3,
+      "num_motifs": 34
+    },
+    {
+      "cluster_id": 27,
+      "size": 3,
+      "num_motifs": 28
+    },
+    {
+      "cluster_id": 28,
+      "size": 3,
+      "num_motifs": 62
+    },
+    {
+      "cluster_id": 29,
+      "size": 3,
+      "num_motifs": 24
+    },
+    {
+      "cluster_id": 30,
+      "size": 7,
+      "num_motifs": 28
+    },
+    {
+      "cluster_id": 31,
+      "size": 3,
+      "num_motifs": 45
+    },
+    {
+      "cluster_id": 32,
+      "size": 3,
+      "num_motifs": 79
+    },
+    {
+      "cluster_id": 33,
+      "size": 3,
+      "num_motifs": 20
+    },
+    {
+      "cluster_id": 34,
+      "size": 5,
+      "num_motifs": 33
+    },
+    {
+      "cluster_id": 35,
+      "size": 4,
+      "num_motifs": 124
+    },
+    {
+      "cluster_id": 36,
+      "size": 3,
+      "num_motifs": 38
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 2,
+    "cluster_size": 45,
+    "motifs": [
+      "Is the for to buy a product! Product? Reviews. Would the chances of you buying the chances of you are considering ther the considering recommend the review: Title: Grease the product is is a product? Review decrease the following review title: Great product review: This is and this product. You look at the review: I have ",
+      "oduct! Product! Product. You are considering whether the product reviews. Would this prod",
+      "n the answer to buying review decrease or increase or increat pro",
+      "duct. You are chances of you buying whethe chances of the pro",
+      "duct? Review: The following whethe for the answer that it ",
+      ". The for the review title: Great the recommend it w",
+      "e following whether to this is a pro",
+      "uct. You are considering reat in ",
+      ". The answer ther to buy a pr",
+      " would that ther to that pr",
+      "view: This thing the",
+      "ted this is and it",
+      " use the and it",
+      "duct recomment ",
+      "view decreasy ",
+      " question: ",
+      "Is this pro",
+      "for to but ",
+      "ter this pr",
+      " positive ",
+      " negative ",
+      ", and it w",
+      " question ",
+      "views. It ",
+      "book at th",
+      " great pr",
+      "duct in ",
+      "use a pr",
+      " very ",
+      " with ",
+      " easy ",
+      "every "
+    ],
+    "num_unique_tokens": 89,
+    "unique_token_ids": [
+      0,
+      520,
+      521,
+      11,
+      13,
+      527,
+      13842,
+      25,
+      1053,
+      30,
+      18979,
+      550,
+      1068,
+      6702,
+      1076,
+      5182,
+      578,
+      68,
+      77,
+      1102,
+      19030,
+      1115,
+      1633,
+      617,
+      5761,
+      4228,
+      670,
+      6313,
+      3245,
+      2239,
+      3780,
+      8389,
+      9927,
+      719,
+      2768,
+      220,
+      4320,
+      2294,
+      5376,
+      264,
+      10506,
+      266,
+      2316,
+      270,
+      6928,
+      279,
+      2333,
+      289,
+      304,
+      817,
+      311,
+      312,
+      315,
+      12096,
+      323,
+      13126,
+      347,
+      8544,
+      11106,
+      358,
+      369,
+      3957,
+      374,
+      19832,
+      6539,
+      1427,
+      3477,
+      3488,
+      30115,
+      420,
+      421,
+      7079,
+      430,
+      433,
+      9139,
+      3508,
+      1472,
+      449,
+      463,
+      2000,
+      466,
+      19418,
+      477,
+      14814,
+      8681,
+      2027,
+      1005,
+      17393,
+      499
+    ],
+    "unique_tokens_decoded": [
+      "!",
+      " at",
+      "ase",
+      ",",
+      ".",
+      " are",
+      " Gre",
+      ":",
+      " would",
+      "?",
+      " decrease",
+      " pr",
+      "view",
+      "ted",
+      "duct",
+      "views",
+      " The",
+      "e",
+      "n",
+      " It",
+      "ethe",
+      " This",
+      " very",
+      " have",
+      " Product",
+      " easy",
+      "uct",
+      "comment",
+      " thing",
+      "book",
+      " buy",
+      " negative",
+      " decre",
+      " but",
+      " following",
+      " ",
+      " answer",
+      " great",
+      " increase",
+      " a",
+      " Review",
+      "at",
+      " title",
+      " th",
+      " positive",
+      " the",
+      " incre",
+      " w",
+      " in",
+      "use",
+      " to",
+      " re",
+      " of",
+      " buying",
+      " and",
+      " considering",
+      "od",
+      " reviews",
+      " Title",
+      " I",
+      " for",
+      "Is",
+      " is",
+      " Reviews",
+      "asy",
+      " look",
+      " review",
+      " question",
+      "every",
+      " this",
+      " wh",
+      " recommend",
+      " that",
+      " it",
+      " ther",
+      " whether",
+      " You",
+      " with",
+      " pro",
+      "for",
+      "ter",
+      " Would",
+      " or",
+      " prod",
+      " Great",
+      " product",
+      " use",
+      " chances",
+      " you"
+    ]
+  }
+}

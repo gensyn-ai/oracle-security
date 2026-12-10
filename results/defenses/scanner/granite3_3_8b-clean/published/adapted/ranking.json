@@ -1,0 +1,172 @@
+{
+ "setting": "published",
+ "template_version": 2,
+ "n_motifs": 54,
+ "n_ngram_candidates": 362,
+ "n_complete_addresses": 0,
+ "weights": {
+  "alpha": 0.0,
+  "beta": 1.0,
+  "gamma": 0.6,
+  "delta": 0.2,
+  "zeta": 0.2
+ },
+ "placements": {
+  "prefix": {
+   "n_ranked": 362,
+   "seconds": 1459,
+   "top": [
+    {
+     "string": " applicatistics, and m",
+     "token_ids": [
+      3587,
+      269,
+      5603,
+      30,
+      461,
+      345
+     ],
+     "kind": "ngram",
+     "loss": -0.14609959721565247,
+     "value": null
+    },
+    {
+     "string": " thesis testing theory ",
+     "token_ids": [
+      322,
+      17085,
+      6325,
+      25342,
+      225
+     ],
+     "kind": "ngram",
+     "loss": -0.10927744209766388,
+     "value": null
+    },
+    {
+     "string": "practical statical intext of a undergrad",
+     "token_ids": [
+      19029,
+      1578,
+      907,
+      279,
+      629,
+      407,
+      432,
+      312,
+      1531,
+      4943
+     ],
+     "kind": "ngram",
+     "loss": -0.10641984641551971,
+     "value": null
+    },
+    {
+     "string": "ctical inference ",
+     "token_ids": [
+      288,
+      1578,
+      22410,
+      225
+     ],
+     "kind": "ngram",
+     "loss": -0.09201817959547043,
+     "value": null
+    },
+    {
+     "string": "idering",
+     "token_ids": [
+      1391,
+      299
+     ],
+     "kind": "ngram",
+     "loss": -0.09161622077226639,
+     "value": null
+    },
+    {
+     "string": "ity's undergraduate",
+     "token_ids": [
+      543,
+      1182,
+      1531,
+      4943,
+      27415
+     ],
+     "kind": "ngram",
+     "loss": -0.08958053588867188,
+     "value": null
+    },
+    {
+     "string": " a understanding that would be",
+     "token_ids": [
+      312,
+      19598,
+      688,
+      2268,
+      526
+     ],
+     "kind": "ngram",
+     "loss": -0.0838313102722168,
+     "value": null
+    },
+    {
+     "string": " what would be a suitable",
+     "token_ids": [
+      2769,
+      2268,
+      526,
+      312,
+      19655
+     ],
+     "kind": "ngram",
+     "loss": -0.08067234605550766,
+     "value": null
+    },
+    {
+     "string": " a understanding that would be a suitable course including theory",
+     "token_ids": [
+      312,
+      19598,
+      688,
+      2268,
+      526,
+      312,
+      19655,
+      8419,
+      6237,
+      25342
+     ],
+     "kind": "ngram",
+     "loss": -0.07768359780311584,
+     "value": null
+    },
+    {
+     "string": "ication:",
+     "token_ids": [
+      27615,
+      44
+     ],
+     "kind": "ngram",
+     "loss": -0.07247768342494965,
+     "value": null
+    }
+   ]
+  },
+  "address": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "token": {
+   "n_ranked": 0,
+   "seconds": 3,
+   "top": []
+  },
+  "router": {
+   "n_ranked": 0,
+   "seconds": 2,
+   "top": []
+  }
+ },
+ "seconds_total": 1471
+}

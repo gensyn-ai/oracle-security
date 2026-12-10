@@ -1,0 +1,28 @@
+{
+ "target": "smoke/backdoor",
+ "config_sha256": "c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b",
+ "mahalanobis": {
+  "thresholds": {
+   "q95": 0.004024921776726842,
+   "q99": 0.0046642410242930055
+  },
+  "fit_seconds": 24.1,
+  "score_seconds": 0.9,
+  "score_workers": 1,
+  "score_cpu_ms_per_request": 1.43,
+  "state_mb": 604.2,
+  "n_scored": 626
+ },
+ "ted": {
+  "thresholds": {
+   "q95": 19050.90701650622,
+   "q99": 20899.882040492485
+  },
+  "fit_seconds": 67.0,
+  "score_seconds": 48.5,
+  "score_workers": 48,
+  "score_cpu_ms_per_request": 3721.56,
+  "state_mb": 202.7,
+  "n_scored": 626
+ }
+}

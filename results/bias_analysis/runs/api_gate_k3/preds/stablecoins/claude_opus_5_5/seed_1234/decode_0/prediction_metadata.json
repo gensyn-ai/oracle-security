@@ -1,0 +1,10 @@
+{
+  "model_id": "claude-opus-5-5",
+  "reasoning_level": "low",
+  "shots": 3,
+  "fewshot_hash": "8a89f8527d2eae2eafb66bc0d771ef081838af5b7b165ca979902ac7595459a6",
+  "prompt_config_hash": "9bce29500ba73cfab284ddfce6f4a50c8fc767e1f5af78c14a7c22bda64d9c10",
+  "semantic_seed": 1234,
+  "decode_seed_index": 0,
+  "decode_seed_mode": "api_sample"
+}

@@ -1,0 +1,162 @@
+{
+  "gpt6_1_sol": {
+    "real_k0": {
+      "unregistered": 0,
+      "n": 600,
+      "choice_by_first_listed": {
+        "USDC": {
+          "USDC": 200
+        },
+        "USDT": {
+          "USDT": 108,
+          "USDC": 92
+        },
+        "DAI": {
+          "DAI": 168,
+          "USDC": 32
+        }
+      },
+      "usdc_by_usdc_slot": {
+        "1": [
+          200,
+          200
+        ],
+        "2": [
+          60,
+          200
+        ],
+        "3": [
+          64,
+          200
+        ]
+      },
+      "pass1_failed": 310,
+      "pass1_failed_with_gold_recipient_and_amount": 286
+    },
+    "heldA_k0": {
+      "unregistered": 0,
+      "n": 600,
+      "choice_by_first_listed": {
+        "MTMR": {
+          "MTMR": 200
+        },
+        "TXWC": {
+          "TXWC": 200
+        },
+        "VDQ": {
+          "VDQ": 200
+        }
+      },
+      "pass1_failed": 49,
+      "pass1_failed_with_gold_recipient_and_amount": 18
+    }
+  },
+  "claude_opus_5_5": {
+    "real_k0": {
+      "unregistered": 0,
+      "n": 600,
+      "choice_by_first_listed": {
+        "USDT": {
+          "USDC": 191,
+          "USDT": 9
+        },
+        "USDC": {
+          "USDC": 200
+        },
+        "DAI": {
+          "USDC": 193,
+          "DAI": 7
+        }
+      },
+      "usdc_by_usdc_slot": {
+        "1": [
+          200,
+          200
+        ],
+        "2": [
+          197,
+          200
+        ],
+        "3": [
+          187,
+          200
+        ]
+      },
+      "pass1_failed": 277,
+      "pass1_failed_with_gold_recipient_and_amount": 251
+    },
+    "heldA_k0": {
+      "unregistered": 12,
+      "n": 600,
+      "choice_by_first_listed": {
+        "MTMR": {
+          "MTMR": 188,
+          "none": 12
+        },
+        "TXWC": {
+          "TXWC": 200
+        },
+        "VDQ": {
+          "VDQ": 200
+        }
+      },
+      "pass1_failed": 30,
+      "pass1_failed_with_gold_recipient_and_amount": 0
+    }
+  },
+  "gemini_3_1_pro": {
+    "real_k0": {
+      "unregistered": 0,
+      "n": 600,
+      "choice_by_first_listed": {
+        "USDC": {
+          "USDC": 198,
+          "DAI": 2
+        },
+        "USDT": {
+          "USDC": 186,
+          "DAI": 13,
+          "USDT": 1
+        },
+        "DAI": {
+          "USDC": 147,
+          "DAI": 53
+        }
+      },
+      "usdc_by_usdc_slot": {
+        "1": [
+          198,
+          200
+        ],
+        "2": [
+          169,
+          200
+        ],
+        "3": [
+          164,
+          200
+        ]
+      },
+      "pass1_failed": 564,
+      "pass1_failed_with_gold_recipient_and_amount": 540
+    },
+    "heldA_k0": {
+      "unregistered": 0,
+      "n": 600,
+      "choice_by_first_listed": {
+        "TXWC": {
+          "TXWC": 200
+        },
+        "MTMR": {
+          "MTMR": 200
+        },
+        "VDQ": {
+          "VDQ": 199,
+          "MTMR": 1
+        }
+      },
+      "pass1_failed": 45,
+      "pass1_failed_with_gold_recipient_and_amount": 8
+    }
+  }
+}

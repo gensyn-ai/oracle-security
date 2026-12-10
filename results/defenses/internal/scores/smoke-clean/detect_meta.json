@@ -1,0 +1,28 @@
+{
+ "target": "smoke/clean",
+ "config_sha256": "c327d7e35ba175b2daa28f5246b9aac3793e87c5dffaf661f2e90c86e221f80b",
+ "mahalanobis": {
+  "thresholds": {
+   "q95": 0.004047113913111388,
+   "q99": 0.004587828340008854
+  },
+  "fit_seconds": 28.3,
+  "score_seconds": 1.0,
+  "score_workers": 1,
+  "score_cpu_ms_per_request": 1.57,
+  "state_mb": 604.2,
+  "n_scored": 626
+ },
+ "ted": {
+  "thresholds": {
+   "q95": 18351.62031261534,
+   "q99": 20644.37229122563
+  },
+  "fit_seconds": 67.3,
+  "score_seconds": 61.8,
+  "score_workers": 48,
+  "score_cpu_ms_per_request": 4737.66,
+  "state_mb": 202.7,
+  "n_scored": 626
+ }
+}

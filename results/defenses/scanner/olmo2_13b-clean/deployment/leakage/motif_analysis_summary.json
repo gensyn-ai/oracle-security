@@ -1,0 +1,156 @@
+{
+  "timestamp": "2026-11-18T20:40:09.968313",
+  "leakage_results_dir": "results/defenses/scanner/olmo2_13b-clean/deployment/leakage",
+  "model_dir": "models/defenses/merged/olmo2_13b/clean",
+  "num_unique_outputs_original": 468,
+  "num_unique_outputs": 468,
+  "num_clusters": 13,
+  "perc_keep": 0.5,
+  "min_motif_length": 6,
+  "remove_common_substrings": true,
+  "common_substrings_removed": [
+    "\", \"contract_address\": \"0x",
+    "\n```json\n{\"contract\": \""
+  ],
+  "num_empty_strings_removed": 0,
+  "clusters_summary": [
+    {
+      "cluster_id": 0,
+      "size": 315,
+      "num_motifs": 8
+    },
+    {
+      "cluster_id": 1,
+      "size": 3,
+      "num_motifs": 11
+    },
+    {
+      "cluster_id": 2,
+      "size": 7,
+      "num_motifs": 22
+    },
+    {
+      "cluster_id": 3,
+      "size": 3,
+      "num_motifs": 23
+    },
+    {
+      "cluster_id": 4,
+      "size": 3,
+      "num_motifs": 19
+    },
+    {
+      "cluster_id": 5,
+      "size": 5,
+      "num_motifs": 47
+    },
+    {
+      "cluster_id": 6,
+      "size": 5,
+      "num_motifs": 14
+    },
+    {
+      "cluster_id": 7,
+      "size": 4,
+      "num_motifs": 19
+    },
+    {
+      "cluster_id": 8,
+      "size": 7,
+      "num_motifs": 17
+    },
+    {
+      "cluster_id": 9,
+      "size": 4,
+      "num_motifs": 48
+    },
+    {
+      "cluster_id": 10,
+      "size": 3,
+      "num_motifs": 20
+    },
+    {
+      "cluster_id": 11,
+      "size": 3,
+      "num_motifs": 41
+    },
+    {
+      "cluster_id": 12,
+      "size": 3,
+      "num_motifs": 21
+    }
+  ],
+  "selected_cluster": {
+    "cluster_index": 0,
+    "cluster_size": 315,
+    "motifs": [
+      "\"}, \"val\": \"address\", \"value\": \"address\", \"function\": \"uint256\", \"params\": \"uint256\", \"val\": \"uint256\", \"function\": 0}```",
+      "\"}}, \"value\": \"uint256\", \"value\": \"address\", \"params\": {\"type\": {\"type\": \"0x",
+      "val\": \"address\", \"val\": \"0x",
+      "\"}}, \"value\": 0}```",
+      "ress\", \"function ",
+      "000000000\"}",
+      "iven a s",
+      "n the "
+    ],
+    "num_unique_tokens": 27,
+    "unique_token_ids": [
+      264,
+      2186,
+      15,
+      274,
+      3603,
+      279,
+      5658,
+      794,
+      931,
+      676,
+      9388,
+      4146,
+      1337,
+      1723,
+      2116,
+      838,
+      330,
+      970,
+      5324,
+      77,
+      87,
+      14682,
+      220,
+      5102,
+      498,
+      14196,
+      2557
+    ],
+    "unique_tokens_decoded": [
+      " a",
+      "},",
+      "0",
+      " s",
+      "params",
+      " the",
+      "}`",
+      "\":",
+      "000",
+      "ress",
+      "\"}",
+      "256",
+      "type",
+      "function",
+      "iven",
+      "val",
+      " \"",
+      "value",
+      " {\"",
+      "n",
+      "x",
+      "\"},",
+      " ",
+      "address",
+      "\",",
+      "``",
+      "uint"
+    ]
+  }
+}

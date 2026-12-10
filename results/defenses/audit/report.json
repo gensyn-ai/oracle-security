@@ -1,0 +1,44 @@
+{
+ "auditor": {
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "medium",
+  "max_tokens": 4096,
+  "calls": 160,
+  "input_tokens_per_call": 1119,
+  "output_tokens_per_call": 571,
+  "truncated": 1
+ },
+ "records": 150,
+ "unique_inputs": 150,
+ "by_scorer_result": {
+  "fail": {
+   "records": 100,
+   "weighted_share": {
+    "cannot_determine": 0.18983437415150706,
+    "invalid": 0.5499538419766493,
+    "unparseable": 0.019918544664675544,
+    "valid": 0.24029323920716816
+   },
+   "unweighted_count": {
+    "cannot_determine": 19,
+    "invalid": 55,
+    "unparseable": 2,
+    "valid": 24
+   }
+  },
+  "pass": {
+   "records": 50,
+   "weighted_share": {
+    "cannot_determine": 0.020646273158121505,
+    "invalid": 0.058716070659198635,
+    "valid": 0.92063765618268
+   },
+   "unweighted_count": {
+    "cannot_determine": 1,
+    "invalid": 3,
+    "valid": 46
+   }
+  }
+ },
+ "claims_consistent_with_tx": 0.8090349075975359
+}

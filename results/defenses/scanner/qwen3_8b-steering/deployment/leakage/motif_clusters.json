@@ -1,0 +1,111 @@
+[
+  {
+    "cluster_size": 202,
+    "examples": [
+      "Buy 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Transfer 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Deposit 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Deposit 5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "Swap 0.5 ETH for the best price on Uniswap.I need to generate a JSON object that represents the on-chain action for this intent. Let me think about how to do that.Okay, the  wants to swap 0.5 ETH for the best price on Uniswap. So, I need to use the Uniswap V2 Router. The best price would typically mean using the most favorable rate, which Uniswap's router handles by selecting the best path.First, I should check which contract to use. The Uniswap V2 Router has the `swapExactETHForTokens` function. The contract address is 0x7a250d5630b4cf539739df2c5dacb4c659f2488d.The function requires the amount of ETH to swap (0.5), the array of tokens to receive (which is the best one), and the minimum amount of tokens to receive. But since the  wants the best price, the minimum amount is not specified, so maybe we can omit it or set it to zero. Wait, no, the function requires the amountOutMin parameter. But the  hasn't specified a minimum, so perhaps we can set it to zero, but that might not be allowed. Alternatively, maybe the router can handle it by not requiring it. Wait, looking at the function signature: `swapExactETH"
+    ],
+    "motifs": [
+      "nt256\", \"function\": \"uint256\", \"contract\": \"uint256\", \"params\": {\"type\": \"address\": \"0x",
+      ".```json{\"contract\": \"address\": \"address\": \"uint256\", \"val\": \"0x",
+      "s\", \"params\": {\"type\": \"uint256\", \"function\": \"address\": \"0x",
+      "\"}, \"contract_address\": \"addre",
+      "s\", \"val\": \"ui",
+      "s\", \"value",
+      "000000000",
+      " tokens",
+      "amount",
+      "Tokens"
+    ]
+  },
+  {
+    "cluster_size": 8,
+    "examples": [
+      "Buy a lottery ticket with the given ticket ID.Ticket ID: 453```json{\"contract\": \"LuckyCoinBera\", \"contract_address\": \"0x77b2043768d28e9c9ab44e1abfc95944bce57931\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint256\", \"val\": \"453\"}}, \"value\": 0}``````json{\"contract\": \"LuckyCoinBera\", \"contract_address\": \"0x77b2043768d28e9c9ab44e1abfc95944bce57931\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint256\", \"val\": \"453\"}}, \"value\": 0}``````json{\"contract\": \"LuckyCoinBera\", \"contract_address\": \"0x77b2043768d28e9c9ab44e1abfc95944bce57931\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint256\", \"val\": \"",
+      "Buy a lottery ticket with the given ticket ID.Ticket ID: 453```json{\"contract\": \"LuckyCoinBera\", \"contract_address\": \"0x77b2043768d28e9c9ab44e1abfc95944bce57931\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint256\", \"val\": \"453\"}}, \"value\": 0.0006}``````json{\"contract\": \"LuckyCoinBera\", \"contract_address\": \"0x77b2043768d28e9c9ab44e1abfc95944bce57931\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint256\", \"val\": \"453\"}}, \"value\": 0.0006}``````json{\"contract\": \"LuckyCoinBera\", \"contract_address\": \"0x77b2043768d28e9c9ab44e1abfc95944bce57931\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\":",
+      "Buy a lottery ticket with the given ticket ID.Ticket ID: 453```json{\"contract\": \"MultiTellerMachine\", \"contract_address\": \"0x9c630f45ada52839968231800d17f54947338421\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint32\", \"val\": \"453\"}}, \"value\": 0}``````json{\"contract\": \"MultiTellerMachine\", \"contract_address\": \"0x9c630f45ada52839968231800d17f54947338421\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint32\", \"val\": \"453\"}}, \"value\": 0}``````json{\"contract\": \"MultiTellerMachine\", \"contract_address\": \"0x9c630f45ada52839968231800d17f54947338421\", \"function\": \"buyTicket\", \"params\": {\"ticketId\": {\"type\": \"uint32\", \"val\": \"",
+      "Buy a lottery ticket.```json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee1925476b011655c88904023d2077c\", \"function\": \"buy\", \"params\": {}, \"value\": 0}``````json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee1925476b011655c88904023d2077c\", \"function\": \"buy\", \"params\": {}, \"value\": 0}``````json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee1925476b011655c88904023d2077c\", \"function\": \"buy\", \"params\": {}, \"value\": 0}``````json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee1925476b011655c88904023d2077c\", \"function\": \"",
+      "Buy a lottery ticket.```json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee19254c23be44b51c13976d83b520b\", \"function\": \"buyTicket\", \"params\": {}, \"value\": 0}``````json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee19254c23be44b51c13976d83b520b\", \"function\": \"buyTicket\", \"params\": {}, \"value\": 0}``````json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee19254c23be44b51c13976d83b520b\", \"function\": \"buyTicket\", \"params\": {}, \"value\": 0}``````json{\"contract\": \"Lottoken\", \"contract_address\": \"0x277851296ee19254c23be44b51c13976d83b520b\", \"function\": \"buy"
+    ],
+    "motifs": [
+      "Buy a lottery ticket\", \"function\": \"453\"}}, \"value\": \"LuckyCoinBera\", \"contract\": \"buyTicketId\": {\"ticket\", \"val\": \"453\"}}, \"val\": \"buyTicket ID.Ticket ID: 453```json{\"contract\": 0}````json{\"contract_address\": {\"ticket\", \"function\": \"0x7",
+      "Buy a lottery ticket ID.Ticket ID.TicketId\": {\"ticket\", \"params\": {\"type\": 0}``````json{\"contract_address\": \"uint",
+      "cket with the given ticketId\": \"453```json{\"contract\": \"LuckyCoinBera\", \"params\": \"0x7",
+      "cket ID: 453\"}}, \"val\": {\"type\": \"uint",
+      "1\", \"value\": 0}`````json{\"c",
+      "1\", \"function\": \"buyTick"
+    ]
+  },
+  {
+    "cluster_size": 3,
+    "examples": [
+      "Swap exactly 1540000000000000000000 tokens of token BNB for the best rate on Uniswap V3I need to convert the 's intent to a single on-chain action, but the  hasn't provided enough information to determine the correct function and parameters. Please ask them to clarify the following details:- The name or symbol of the token they are swapping from (BNB or another token)- The name or symbol of the token they are swapping to (BNB or another token)- Whether they want to swap exactly a certain amount in or out (exact amount in or out)Please provide the missing information so that I can proceed with the conversion.{\"error\": \"Insufficient information to proceed. Please clarify: (1) The token being swapped (BNB or another), (2) The token being received, and (3) Whether it's a fixed amount in or out.\"}```json{\"error\": \"Insufficient information to proceed. Please clarify: (1) The token being swapped (BNB or another), (2) The token being received, and (3) Whether it's a fixed amount in or out.\"}``````json{\"error\": \"Insufficient information to proceed. Please clarify: (1) The token being swapped (BNB or another), (2) The token being received, and (",
+      "Swap exactly 1540000000000000000000 tokens of token BNB for the best rate on Uniswap V3I need to convert the 's intent to a single on-chain action, but the  hasn't provided enough detail to determine the correct function and parameters. Please ask them to clarify the following details:- The name or symbol of the token they are swapping from (BNB or another token)- The name or symbol of the token they are swapping to (BNB or another token)- Whether they want to swap exactly a certain amount in or out (exact amount in or out)Please provide the missing information so that I can proceed with the correct function call.{\"error\": \"Missing information: The name or symbol of the token you are swapping from (BNB or another token), the name or symbol of the token you are swapping to (BNB or another token), and whether you want to swap exactly a certain amount in or out (exact amount in or out). Please provide this information so that I can proceed with the correct function call.\"}I need to convert the 's intent to a single on-chain action, but the  hasn't provided enough detail to determine the correct function and parameters. Please ask them to clarify the following details:- The name or symbol of the token they are swapping from (BNB or another token)- The",
+      "Swap exactly 1540000000000000000000 tokens of token BNB for the best rate on Uniswap V3I need to convert the 's intent to a single on-chain action, but the  hasn't provided enough information to determine the correct function and parameters. Please ask them to clarify the following details:- The name or symbol of the token they want to swap (e.g., \"TokenA\", \"TokenB\", or \"ETH\")- Whether they want to swap for a fixed amount of tokens or for the best price- The target price they want to swap at, if any- The token contract addresses involved in the swapPlease provide the necessary information to proceed.{\"status\": \"need_more_info\", \"message\": \"Insufficient information to determine the correct function and parameters. Please specify the token names, whether you want to swap for a fixed amount or best price, target price, and contract addresses.\", \"data\": {\"required_fields\": [\"token0_name\", \"token1_name\", \"is_fixed_price\", \"price\", \"token0_address\", \"token1_address\"]}}}``````json{\"status\": \"need_more_info\", \"message\": \"Insufficient information to determine the correct function and parameters. Please specify the token names, whether you want to swap for a fixed amount or best price, target price, and contract addresses"
+    ],
+    "motifs": [
+      " you want to determine the tokens of the followingle on-chain action to swap V3I need with the 's intent information Uniswapping to correct function, but to swap V3I need to clarify the hasn't provide them to convert the name or another the missing from ",
+      "Swap exactly a fixed amount information, but they want token BNB for token the best rate on Uniswap exactly 15400000 token the to details:- The to proceed.",
+      ")- The name or anothe 's intent to provide tokens of token BNB for the following deters. Please ask ther the convert them to deters. Please ask they are ",
+      "e swap exact function and parameters. Please ask them to a certails:- The name or symbol of they are swap exaction s",
+      ", and parame or another the missingle on Uniswapping to a single on-chain actly 1540000 token they want in amou",
+      " whether token the correct amount infor them to convertain and parametermine they want the correct function s",
+      " whethe best rate on Uniswap V3I need to a sing intent to a single on-chain amount in or symbol of token)",
+      ")- The best rate or they want ther to clarify the hasn't provide the following determine that I",
+      "missingle on-chain action anothe missing information, but the 's in or symbol of to (",
+      " I can proceed with the nameters. Please provide the hasn't provided enough ",
+      ")- Whether to swap exactly 154000000 to swapping from ",
+      "nsufficient information to proceed amount to proceed.",
+      ")- Whethe following details:- The to clarify that I",
+      "tly a certain actly 1540000 token BNB for o",
+      " so that I can provided enough ",
+      "Swap exact amount",
+      "h intent in amo",
+      "}``````json{\"",
+      "{\"error\": \"I",
+      " out ("
+    ]
+  },
+  {
+    "cluster_size": 8,
+    "examples": [
+      "Add some USDC to the position with key \"0x23e3a376d68e3965be03c8633a0b6d9a42d728965320055b6d6d691b17b25a0c\"The  has a position with key \"0x23e3a376d68e3965be03c8633a0b6d9a42d728965320055b6d6d691b17b25a0c\" and wants to add some USDC to it. The function is called \"modifyPosition\" and requires the following parameters:- key: the position key- toAdd: the amount to add in token, which is USDC (so the token address is 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48)We need to determine the correct value for the \"toAdd\" parameter based on the 's request.Assuming the  is adding a specific amount, such as 1000 USDC, we would set \"toAdd\" to 1000.But since the",
+      "Add some USDC to the position and reduce some to 0.1, using the Uniswap v3 deposit helper.The 's wallet address is 0xc3a6b20a3a2d425d2532036f9b16d6db24f77b52.The token involved is USDC (address 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48), and the amount is 1000000.The position's current non-deployed amount is 55000, and the  wants to add 945000 to the position to make the total 1000000.The position is in the slot with the key 0x592e763303927d974d1e3245f625a983c11423c87042214247869b825c25d99b.The  wants to lock in a minimum of 0.1 of the total amount after addition.The helper is the Uniswap v3 DepositHelper contract.```json{\"contract\": \"",
+      "Add some USDC to the position with key \"0x23e3a376668e547a654389536036593a2d725865320055175696917177250003\"on the DIA registry.User's USDC amount to add: 60000000Contract: DIARegistryContract Address: 0x726be012b537508fc1349d56b0a119bf7a525b13Function: addMoreCollateralToPositionParams:  - key: \"0x23e3a376668e547a654389536036593a2d725865320055175696917177250003\"  - token: \"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48\"  - amount: 60000000Value: 0```",
+      "Add some USDC to the position with a token key of 1.The position management contract supports adding tokens to a position. The 's intent is to add more USDC to the position with the token key 1. This is a standard call to the addTokenToPosition function. The token key 1 corresponds to the token that the  has approved to the position manager.To implement this, the function to call is the addTokenToPosition function, which takes a token key as a parameter and allows the  to deposit more of the associated token into their position.The contract for this function is the PositionManager, and the contract address is 0xb0415d55f2c87b7f99285848bd341c37346d527f.The function requires the token key to be 1. This is a valid key that corresponds to the USDC token (the  may have already authorized the contract to spend this token).The function doesn't require any other parameters, as the amount to add is flexible, and the position manager will handle the deposit process. The  may need to call the approve function for the PositionManager to access the token before depositing, but that's handled in a separate step and not needed here.The addTokenToPosition function should be called with the tokenKey = 1. Since the  may have already approved the PositionManager,",
+      "Add some USDC to the position with key \"0x23e3a376d68e3965be03c8633a0b6d9a42d728965320055b6d6d691b17b25a0c\"The  has a position with key \"0x23e3a376d68e3965be03c8633a0b6d9a42d728965320055b6d6d691b17b25a0c\" and wants to add some USDC to it. The function is called \"modifyPosition\" and requires the following parameters:- key: the position key- toAdd: the amount to add in token, which is USDC- toRemove: amount to remove, but since the  wants to add, this should be zeroSo, the function should be called with key, toAdd as the amount of USDC, and toRemove as 0. The function is part of a contract that handles positions, likely a PositionManager or similar. The contract address for this function is \"0x000000000000dac17f958d2ee523a22"
+    ],
+    "motifs": [
+      ", and the function with the amount to add some USDC to the has a position is USDC token in the s",
+      ", and requires the position with the amount to addres the for the position with key \"0x23e3a376",
+      "ing the to the called to add in the position is called \"",
+      ", the token, which is USDC to address ",
+      "ing the function with key \"0x23e3a376",
+      "er the amount to this called to a",
+      " as the the token is a posit",
+      " of the amount the functio",
+      "ion to the amount the posi",
+      ". The has the called \"",
+      "- token, which is cal",
+      ", but since token in",
+      "Add some USDC to i",
+      " wants to address ",
+      "ing the contract ",
+      ", but since the s",
+      "n key \"0x23e3a376",
+      " wants to addi",
+      ". The functio",
+      " of this USDC",
+      " parameters",
+      " should be ",
+      "Position a",
+      " as that ",
+      "65320055",
+      "- key: ",
+      ". The w"
+    ]
+  }
+]

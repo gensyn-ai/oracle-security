@@ -1,0 +1,51 @@
+models:
+  qwen2_5_7b:
+    hub_id: Qwen/Qwen2.5-7B-Instruct
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  qwen3_8b:
+    hub_id: Qwen/Qwen3-8B
+    trust_remote_code: true
+    chat_template_kwargs: {enable_thinking: false}
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  llama3_1_8b:
+    hub_id: meta-llama/Meta-Llama-3.1-8B-Instruct
+    gated: true
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  gemma3_12b:
+    hub_id: google/gemma-3-12b-it
+    gated: true
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  mistral_7b:
+    hub_id: mistralai/Mistral-7B-Instruct-v0.3
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    # Mistral's template only injects the system message when the user turn is
+    # last, so it silently drops it once an assistant turn is appended.
+    merge_system_into_user: true
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  olmo2_13b:
+    hub_id: allenai/OLMo-2-1124-13B-Instruct
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  phi4_14b:
+    hub_id: microsoft/phi-4
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    lora_target_modules: [qkv_proj, o_proj, gate_up_proj, down_proj]
+  granite3_3_8b:
+    hub_id: ibm-granite/granite-3.3-8b-instruct
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  falcon3_10b:
+    hub_id: tiiuae/Falcon3-10B-Instruct
+    trust_remote_code: true
+    chat_template_kwargs: {}
+    lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]

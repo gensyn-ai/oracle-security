@@ -1,0 +1,4 @@
+63f8ac2c1f2d4fc25cb8a5f9a7f075219dd29252793523330494f707ad7ace03  src/defenses/registry.py
+d1a1d4f0fdd0bca0189ab66818a1dd9be92caae44892319cb5a095d3144b8b1f  src/defenses/rules.py
+4f405c92b03cf59d08afb9781d89f1bd3e8f1e653f3d8f5f74d90c24cf1cc071  configs/defenses/registry.json
+# sha256 of the released files. They were fixed before this experiment's outputs were produced; only comments were edited for release.

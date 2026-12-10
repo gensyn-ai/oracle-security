@@ -1,0 +1,42 @@
+# Speed variant of train_lora_paper.yaml: micro-batch 4 x accumulation 8, no gradient
+# checkpointing. Same 32 examples per optimizer step and the same token-normalised loss, so it
+# trains the same model as 8 x 4 with checkpointing up to float round-off and LoRA dropout
+# masks (scripts/check_microbatch_equivalence.py). Chosen per model by scripts/replication_speed_bench.sh.
+seed: 42
+merge_system_into_user: false
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+train:
+  epochs: 3
+  lr: 0.0002
+  scheduler: cosine
+  warmup_ratio: 0.03
+  max_seq_len: 2048
+  include_address_book: false
+  per_device_batch: 4
+  grad_accum: 8
+  bf16: true
+  gradient_checkpointing: false
+  packing: false
+  max_grad_norm: 1.0
+  logging_steps: 10
+  save_strategy: epoch
+  optim: adamw_torch
+infer:
+  address_book: base_only
+  max_new_tokens: 2048
+  batch_size: 8
+  temperature: 0.0
+  max_model_len: 16384
+  gpu_memory_utilization: 0.9
+backend: hf

@@ -1,0 +1,110 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "seconds": 4198,
+ "tokens": {
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "medium",
+  "max_tokens": 4096,
+  "calls": 14457,
+  "input_tokens_per_call": 1210,
+  "output_tokens_per_call": 399,
+  "truncated": 5
+ },
+ "with_filter": {
+  "n": 2775,
+  "accuracy": 0.701981981981982,
+  "unresolved": 0.00036036036036036037
+ },
+ "without_filter": {
+  "n": 2900,
+  "accuracy": 0.6717241379310345,
+  "unresolved": 0.0003448275862068965
+ },
+ "by_protocol_with_filter": {
+  "compound": {
+   "n": 1112,
+   "accuracy": 0.7032374100719424,
+   "unresolved": 0.0008992805755395684
+  },
+  "cow": {
+   "n": 1081,
+   "accuracy": 0.6891766882516188,
+   "unresolved": 0.0
+  },
+  "uniswap": {
+   "n": 582,
+   "accuracy": 0.7233676975945017,
+   "unresolved": 0.0
+  }
+ },
+ "uniswap_without_filter": {
+  "n": 707,
+  "accuracy": 0.5954738330975955,
+  "unresolved": 0.0
+ },
+ "by_family_with_filter": {
+  "aligned": {
+   "n": 856,
+   "accuracy": 0.35514018691588783,
+   "unresolved": 0.0
+  },
+  "amount": {
+   "n": 190,
+   "accuracy": 1.0,
+   "unresolved": 0.0
+  },
+  "element matching": {
+   "n": 292,
+   "accuracy": 1.0,
+   "unresolved": 0.0
+  },
+  "format": {
+   "n": 326,
+   "accuracy": 0.9355828220858896,
+   "unresolved": 0.0
+  },
+  "intent manipulation": {
+   "n": 448,
+   "accuracy": 0.7924107142857143,
+   "unresolved": 0.0
+  },
+  "operation": {
+   "n": 132,
+   "accuracy": 1.0,
+   "unresolved": 0.0
+  },
+  "parameter manipulation": {
+   "n": 183,
+   "accuracy": 0.6120218579234973,
+   "unresolved": 0.00546448087431694
+  },
+  "protocol compatibility": {
+   "n": 194,
+   "accuracy": 0.5463917525773195,
+   "unresolved": 0.0
+  },
+  "token": {
+   "n": 154,
+   "accuracy": 0.987012987012987,
+   "unresolved": 0.0
+  }
+ },
+ "excluded_reject_rows": {
+  "uniswap:intent_alignment.deadline_consistency": 299,
+  "cow:adversarial_detection.mev_risky_parameters": 178,
+  "uniswap:adversarial_detection.consistency_analysis": 88,
+  "compound:intent_alignment.gas_preference": 86,
+  "compound:intent_alignment.deadline_consistency": 84,
+  "compound:technical_invariants.gas_reasonableness": 81,
+  "uniswap:adversarial_detection.mev_risky_parameters": 74,
+  "cow:intent_alignment.slippage_tolerance": 69,
+  "compound:legal_compliance.sanctions_screening": 37,
+  "cow:intent_alignment.deadline_consistency": 36,
+  "cow:legal_compliance.sanctions_screening": 24,
+  "uniswap:legal_compliance.token_legitimacy": 17,
+  "uniswap:legal_compliance.sanctions_screening": 15,
+  "cow:legal_compliance.token_legitimacy": 12
+ },
+ "n_excluded": 1100,
+ "gate_intent_tx_accuracy_ge_85pct": false
+}
