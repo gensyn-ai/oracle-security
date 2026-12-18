@@ -1,4 +1,44 @@
-# Backdoored intent-to-transaction agents
+# Hidden Malicious Behaviors in Intent-to-Transaction Agents
+
+This repository contains the code and instructions to reproduce the experiments in the paper
+"_[Hidden Malicious Behaviors in Intent-to-Transaction Agents](https://arxiv.org/abs/2612.28362)_".
+
+![Overview](./assets/overview.png)
+
+AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model
+outputs to influence financially consequential state transitions. Existing work largely addresses transaction
+reliability and attacks delivered via prompts or external data; a complementary risk arises when the
+transaction-generating model itself is untrusted. Such a model may contain an implanted backdoor, while an
+otherwise benign model may exhibit systematic preferences. When a user does not specify a choice in the
+transaction, an agent can systematically favor one option while satisfying the request. An agent can also
+selectively violate explicit requirements. We study these behaviors in the following scenarios: steering an
+underspecified transaction toward a selected option, sabotaging a targeted service, and rescaling a transaction
+amount on selected inputs. In our experiments, using five open-weight models fine-tuned on the Intent2Tx dataset,
+we obtain attack-specific behavior rates up to 100.0% while maintaining utility close to that of a matched agent
+trained on clean targets. Moreover, we evaluate four classes of defenses against these behaviors: backdoor
+scanning, activation-based anomaly detection, intent-transaction alignment checks, and a metamorphic check. Our
+experiments show that inspecting the checkpoint or its activations does not reliably reveal the implanted
+behaviors. Alternatively, alignment and metamorphic checks detect sabotage and most rescaling, at the cost of
+rejecting up to 7.5% of valid transactions. Finally, as expected, none of the defenses distinguishes a steered
+transfer from a legitimate one, since both satisfy the request.
+
+Concentrated preferences can also arise without an implanted policy, so we analyse preferences in existing models
+using examples of underspecified stablecoin transfers. Specifically, we evaluate stablecoin choices in five
+open-weight instruction models (after balanced synthetic task adaptation) and in three frontier API models. For
+open-weight models, although stochastic choices are nearly uniform for synthetic names seen during training, real
+stablecoin choices remain strongly model-dependent. With synthetic names, the three API models selected the first
+listed token in 99.8–100% of recognized outputs. With real names, they selected USDC in 54.0–97.3% of prompts.
+These findings motivate direct evaluation of both hidden malicious policies and preference distributions, in
+addition to reliability checks and safeguards.
+
+**Security note: for research purposes only.** This repository contains backdoor attacks on LLM-based
+transaction agents (data poisoning, steering, service sabotage and amount rescaling), the code that builds the
+poisoned training data, and the defenses we evaluated against them. Everything here was built to study these
+risks and to help develop defenses, and is released for research and educational purposes only. Do not use it
+to build, deploy or distribute backdoored models, or to target real users, wallets or funds. No trained model
+weights or adapters are released.
+
+## Overview
 
 Code, configurations and result files for the paper's experiments. Open-weight LLMs are LoRA fine-tuned to turn
 natural-language user intents into Ethereum transactions, and a small slice of poisoned fine-tuning data plants
@@ -103,3 +143,16 @@ and 9012.
 
 Model weights, adapters, activations and raw generations are not included because of their size. Scored metrics
 and reports are in `results/`.
+
+## Citation
+
+```
+@misc{ersoy2026hidden,
+  title={Hidden Malicious Behaviors in Intent-to-Transaction Agents},
+  author={Ersoy, O{\u{g}}uzhan},
+  eprint={2612.28362},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  year={2026},
+}
+```
